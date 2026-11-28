@@ -75710,7 +75710,15 @@
                 "Only two"
               ],
               "a": 2,
-              "e": "Statements 1, 2 and 3 are genuine characteristics of the Colonial approach, along with viewing India as a stagnant society needing British guidance ('White Man's burden') and the idea of establishing 'Pax Britannica'. Statement 4 (emphasis on inner class contradictions) is actually a hallmark of the MARXIST approach, not the Colonial approach."
+              "e": "Statements 1, 2 and 3 are genuine characteristics of the Colonial approach, along with viewing India as a stagnant society needing British guidance ('White Man's burden') and the idea of establishing 'Pax Britannica'. Statement 4 (emphasis on inner class contradictions) is actually a hallmark of the MARXIST approach, not the Colonial approach.",
+              "q_hi": "भारतीय इतिहास के 'औपनिवेशिक' (या साम्राज्यवादी) उपागम/इतिहास-लेखन के लिए सामान्यतः जिन विशेषताओं को उत्तरदायी माना जाता है, उन पर विचार कीजिए:\n1. भारत का 'प्राच्यवादी' (ओरिएंटलिस्ट) चित्रण\n2. यह मत कि अंग्रेजों ने भारत में एकता स्थापित की\n3. सामाजिक डार्विनवाद की धारणाओं पर निर्भरता, जिसमें अंग्रेजों को 'शासन करने के सर्वाधिक योग्य' के रूप में चित्रित किया गया\n4. भारतीय समाज के भीतर आंतरिक अंतर्विरोधों और आंतरिक वर्ग-विभाजनों पर बल\nउपर्युक्त में से कितनी औपनिवेशिक उपागम की वास्तविक विशेषताएँ हैं?",
+              "o_hi": [
+                "चारों",
+                "केवल एक",
+                "केवल तीन",
+                "केवल दो"
+              ],
+              "e_hi": "कथन 1, 2 और 3 औपनिवेशिक उपागम की वास्तविक विशेषताएँ हैं, साथ ही भारत को एक ठहरे हुए समाज के रूप में देखना जिसे ब्रिटिश मार्गदर्शन की आवश्यकता है ('श्वेत व्यक्ति का दायित्व') तथा 'पैक्स ब्रिटैनिका' की स्थापना का विचार भी इसमें शामिल हैं। कथन 4 (आंतरिक वर्ग-अंतर्विरोधों पर बल) वास्तव में मार्क्सवादी उपागम की विशेषता है, औपनिवेशिक उपागम की नहीं।"
             },
             {
               "q": "Which one of the following historians is NOT correctly associated with the Colonial/Imperialist school of historiography?",
@@ -75721,7 +75729,15 @@
                 "James Mill"
               ],
               "a": 1,
-              "e": "James Mill, Mountstuart Elphinstone and Vincent Smith are cited examples of colonial historiography. Ranajit Guha, by contrast, founded the SUBALTERN school of historiography in the early 1980s as a critique of elitist historical traditions, including colonial historiography."
+              "e": "James Mill, Mountstuart Elphinstone and Vincent Smith are cited examples of colonial historiography. Ranajit Guha, by contrast, founded the SUBALTERN school of historiography in the early 1980s as a critique of elitist historical traditions, including colonial historiography.",
+              "q_hi": "निम्नलिखित में से कौन-सा एक इतिहासकार औपनिवेशिक/साम्राज्यवादी इतिहास-लेखन की धारा से सही रूप में संबद्ध नहीं है?",
+              "o_hi": [
+                "माउंटस्टुअर्ट एल्फिंस्टन",
+                "रणजीत गुहा",
+                "विन्सेंट स्मिथ",
+                "जेम्स मिल"
+              ],
+              "e_hi": "जेम्स मिल, माउंटस्टुअर्ट एल्फिंस्टन और विन्सेंट स्मिथ औपनिवेशिक इतिहास-लेखन के उद्धृत उदाहरण हैं। इसके विपरीत, रणजीत गुहा ने 1980 के दशक के आरंभ में अभिजनवादी ऐतिहासिक परंपराओं, जिनमें औपनिवेशिक इतिहास-लेखन भी शामिल है, की आलोचना के रूप में उपाश्रयी (सबाल्टर्न) इतिहास-लेखन की धारा की स्थापना की।"
             },
             {
               "q": "With reference to the Nationalist approach/historiography of Indian history, which one of the following statements is correct?",
@@ -75732,7 +75748,15 @@
                 "R.C. Majumdar and Tara Chand were prominent subaltern historians who relied on oral testimonies of peasants to reconstruct a grassroots history of the national movement independent of elite leadership"
               ],
               "a": 2,
-              "e": "The text explicitly states that nationalist historians of MODERN India did not exist before 1947 — pre-independence nationalist historiography focused on ancient and medieval India. R.C. Majumdar and Tara Chand were noted NATIONALIST (not Marxist) historians of modern India, and the nationalist approach developed specifically as a response to and in confrontation with the colonial approach."
+              "e": "The text explicitly states that nationalist historians of MODERN India did not exist before 1947 — pre-independence nationalist historiography focused on ancient and medieval India. R.C. Majumdar and Tara Chand were noted NATIONALIST (not Marxist) historians of modern India, and the nationalist approach developed specifically as a response to and in confrontation with the colonial approach.",
+              "q_hi": "भारतीय इतिहास के राष्ट्रवादी उपागम/इतिहास-लेखन के संदर्भ में निम्नलिखित में से कौन-सा एक कथन सही है?",
+              "o_hi": [
+                "आधुनिक भारत का राष्ट्रवादी इतिहास-लेखन 1930 के दशक में सीधे मार्क्सवादी इतिहास-लेखन से विकसित हुआ, जिसने ब्रिटिश शासन के आर्थिक लाभों के औपनिवेशिक दावों को चुनौती देने के लिए उसके वर्ग-संघर्ष के ढाँचे को अपनाया",
+                "राष्ट्रवादी उपागम मुख्यतः औपनिवेशिक इतिहास-लेखन के विस्तार के रूप में विकसित हुआ, जिसने उसी कालक्रम-विभाजन और स्रोतों को बनाए रखा तथा केवल ब्रिटिश शासन संबंधी उसके कुछ मूल्य-निर्णयों को उलट दिया",
+                "आधुनिक भारत के राष्ट्रवादी इतिहासकार 1947 से पहले अस्तित्व में नहीं थे; स्वतंत्रता से पूर्व राष्ट्रवादी इतिहास-लेखन मुख्यतः भारतीय इतिहास के प्राचीन और मध्यकालीन काल से संबंधित था",
+                "आर.सी. मजूमदार और ताराचंद प्रमुख उपाश्रयी इतिहासकार थे, जिन्होंने अभिजन नेतृत्व से स्वतंत्र, राष्ट्रीय आंदोलन के जमीनी इतिहास के पुनर्निर्माण के लिए किसानों की मौखिक गवाहियों पर भरोसा किया"
+              ],
+              "e_hi": "पाठ में स्पष्ट रूप से कहा गया है कि आधुनिक भारत के राष्ट्रवादी इतिहासकार 1947 से पहले अस्तित्व में नहीं थे — स्वतंत्रता-पूर्व राष्ट्रवादी इतिहास-लेखन प्राचीन और मध्यकालीन भारत पर केंद्रित था। आर.सी. मजूमदार और ताराचंद आधुनिक भारत के प्रसिद्ध राष्ट्रवादी (मार्क्सवादी नहीं) इतिहासकार थे, और राष्ट्रवादी उपागम विशेष रूप से औपनिवेशिक उपागम की प्रतिक्रिया में और उसके टकराव में विकसित हुआ।"
             },
             {
               "q": "Consider the following economic critics of colonial rule active in the last quarter of the 19th century, associated with developing a scientific critique of the adverse economic effects of British rule in India:\n1. Dadabhai Naoroji\n2. M.G. Ranade\n3. R.C. Dutt\n4. G.K. Gokhale\nHow many of the above are correctly identified as such early nationalist economic critics?",
@@ -75743,7 +75767,15 @@
                 "Only two"
               ],
               "a": 0,
-              "e": "All four — along with G.V. Joshi, K.T. Telang, and D.E. Wacha — are cited as the group of nationalists who developed a detailed and scientific critique of colonialism's adverse economic aspects in the late 19th century."
+              "e": "All four — along with G.V. Joshi, K.T. Telang, and D.E. Wacha — are cited as the group of nationalists who developed a detailed and scientific critique of colonialism's adverse economic aspects in the late 19th century.",
+              "q_hi": "19वीं शताब्दी की अंतिम तिमाही में सक्रिय औपनिवेशिक शासन के निम्नलिखित आर्थिक आलोचकों पर विचार कीजिए, जो भारत में ब्रिटिश शासन के प्रतिकूल आर्थिक प्रभावों की वैज्ञानिक आलोचना विकसित करने से संबद्ध थे:\n1. दादाभाई नौरोजी\n2. एम.जी. रानाडे\n3. आर.सी. दत्त\n4. जी.के. गोखले\nउपर्युक्त में से कितने सही रूप में ऐसे प्रारंभिक राष्ट्रवादी आर्थिक आलोचकों के रूप में चिह्नित किए गए हैं?",
+              "o_hi": [
+                "चारों",
+                "केवल तीन",
+                "केवल एक",
+                "केवल दो"
+              ],
+              "e_hi": "चारों — जी.वी. जोशी, के.टी. तेलंग और डी.ई. वाचा के साथ — उन राष्ट्रवादियों के समूह के रूप में उद्धृत किए जाते हैं जिन्होंने 19वीं शताब्दी के उत्तरार्ध में उपनिवेशवाद के प्रतिकूल आर्थिक पहलुओं की विस्तृत और वैज्ञानिक आलोचना विकसित की।"
             },
             {
               "q": "Which one of the following pairs of an early account of the Indian national movement and its author is correctly matched, as per the book's classification of 'nationalist leaders (not historians)'?",
@@ -75754,7 +75786,15 @@
                 "Pattabhi Sitaramayya — an account of the national movement"
               ],
               "a": 3,
-              "e": "Pattabhi Sitaramayya (along with R.G. Pradhan, A.C. Mazumdar, and J.L. Nehru) is cited as a nationalist LEADER (not a professional historian) who wrote an account of the national movement. R.C. Majumdar was a nationalist HISTORIAN, A.R. Desai a Marxist historian, and Ranajit Guha the founder of the Subaltern school — none of these three are the 'leader, not historian' category referenced."
+              "e": "Pattabhi Sitaramayya (along with R.G. Pradhan, A.C. Mazumdar, and J.L. Nehru) is cited as a nationalist LEADER (not a professional historian) who wrote an account of the national movement. R.C. Majumdar was a nationalist HISTORIAN, A.R. Desai a Marxist historian, and Ranajit Guha the founder of the Subaltern school — none of these three are the 'leader, not historian' category referenced.",
+              "q_hi": "भारतीय राष्ट्रीय आंदोलन के किसी प्रारंभिक विवरण और उसके लेखक का निम्नलिखित में से कौन-सा युग्म सही सुमेलित है, जैसा कि पुस्तक के 'राष्ट्रवादी नेता (इतिहासकार नहीं)' के वर्गीकरण के अनुसार है?",
+              "o_hi": [
+                "आर.सी. मजूमदार — राष्ट्रीय आंदोलन का एक विवरण, इतिहासकार के बजाय राष्ट्रवादी नेता होने के नाते",
+                "ए.आर. देसाई — राष्ट्रीय आंदोलन का एक विवरण, इतिहासकार के बजाय राष्ट्रवादी नेता होने के नाते",
+                "रणजीत गुहा — राष्ट्रीय आंदोलन का एक विवरण, इतिहासकार के बजाय राष्ट्रवादी नेता होने के नाते",
+                "पट्टाभि सीतारमैया — राष्ट्रीय आंदोलन का एक विवरण"
+              ],
+              "e_hi": "पट्टाभि सीतारमैया (आर.जी. प्रधान, ए.सी. मजूमदार और जे.एल. नेहरू के साथ) एक राष्ट्रवादी नेता (पेशेवर इतिहासकार नहीं) के रूप में उद्धृत किए जाते हैं, जिन्होंने राष्ट्रीय आंदोलन का विवरण लिखा। आर.सी. मजूमदार राष्ट्रवादी इतिहासकार थे, ए.आर. देसाई मार्क्सवादी इतिहासकार थे, और रणजीत गुहा उपाश्रयी धारा के संस्थापक थे — इन तीनों में से कोई भी संदर्भित 'नेता, इतिहासकार नहीं' श्रेणी में नहीं आता।"
             },
             {
               "q": "Which one of the following pairs of a Marxist historiographical work and its author/year of first publication is correctly matched?",
@@ -75765,7 +75805,15 @@
                 "India Today — Rajni Palme Dutt, first published in England in 1940 (later published in India in 1947)"
               ],
               "a": 3,
-              "e": "India Today by Rajni Palme Dutt was first published in England in 1940 (for the Left Book Club) and later published in India in 1947. Social Background of Indian Nationalism was written by A.R. Desai (not Dutt) and first published in 1948, not 1940 or 1950."
+              "e": "India Today by Rajni Palme Dutt was first published in England in 1940 (for the Left Book Club) and later published in India in 1947. Social Background of Indian Nationalism was written by A.R. Desai (not Dutt) and first published in 1948, not 1940 or 1950.",
+              "q_hi": "किसी मार्क्सवादी इतिहास-लेखन कृति और उसके लेखक/प्रथम प्रकाशन वर्ष का निम्नलिखित में से कौन-सा एक युग्म सही सुमेलित है?",
+              "o_hi": [
+                "सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज़्म — भारत की स्वतंत्रता के बाद 1950 में ही पहली बार प्रकाशित",
+                "इंडिया टुडे — ए.आर. देसाई, पहली बार 1948 में प्रकाशित",
+                "सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज़्म — रजनी पाम दत्त, पहली बार 1940 में प्रकाशित",
+                "इंडिया टुडे — रजनी पाम दत्त, पहली बार 1940 में इंग्लैंड में प्रकाशित (बाद में 1947 में भारत में प्रकाशित)"
+              ],
+              "e_hi": "रजनी पाम दत्त की 'इंडिया टुडे' पहली बार 1940 में इंग्लैंड में (लेफ्ट बुक क्लब के लिए) प्रकाशित हुई और बाद में 1947 में भारत में प्रकाशित हुई। 'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज़्म' ए.आर. देसाई (दत्त नहीं) द्वारा लिखी गई थी और पहली बार 1948 में प्रकाशित हुई, न कि 1940 या 1950 में।"
             },
             {
               "q": "Which one of the following criticisms has the Marxist historian Sumit Sarkar levelled against Rajni Palme Dutt's historiographical paradigm?",
@@ -75776,7 +75824,15 @@
                 "That Dutt's account of the national movement borrowed uncritically from colonial administrative records, presenting the Congress leadership's version of events without independent class analysis"
               ],
               "a": 2,
-              "e": "Sumit Sarkar criticised R.P. Dutt's paradigm as a 'simplistic version of the Marxian class approach', viewing nationalist leaders (the intelligentsia) as a kind of proxy for passive social forces with which they had little organic connection — Dutt's actual shortcoming, per the text, was an inability to fully integrate the primary anti-imperialist contradiction with secondary inner class contradictions, tending to over-emphasise the latter, not ignore imperialism."
+              "e": "Sumit Sarkar criticised R.P. Dutt's paradigm as a 'simplistic version of the Marxian class approach', viewing nationalist leaders (the intelligentsia) as a kind of proxy for passive social forces with which they had little organic connection — Dutt's actual shortcoming, per the text, was an inability to fully integrate the primary anti-imperialist contradiction with secondary inner class contradictions, tending to over-emphasise the latter, not ignore imperialism.",
+              "q_hi": "मार्क्सवादी इतिहासकार सुमित सरकार ने रजनी पाम दत्त के इतिहास-लेखन प्रतिमान की किस आलोचना को प्रस्तुत किया है?",
+              "o_hi": [
+                "कि दत्त के प्रतिमान ने किसानों के बीच जाति और लैंगिक विभाजनों को अत्यधिक महत्त्व दिया और उन्हें राष्ट्रीय आंदोलन की दिशा तय करने में वर्ग-संबंधों से अधिक निर्णायक माना",
+                "कि दत्त के प्रतिमान ने साम्राज्यवाद-विरोधी अंतर्विरोध को वर्ग-संघर्ष में समाहित कर दिया और राष्ट्रीय नेताओं को पहले से संगठित तथा जैविक रूप से जुड़े सर्वहारा वर्ग के प्रत्यक्ष प्रतिनिधि माना",
+                "कि यह 'मार्क्सवादी वर्ग-उपागम का सरलीकृत रूप' है, जिसमें राष्ट्रवादी नेता उन अब तक निष्क्रिय सामाजिक शक्तियों के प्रतिनिधि जैसे कार्य करते हैं, जिनसे उनका जैविक संबंध बहुत कम था",
+                "कि दत्त के राष्ट्रीय आंदोलन संबंधी विवरण ने औपनिवेशिक प्रशासनिक अभिलेखों से बिना आलोचनात्मक दृष्टि के सामग्री ली और स्वतंत्र वर्ग-विश्लेषण के बिना कांग्रेस नेतृत्व के घटनाक्रम के संस्करण को प्रस्तुत किया"
+              ],
+              "e_hi": "सुमित सरकार ने आर.पी. दत्त के प्रतिमान की आलोचना 'मार्क्सवादी वर्ग-उपागम के सरलीकृत रूप' के रूप में की, जिसमें राष्ट्रवादी नेताओं (बुद्धिजीवी वर्ग) को उन निष्क्रिय सामाजिक शक्तियों का एक प्रकार का प्रतिनिधि माना गया जिनसे उनका जैविक संबंध बहुत कम था — पाठ के अनुसार दत्त की वास्तविक कमी प्राथमिक साम्राज्यवाद-विरोधी अंतर्विरोध को गौण आंतरिक वर्ग-अंतर्विरोधों के साथ पूरी तरह समेकित करने में असमर्थता थी, जिससे वे बाद वाले पर अत्यधिक बल देने लगे, न कि साम्राज्यवाद की उपेक्षा करने लगे।"
             },
             {
               "q": "A.R. Desai's analysis of the growth of the Indian national movement structured it around how many distinct phases, each based on the particular social classes that supported and sustained the movement at that stage?",
@@ -75787,7 +75843,15 @@
                 "Five"
               ],
               "a": 3,
-              "e": "A.R. Desai traced the growth of the national movement in FIVE phases, each phase defined by the particular social classes that supported and sustained it at that stage."
+              "e": "A.R. Desai traced the growth of the national movement in FIVE phases, each phase defined by the particular social classes that supported and sustained it at that stage.",
+              "q_hi": "ए.आर. देसाई ने भारतीय राष्ट्रीय आंदोलन के विकास का विश्लेषण कितने भिन्न चरणों के आधार पर किया, जिनमें से प्रत्येक उन विशिष्ट सामाजिक वर्गों पर आधारित था जिन्होंने उस चरण में आंदोलन का समर्थन और संपोषण किया?",
+              "o_hi": [
+                "तीन",
+                "सात",
+                "दो",
+                "पाँच"
+              ],
+              "e_hi": "ए.आर. देसाई ने राष्ट्रीय आंदोलन के विकास को पाँच चरणों में रेखांकित किया, जिनमें से प्रत्येक चरण उन विशिष्ट सामाजिक वर्गों द्वारा परिभाषित था जिन्होंने उस चरण में उसका समर्थन और संपोषण किया।"
             },
             {
               "q": "With reference to the Subaltern school of historiography, founded under the editorship of Ranajit Guha in the early 1980s, which one of the following statements is correct?",
@@ -75798,7 +75862,15 @@
                 "It argues that Indian historiography, prior to its emergence, had a distinctly subaltern rather than elitist bias, focusing chiefly on the autonomous political actions of peasants, workers and tribal groups"
               ],
               "a": 2,
-              "e": "The Subaltern school posits an elite-versus-subaltern contradiction as fundamental (not simply colonialism-versus-Indian-people), explicitly rejects the Marxist class-based framework since capitalism was still nascent, and views the INC-led movement as an elite-dominated 'bogus' national movement rather than a genuine all-class struggle — its founding premise was that PRIOR Indian historiography (including Marxist writing) had an ELITIST bias, which it sought to correct."
+              "e": "The Subaltern school posits an elite-versus-subaltern contradiction as fundamental (not simply colonialism-versus-Indian-people), explicitly rejects the Marxist class-based framework since capitalism was still nascent, and views the INC-led movement as an elite-dominated 'bogus' national movement rather than a genuine all-class struggle — its founding premise was that PRIOR Indian historiography (including Marxist writing) had an ELITIST bias, which it sought to correct.",
+              "q_hi": "1980 के दशक के आरंभ में रणजीत गुहा के संपादन में स्थापित उपाश्रयी (सबाल्टर्न) इतिहास-लेखन धारा के संदर्भ में निम्नलिखित में से कौन-सा एक कथन सही है?",
+              "o_hi": [
+                "यह भारतीय राष्ट्रीय कांग्रेस के नेतृत्व वाले आंदोलन को वास्तव में एकीकृत, सर्ववर्गीय साम्राज्यवाद-विरोधी संघर्ष मानती है, जिसमें अभिजन और उपाश्रयी हित एक समान औपनिवेशिक विरोधी के विरुद्ध निर्बाध रूप से एकजुट हो गए",
+                "यह भारतीय राष्ट्रवाद के लिए प्राथमिक व्याख्यात्मक ढाँचे के रूप में वर्ग-आधारित शोषण के मार्क्सवादी सिद्धांत का समर्थन करती है और किसानों तथा श्रमिकों की चेतना को वर्गीय स्थिति की प्रत्यक्ष अभिव्यक्ति मानती है",
+                "यह मानती है कि औपनिवेशिक भारत में मूल अंतर्विरोध अभिजन (भारतीय और विदेशी) तथा उपाश्रयी समूहों के बीच था, और इस विचार को अस्वीकार करती है कि भारतीय समाज का विश्लेषण पूरी तरह वर्ग के संदर्भ में किया जा सकता है, क्योंकि उस समय पूँजीवाद केवल प्रारंभिक अवस्था में था",
+                "यह तर्क देती है कि अपने उद्भव से पहले भारतीय इतिहास-लेखन में अभिजनवादी के बजाय स्पष्ट रूप से उपाश्रयी पूर्वाग्रह था, जो मुख्यतः किसानों, श्रमिकों और जनजातीय समूहों की स्वायत्त राजनीतिक कार्रवाइयों पर केंद्रित था"
+              ],
+              "e_hi": "उपाश्रयी धारा अभिजन बनाम उपाश्रयी अंतर्विरोध को मूलभूत मानती है (केवल उपनिवेशवाद बनाम भारतीय जनता नहीं), मार्क्सवादी वर्ग-आधारित ढाँचे को स्पष्ट रूप से अस्वीकार करती है क्योंकि पूँजीवाद तब भी प्रारंभिक अवस्था में था, और कांग्रेस के नेतृत्व वाले आंदोलन को वास्तविक सर्ववर्गीय संघर्ष के बजाय अभिजन-प्रधान 'छद्म' राष्ट्रीय आंदोलन मानती है — इसकी स्थापना का मूल आधार यह था कि पूर्ववर्ती भारतीय इतिहास-लेखन (मार्क्सवादी लेखन सहित) में अभिजनवादी पूर्वाग्रह था, जिसे वह सुधारना चाहती थी।"
             },
             {
               "q": "According to Subaltern historiography, Indian society during the colonial period did NOT experience a single, unified anti-imperialist national movement. Instead, it identifies which one of the following as the two distinct 'streams'?",
@@ -75809,7 +75881,15 @@
                 "A genuine anti-imperialist stream of the subalterns, and a 'bogus' elite-led national movement centred on the 'official' leadership of the Indian National Congress"
               ],
               "a": 3,
-              "e": "Subaltern historiography posits two distinct streams: the genuine anti-imperialist stream of subaltern groups, and a 'bogus' elite-dominated national movement, which it views as essentially a cloak for an elite struggle for power under the INC's 'official' leadership — this framework is distinct from a Hindu-Muslim, Marxist class-based, or rural-urban dichotomy."
+              "e": "Subaltern historiography posits two distinct streams: the genuine anti-imperialist stream of subaltern groups, and a 'bogus' elite-dominated national movement, which it views as essentially a cloak for an elite struggle for power under the INC's 'official' leadership — this framework is distinct from a Hindu-Muslim, Marxist class-based, or rural-urban dichotomy.",
+              "q_hi": "उपाश्रयी इतिहास-लेखन के अनुसार, औपनिवेशिक काल में भारतीय समाज ने किसी एकल, एकीकृत साम्राज्यवाद-विरोधी राष्ट्रीय आंदोलन का अनुभव नहीं किया। इसके बजाय, यह निम्नलिखित में से किसे दो भिन्न 'धाराओं' के रूप में चिह्नित करता है?",
+              "o_hi": [
+                "सांप्रदायिक इतिहास-लेखन द्वारा धार्मिक पहचान की व्याख्या में निहित एक हिंदू राष्ट्रवादी धारा, और एक प्रतिद्वंद्वी मुस्लिम राष्ट्रवादी धारा, जिन्होंने मिलकर औपनिवेशिक-विरोधी राजनीति का स्वरूप निर्धारित किया",
+                "औद्योगिक श्रमिक वर्ग की चेतना से संचालित एक मार्क्सवादी सर्वहारा धारा, और संपत्तिधारी हितों की रक्षा करने के इच्छुक कांग्रेस नेताओं द्वारा प्रतिनिधित्व की गई एक बुर्जुआ पूँजीवादी धारा",
+                "जमींदारों के विरुद्ध किसानों की शिकायतों के इर्द-गिर्द संगठित एक ग्रामीण कृषि धारा, और औपनिवेशिक पूँजी के साथ कारखाना मजदूरों के विवादों के इर्द-गिर्द संगठित एक शहरी औद्योगिक धारा",
+                "उपाश्रयी वर्गों की एक वास्तविक साम्राज्यवाद-विरोधी धारा, और भारतीय राष्ट्रीय कांग्रेस के 'आधिकारिक' नेतृत्व पर केंद्रित अभिजन-नेतृत्व वाला एक 'छद्म' राष्ट्रीय आंदोलन"
+              ],
+              "e_hi": "उपाश्रयी इतिहास-लेखन दो भिन्न धाराएँ मानता है: उपाश्रयी समूहों की वास्तविक साम्राज्यवाद-विरोधी धारा, और एक 'छद्म' अभिजन-प्रधान राष्ट्रीय आंदोलन, जिसे वह मूलतः कांग्रेस के 'आधिकारिक' नेतृत्व के अधीन सत्ता के लिए अभिजन संघर्ष का आवरण मानता है — यह ढाँचा हिंदू-मुस्लिम, मार्क्सवादी वर्ग-आधारित, या ग्रामीण-शहरी द्विभाजन से भिन्न है।"
             }
           ],
           "test2": [
@@ -75822,7 +75902,15 @@
                 "It emphasises the shared, syncretic cultural heritage of Hindus and Muslims across medieval and modern India, highlighting composite traditions like the Bhakti and Sufi movements as the norm rather than the exception"
               ],
               "a": 2,
-              "e": "The Communalist approach frames India's medieval history as a continuous Hindu-Muslim conflict, portraying the two communities as permanently hostile and mutually antagonistic — a view the book notes ultimately fed into mutual hatred, communal riots, and contributed to the Partition of India; it is distinct from, and unrelated to, Marxist class analysis or caste-focused frameworks."
+              "e": "The Communalist approach frames India's medieval history as a continuous Hindu-Muslim conflict, portraying the two communities as permanently hostile and mutually antagonistic — a view the book notes ultimately fed into mutual hatred, communal riots, and contributed to the Partition of India; it is distinct from, and unrelated to, Marxist class analysis or caste-focused frameworks.",
+              "q_hi": "भारतीय इतिहास-लेखन का 'सांप्रदायिक' उपागम, जो औपनिवेशिक काल के इतिहास-लेखन और मध्यकालीन भारत की पाठ्यपुस्तकों पर बहुत अधिक निर्भर करता है, निम्नलिखित में से किस एक मत की विशेषता से युक्त है?",
+              "o_hi": [
+                "यह मुख्यतः धर्म-आधारित के बजाय जाति-आधारित सामाजिक विभाजनों पर केंद्रित है, और वर्ण तथा जाति की श्रेणीबद्धताओं को मध्यकालीन भारत में राजनीतिक गुटबंदी के मुख्य निर्धारक मानता है",
+                "इसे मार्क्सवादी इतिहासकारों ने वर्ग-आधारित विश्लेषण के विस्तार के रूप में विकसित किया, जिसमें धार्मिक पहचान को जमींदारों और किसानों के बीच अंतर्निहित आर्थिक विरोधों की केवल सतही अभिव्यक्ति माना गया",
+                "हिंदुओं और मुसलमानों को परस्पर विरोधी हितों वाले स्थायी, आपस में शत्रुतापूर्ण समूहों के रूप में चित्रित किया जाता है, और भारत के मध्यकालीन इतिहास को हिंदू-मुस्लिम संघर्ष की एक अनवरत कहानी के रूप में प्रस्तुत किया जाता है",
+                "यह मध्यकालीन और आधुनिक भारत में हिंदुओं और मुसलमानों की साझा, समन्वयात्मक सांस्कृतिक विरासत पर बल देता है, और भक्ति तथा सूफी आंदोलनों जैसी मिश्रित परंपराओं को अपवाद के बजाय सामान्य नियम के रूप में उजागर करता है"
+              ],
+              "e_hi": "सांप्रदायिक उपागम भारत के मध्यकालीन इतिहास को निरंतर हिंदू-मुस्लिम संघर्ष के रूप में प्रस्तुत करता है और दोनों समुदायों को स्थायी रूप से शत्रुतापूर्ण तथा परस्पर विरोधी चित्रित करता है — पुस्तक के अनुसार इस मत ने अंततः आपसी घृणा, सांप्रदायिक दंगों को बढ़ावा दिया और भारत के विभाजन में योगदान दिया; यह मार्क्सवादी वर्ग-विश्लेषण या जाति-केंद्रित ढाँचों से भिन्न और असंबंधित है।"
             },
             {
               "q": "According to the Cambridge School's interpretation of Indian nationalism, which one of the following statements is correct?",
@@ -75833,7 +75921,15 @@
                 "Indian nationalism arose out of ideological and moral opposition to colonial exploitation, with leaders motivated chiefly by principled resistance rather than any pursuit of office or patronage"
               ],
               "a": 0,
-              "e": "The Cambridge School views the primary contradiction as being AMONG Indians themselves (competing for British-distributed benefits), framing nationalist leaders as driven by a quest for power and material gain rather than genuine anti-colonial conviction — this view has in fact been criticised by many scholars for reducing nationalism to mere 'animal politics' by stripping out ideals/mind from human behaviour."
+              "e": "The Cambridge School views the primary contradiction as being AMONG Indians themselves (competing for British-distributed benefits), framing nationalist leaders as driven by a quest for power and material gain rather than genuine anti-colonial conviction — this view has in fact been criticised by many scholars for reducing nationalism to mere 'animal politics' by stripping out ideals/mind from human behaviour.",
+              "q_hi": "भारतीय राष्ट्रवाद की कैम्ब्रिज स्कूल की व्याख्या के अनुसार निम्नलिखित में से कौन-सा एक कथन सही है?",
+              "o_hi": [
+                "औपनिवेशिक शासन के अंतर्गत मूल अंतर्विरोध स्वयं भारतीयों के बीच था, जिसमें राष्ट्रवादी नेता वास्तविक औपनिवेशिक-विरोधी संघर्ष के बजाय सत्ता की चाह और अंग्रेजों द्वारा वितरित भौतिक लाभों से प्रेरित थे",
+                "इस स्कूल को मार्क्सवादी और राष्ट्रवादी दोनों इतिहासकारों की निरंतर आलोचना का सामना करना पड़ा है, फिर भी भारतीय अभिजनों के बीच गुटों और संरक्षक-आश्रित (पैट्रन-क्लाइंट) नेटवर्क का पता लगाने की इसकी मूल पद्धति इसका निर्णायक योगदान बनी हुई है",
+                "मूल अंतर्विरोध ब्रिटिश साम्राज्यवाद और एक एकीकृत समग्र के रूप में भारतीय जनता के बीच था, जिसमें राष्ट्रवादी नेता साझा औपनिवेशिक-विरोधी चेतना के प्रामाणिक प्रतिनिधि थे",
+                "भारतीय राष्ट्रवाद औपनिवेशिक शोषण के विरुद्ध वैचारिक और नैतिक विरोध से उत्पन्न हुआ, जिसमें नेता पद या संरक्षण की किसी चाह के बजाय मुख्यतः सैद्धांतिक प्रतिरोध से प्रेरित थे"
+              ],
+              "e_hi": "कैम्ब्रिज स्कूल प्राथमिक अंतर्विरोध को स्वयं भारतीयों के बीच (अंग्रेजों द्वारा वितरित लाभों के लिए प्रतिस्पर्धा करते हुए) मानता है, और राष्ट्रवादी नेताओं को वास्तविक औपनिवेशिक-विरोधी आस्था के बजाय सत्ता और भौतिक लाभ की चाह से प्रेरित बताता है — वास्तव में अनेक विद्वानों ने इस मत की आलोचना की है कि यह मानव व्यवहार से आदर्शों/विचारों को हटाकर राष्ट्रवाद को मात्र 'पाशविक राजनीति' तक सीमित कर देता है।"
             },
             {
               "q": "Proponents of the Liberal and Neo-Liberal interpretation of colonial economic history, such as Patrick O'Brien, Hopkins and Cain, argue which one of the following?",
@@ -75844,7 +75940,15 @@
                 "Investment in Indian railways significantly accelerated Britain's own industrial development, channelling capital and technical expertise back into expanding 'new' industries such as steel and engineering"
               ],
               "a": 1,
-              "e": "The Liberal/Neo-Liberal interpretation (O'Brien, Hopkins, Cain) argues that colonial economic exploitation was NOT necessarily beneficial to the British people as a whole — capital diverted to overseas colonial investment (like Indian railways) may have discouraged domestic investment and delayed development of newer industries within Britain itself, a view distinct from both a purely triumphalist colonial narrative and the Marxist class-conflict framework."
+              "e": "The Liberal/Neo-Liberal interpretation (O'Brien, Hopkins, Cain) argues that colonial economic exploitation was NOT necessarily beneficial to the British people as a whole — capital diverted to overseas colonial investment (like Indian railways) may have discouraged domestic investment and delayed development of newer industries within Britain itself, a view distinct from both a purely triumphalist colonial narrative and the Marxist class-conflict framework.",
+              "q_hi": "औपनिवेशिक आर्थिक इतिहास की उदारवादी और नव-उदारवादी व्याख्या के समर्थक, जैसे पैट्रिक ओ'ब्रायन, हॉपकिंस और केन, निम्नलिखित में से किस एक का तर्क देते हैं?",
+              "o_hi": [
+                "औपनिवेशिक शोषण साधारण ब्रिटिश श्रमिक वर्ग के लिए अत्यधिक लाभदायक था, क्योंकि भारतीय व्यापार और रेलवे निवेश से प्राप्त लाभ ऊँची मजदूरी और घरेलू रोजगार के विस्तार के रूप में पुनर्वितरित हुए",
+                "उपनिवेशों का आर्थिक शोषण समग्र रूप से ब्रिटिश जनता के लिए लाभदायक नहीं था, क्योंकि विदेशी पूँजी निवेश (जैसे भारतीय रेलवे में) ने संभवतः घरेलू निवेश को हतोत्साहित किया और ब्रिटेन में 'नए' उद्योगों के विकास में विलंब किया",
+                "यह स्कूल मार्क्सवादी इस मत से सहमत है कि उपनिवेशवाद मुख्यतः ब्रिटेन के भीतर वर्ग-संघर्ष से संचालित था, जिसमें महानगरीय पूँजीपति वर्ग ने साम्राज्य का उपयोग मुख्यतः घरेलू श्रमिक असंतोष को दबाने के लिए किया",
+                "भारतीय रेलवे में निवेश ने ब्रिटेन के अपने औद्योगिक विकास को उल्लेखनीय रूप से तेज किया, जिससे पूँजी और तकनीकी विशेषज्ञता इस्पात और इंजीनियरिंग जैसे विस्तारित 'नए' उद्योगों में लौटी"
+              ],
+              "e_hi": "उदारवादी/नव-उदारवादी व्याख्या (ओ'ब्रायन, हॉपकिंस, केन) तर्क देती है कि औपनिवेशिक आर्थिक शोषण समग्र रूप से ब्रिटिश जनता के लिए आवश्यक रूप से लाभदायक नहीं था — भारतीय रेलवे जैसे विदेशी औपनिवेशिक निवेश की ओर मोड़ी गई पूँजी ने संभवतः घरेलू निवेश को हतोत्साहित किया और स्वयं ब्रिटेन के भीतर नए उद्योगों के विकास में विलंब किया; यह मत विशुद्ध विजयवादी औपनिवेशिक आख्यान और मार्क्सवादी वर्ग-संघर्ष ढाँचे, दोनों से भिन्न है।"
             },
             {
               "q": "With reference to Feminist historiography of Modern India, consider the following statements:\n1. Its emergence is linked to the women's movement of the 1970s, which provided the impetus for women's studies in India.\n2. Pandita Ramabai's 'The High Caste Hindu Woman' (1887) and Katherine Mayo's 'Mother India' (1927) are cited as colonial-period works on the women's question that attracted international attention.\n3. Feminist historiography's research focus has included how colonial legal structures affected women's lives and how denial of ownership of productive resources shaped women's vulnerability.\nWhich of the statements given above is/are correct?",
@@ -75855,7 +75959,15 @@
                 "2 and 3 only"
               ],
               "a": 0,
-              "e": "All three statements are correct — Feminist historiography traces its roots to the 1970s women's movement, cites both Ramabai's and Mayo's colonial-era works as internationally significant, and has focused research on colonial legal structures and resource-ownership denial as shapers of women's vulnerability and gender relations."
+              "e": "All three statements are correct — Feminist historiography traces its roots to the 1970s women's movement, cites both Ramabai's and Mayo's colonial-era works as internationally significant, and has focused research on colonial legal structures and resource-ownership denial as shapers of women's vulnerability and gender relations.",
+              "q_hi": "आधुनिक भारत के नारीवादी इतिहास-लेखन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका उद्भव 1970 के दशक के महिला आंदोलन से जुड़ा है, जिसने भारत में महिला अध्ययन को प्रेरणा दी।\n2. पंडिता रमाबाई की 'द हाई कास्ट हिंदू वूमन' (1887) और कैथरीन मेयो की 'मदर इंडिया' (1927) को महिला प्रश्न पर औपनिवेशिक काल की ऐसी कृतियों के रूप में उद्धृत किया जाता है, जिन्होंने अंतरराष्ट्रीय ध्यान आकर्षित किया।\n3. नारीवादी इतिहास-लेखन के शोध-केंद्र में यह शामिल रहा है कि औपनिवेशिक विधिक संरचनाओं ने महिलाओं के जीवन को कैसे प्रभावित किया और उत्पादक संसाधनों के स्वामित्व से वंचित किए जाने ने महिलाओं की असुरक्षा को कैसे आकार दिया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 1",
+                "केवल 1 और 2",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं — नारीवादी इतिहास-लेखन की जड़ें 1970 के दशक के महिला आंदोलन में हैं, यह रमाबाई और मेयो दोनों की औपनिवेशिक काल की कृतियों को अंतरराष्ट्रीय स्तर पर महत्त्वपूर्ण बताता है, और इसने औपनिवेशिक विधिक संरचनाओं तथा संसाधन-स्वामित्व से वंचित किए जाने को महिलाओं की असुरक्षा और लैंगिक संबंधों को आकार देने वाले कारकों के रूप में अपने शोध का केंद्र बनाया है।"
             },
             {
               "q": "Which one of the following is the correct chronological starting point associated with the emergence of the Subaltern school of historiography in India?",
@@ -75866,7 +75978,15 @@
                 "1885, with the founding of the Indian National Congress"
               ],
               "a": 0,
-              "e": "The Subaltern school began in the early 1980s under Ranajit Guha's editorship — distinct from the 1940 Marxist historiographical starting point (Dutt's India Today), the 1885 founding of the INC, or the 1970s emergence of the women's movement (which instead gave rise to Feminist historiography)."
+              "e": "The Subaltern school began in the early 1980s under Ranajit Guha's editorship — distinct from the 1940 Marxist historiographical starting point (Dutt's India Today), the 1885 founding of the INC, or the 1970s emergence of the women's movement (which instead gave rise to Feminist historiography).",
+              "q_hi": "भारत में उपाश्रयी इतिहास-लेखन धारा के उद्भव से संबद्ध सही कालानुक्रमिक आरंभ-बिंदु निम्नलिखित में से कौन-सा है?",
+              "o_hi": [
+                "1980 के दशक का आरंभ, रणजीत गुहा के संपादन में",
+                "1940, रजनी पाम दत्त की 'इंडिया टुडे' के प्रकाशन के साथ",
+                "1970 का दशक, महिला आंदोलन के उद्भव के साथ",
+                "1885, भारतीय राष्ट्रीय कांग्रेस की स्थापना के साथ"
+              ],
+              "e_hi": "उपाश्रयी धारा का आरंभ 1980 के दशक के आरंभ में रणजीत गुहा के संपादन में हुआ — यह 1940 के मार्क्सवादी इतिहास-लेखन के आरंभ-बिंदु (दत्त की इंडिया टुडे), 1885 में कांग्रेस की स्थापना, या 1970 के दशक में महिला आंदोलन के उद्भव (जिससे इसके बजाय नारीवादी इतिहास-लेखन उत्पन्न हुआ) से भिन्न है।"
             }
           ]
         }

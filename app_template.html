@@ -910,6 +910,24 @@ function escapeHtml(str){
   return d.innerHTML;
 }
 
+/* Splits "1. foo 2. bar 3. baz" into statements, accepting a marker only when it is the NEXT expected
+   number in sequence -- so years/figures such as "in 1739. 2. The union..." are not mistaken for items. */
+function splitNumbered(block){
+  const marks = [];
+  const re = /(^|\s)(\d{1,3})\.\s+/g;
+  let m, expected = 1;
+  while((m = re.exec(block)) !== null){
+    if(parseInt(m[2],10) === expected){
+      marks.push({n:m[2], start:m.index + m[1].length, textStart:re.lastIndex});
+      expected++;
+    }
+  }
+  return marks.map((mk,i)=>({
+    n: mk.n,
+    text: block.slice(mk.textStart, i+1<marks.length ? marks[i+1].start : block.length).trim()
+  })).filter(x=>x.text);
+}
+
 /* Detects UPSC-style "Consider the following statements: 1. ... 2. ... Which of the statements given
    above is/are correct?" questions and reformats them with the intro, each numbered statement, and the
    closing question each on their own line. Falls back to plain escaped text for regular questions. */
@@ -959,12 +977,7 @@ function formatQuestionHTML(raw){
       const text = lm[2].trim();
       if(text) listIItems.push({n:lm[1], text});
     }
-    const listIIItems = [];
-    const numRe2 = /(\d+)\.\s+([\s\S]*?)(?=(?:\s\d+\.\s+)|$)/g;
-    while((lm = numRe2.exec(listIIBlock)) !== null){
-      const text = lm[2].trim();
-      if(text) listIIItems.push({n:lm[1], text});
-    }
+    const listIIItems = splitNumbered(listIIBlock);
 
     if(listIItems.length >= 2 && listIIItems.length >= 2){
       let html = '';
@@ -995,13 +1008,7 @@ function formatQuestionHTML(raw){
   const intro = body.slice(0, firstStmtMatch.index).trim();
   const stmtBlock = body.slice(firstStmtMatch.index).trim();
 
-  const stmts = [];
-  const re = /(\d+)\.\s+([\s\S]*?)(?=(?:\s\d+\.\s+)|$)/g;
-  let m;
-  while((m = re.exec(stmtBlock)) !== null){
-    const text = m[2].trim();
-    if(text) stmts.push({n:m[1], text});
-  }
+  const stmts = splitNumbered(stmtBlock);
   if(stmts.length < 2) return escapeHtml(raw);
 
   /* If the primary tail-detector above missed it (e.g. "Which is/are correct?" or other
@@ -1094,6 +1101,16 @@ function renderQuestion(){
   }
 
   document.getElementById('q-text').innerHTML = formatQuestionHTML(qText(q));
+  /* Let the user know when Hindi is selected but this question has no translation yet. */
+  let note = document.getElementById('hi-missing-note');
+  if(!note){
+    note = document.createElement('div');
+    note.id = 'hi-missing-note';
+    note.style.cssText = 'font-size:0.8rem; color:#92400e; background:#fef3c7; border:1px solid #fde68a; border-radius:8px; padding:6px 10px; margin:-6px 0 12px;';
+    note.textContent = 'हिंदी अनुवाद इस प्रश्न के लिए अभी उपलब्ध नहीं है — Hindi translation is not available for this question yet.';
+    document.getElementById('q-text').parentNode.insertBefore(note, document.getElementById('q-text').nextSibling);
+  }
+  note.style.display = (currentLang === 'hi' && !q.q_hi) ? 'block' : 'none';
   const optsEl = document.getElementById('options');
   optsEl.innerHTML = '';
   const letters = ['A','B','C','D'];
