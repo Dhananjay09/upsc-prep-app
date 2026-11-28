@@ -75357,7 +75357,15 @@
                 "1 and 2 only"
               ],
               "a": 3,
-              "e": "Statements 1 and 2 correctly describe archives. Statement 3 is incorrect — the East India Company's records provide a detailed account of trading conditions for the period 1600-1857, i.e., BEFORE the Crown took over, not after 1857."
+              "e": "Statements 1 and 2 correctly describe archives. Statement 3 is incorrect — the East India Company's records provide a detailed account of trading conditions for the period 1600-1857, i.e., BEFORE the Crown took over, not after 1857.",
+              "q_hi": "'अभिलेखागार' (archives) को ऐतिहासिक स्रोत के रूप में मानते हुए निम्नलिखित कथनों पर विचार कीजिए:\n1. अभिलेखागार ऐतिहासिक अभिलेखों और दस्तावेज़ों के संग्रह को कहते हैं, जो प्रायः प्राथमिक स्रोत दस्तावेज़ होते हैं।\n2. अभिलेखागार के दस्तावेज़ प्रायः किसी प्रशासनिक, विधिक, सामाजिक या वाणिज्यिक गतिविधि के आवश्यक अंग के रूप में तैयार किए जाते हैं, भावी पीढ़ी तक सूचना पहुँचाने के सचेत उद्देश्य से नहीं लिखे जाते।\n3. ईस्ट इंडिया कंपनी के अभिलेख केवल 1857 के बाद की अवधि के लिए व्यापारिक परिस्थितियों का विस्तृत विवरण प्रदान करते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 2 और 3",
+                "केवल 1",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "कथन 1 और 2 अभिलेखागार का सही वर्णन करते हैं। कथन 3 गलत है — ईस्ट इंडिया कंपनी के अभिलेख 1600-1857 की अवधि, अर्थात् ब्रिटिश क्राउन द्वारा शासन अपने हाथ में लेने से पहले, की व्यापारिक परिस्थितियों का विस्तृत विवरण देते हैं, न कि 1857 के बाद की।"
             },
             {
               "q": "Official records relevant to the history of Modern India fall into four broad categories of archival material. Which one of the following is NOT among these four categories?",
@@ -75368,7 +75376,15 @@
                 "Foreign missionary society records exclusively"
               ],
               "a": 3,
-              "e": "The four categories are: (i) central government archives, (ii) state government archives, (iii) records of intermediate and subordinate authorities, and (iv) judicial records — with private archives and foreign archival sources treated as separate, additional categories. 'Foreign missionary society records' is not one of the four official categories, though such records (e.g., of the Church Missionary Society) are a valuable foreign/private source in their own right."
+              "e": "The four categories are: (i) central government archives, (ii) state government archives, (iii) records of intermediate and subordinate authorities, and (iv) judicial records — with private archives and foreign archival sources treated as separate, additional categories. 'Foreign missionary society records' is not one of the four official categories, though such records (e.g., of the Church Missionary Society) are a valuable foreign/private source in their own right.",
+              "q_hi": "आधुनिक भारत के इतिहास से संबंधित सरकारी अभिलेख अभिलेखीय सामग्री की चार व्यापक श्रेणियों में आते हैं। निम्नलिखित में से कौन-सा इन चार श्रेणियों में शामिल नहीं है?",
+              "o_hi": [
+                "केंद्र सरकार के अभिलेखागार, जिनमें राष्ट्रीय स्तर पर रखे गए मंत्रालयों और कार्यालयों के विभागीय अभिलेख शामिल हैं",
+                "न्यायिक अभिलेख, जिनमें ब्रिटिश भारत भर में कार्यरत विभिन्न न्यायालयों की कार्यवाहियाँ और कागज़ात शामिल हैं",
+                "राज्य सरकार के अभिलेखागार, जिनमें प्रांतीय और राज्य प्रशासनों द्वारा रखे गए विभागीय अभिलेख शामिल हैं",
+                "केवल विदेशी मिशनरी संस्थाओं के अभिलेख"
+              ],
+              "e_hi": "चार श्रेणियाँ हैं: (i) केंद्र सरकार के अभिलेखागार, (ii) राज्य सरकार के अभिलेखागार, (iii) मध्यवर्ती और अधीनस्थ प्राधिकरणों के अभिलेख, तथा (iv) न्यायिक अभिलेख — निजी अभिलेखागार और विदेशी अभिलेखीय स्रोतों को अलग, अतिरिक्त श्रेणियाँ माना जाता है। 'विदेशी मिशनरी संस्थाओं के अभिलेख' चार आधिकारिक श्रेणियों में शामिल नहीं हैं, यद्यपि ऐसे अभिलेख (जैसे चर्च मिशनरी सोसाइटी के) अपने आप में एक मूल्यवान विदेशी/निजी स्रोत हैं।"
             },
             {
               "q": "With reference to the National Archives of India and related records, consider the following statements:\n1. James Rennell was appointed the first Surveyor General of Bengal in 1767, marking the beginning of the scientific mapping of India by the Survey of India.\n2. A separate series of records called 'Home Political' was started in 1907 to deal exclusively with political and communal issues.\n3. The records of the Reforms Office are useful for studying India's constitutional developments from 1920 to 1937.\nWhich of the statements given above is/are correct?",
@@ -75379,7 +75395,15 @@
                 "2 and 3 only"
               ],
               "a": 0,
-              "e": "All three statements are correct — James Rennell's 1767 appointment marked the start of the Survey of India's scientific mapping; the Home Political series began in 1907, splitting off from the general home department's public series; and the Reforms Office records cover constitutional developments from 1920-1937."
+              "e": "All three statements are correct — James Rennell's 1767 appointment marked the start of the Survey of India's scientific mapping; the Home Political series began in 1907, splitting off from the general home department's public series; and the Reforms Office records cover constitutional developments from 1920-1937.",
+              "q_hi": "भारतीय राष्ट्रीय अभिलेखागार और संबंधित अभिलेखों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. जेम्स रेनेल को 1767 में बंगाल का पहला सर्वेयर जनरल नियुक्त किया गया था, जिससे भारतीय सर्वेक्षण विभाग द्वारा भारत के वैज्ञानिक मानचित्रण की शुरुआत हुई।\n2. केवल राजनीतिक और सांप्रदायिक मुद्दों से निपटने के लिए 1907 में 'होम पॉलिटिकल' नामक अभिलेखों की एक अलग शृंखला आरंभ की गई थी।\n3. सुधार कार्यालय (Reforms Office) के अभिलेख 1920 से 1937 तक भारत के संवैधानिक विकास के अध्ययन के लिए उपयोगी हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 1 और 2",
+                "केवल 1 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं — जेम्स रेनेल की 1767 की नियुक्ति से भारतीय सर्वेक्षण विभाग के वैज्ञानिक मानचित्रण की शुरुआत हुई; 'होम पॉलिटिकल' शृंखला 1907 में आरंभ हुई, जो सामान्य गृह विभाग की सार्वजनिक शृंखला से अलग की गई थी; और सुधार कार्यालय के अभिलेख 1920-1937 के संवैधानिक विकास को समेटते हैं।"
             },
             {
               "q": "The 'Peshwa Daftar', housed in the Alienation Office at Pune, is considered the most valuable single source for studying the history of which one of the following?",
@@ -75390,7 +75414,15 @@
                 "The Vijayanagara Empire's revenue system, reconstructed mainly from copper-plate inscriptions and temple donative records rather than any Maratha-era daftar"
               ],
               "a": 1,
-              "e": "The Peshwa Daftar (housed in the Alienation Office, Pune) is described as the most valuable single source for studying Maratha history for almost a century before the fall of the Peshwas — unrelated to Mughal, Vijayanagara, or Sikh administrative records."
+              "e": "The Peshwa Daftar (housed in the Alienation Office, Pune) is described as the most valuable single source for studying Maratha history for almost a century before the fall of the Peshwas — unrelated to Mughal, Vijayanagara, or Sikh administrative records.",
+              "q_hi": "पुणे के एलियनेशन कार्यालय (Alienation Office) में रखा 'पेशवा दफ़्तर' निम्नलिखित में से किसके इतिहास के अध्ययन का सबसे मूल्यवान एकल स्रोत माना जाता है?",
+              "o_hi": [
+                "महाराजा रणजीत सिंह के अधीन सिख साम्राज्य, जिसके दरबारी इतिवृत्त और फ़ारसी अख़बार पंजाब के राजनीतिक इतिहास का मुख्य अभिलेख हैं",
+                "पेशवाओं के पतन से पूर्व लगभग एक शताब्दी तक मराठा राज्य-व्यवस्था",
+                "औरंगज़ेब के अधीन मुग़ल प्रशासन, जिसके फ़रमान और मनसबदारी रजिस्टर मुख्यतः बीकानेर के राजस्थान राज्य अभिलेखागार में सुरक्षित हैं",
+                "विजयनगर साम्राज्य की राजस्व प्रणाली, जिसका पुनर्निर्माण किसी मराठा-कालीन दफ़्तर के बजाय मुख्यतः ताम्रपत्र अभिलेखों और मंदिर दान-अभिलेखों से किया गया है"
+              ],
+              "e_hi": "पेशवा दफ़्तर (पुणे के एलियनेशन कार्यालय में रखा) पेशवाओं के पतन से पहले लगभग एक शताब्दी के मराठा इतिहास के अध्ययन का सबसे मूल्यवान एकल स्रोत बताया गया है — इसका मुग़ल, विजयनगर या सिख प्रशासनिक अभिलेखों से कोई संबंध नहीं है।"
             },
             {
               "q": "Consider the following pairs of princely-state archival collections and their present housing locations:\n1. Records of the Kingdom of Lahore (Khalsa Darbar records, 1800-1849) — housed as part of the Punjab archival collections\n2. Archives of Jaipur, Bikaner, Jodhpur and Udaipur — housed at the Rajasthan State Archives, Bikaner\n3. State papers on Dogra rule in Jammu and Kashmir (from 1846) — housed at Jammu\nHow many of the above pairs are correctly matched?",
@@ -75401,7 +75433,15 @@
                 "All three"
               ],
               "a": 3,
-              "e": "All three are correctly matched per the book — Khalsa Darbar records document the Kingdom of Lahore (1800-1849), Rajasthan princely-state records are consolidated at the Rajasthan State Archives, Bikaner, and Dogra-rule (from 1846) state papers are housed at Jammu."
+              "e": "All three are correctly matched per the book — Khalsa Darbar records document the Kingdom of Lahore (1800-1849), Rajasthan princely-state records are consolidated at the Rajasthan State Archives, Bikaner, and Dogra-rule (from 1846) state papers are housed at Jammu.",
+              "q_hi": "रियासती अभिलेख-संग्रहों और उनके वर्तमान संरक्षण-स्थलों के निम्नलिखित युग्मों पर विचार कीजिए:\n1. लाहौर राज्य के अभिलेख (खालसा दरबार अभिलेख, 1800-1849) — पंजाब के अभिलेख-संग्रहों के भाग के रूप में संरक्षित\n2. जयपुर, बीकानेर, जोधपुर और उदयपुर के अभिलेखागार — राजस्थान राज्य अभिलेखागार, बीकानेर में संरक्षित\n3. जम्मू-कश्मीर में डोगरा शासन (1846 से) के राजकीय कागज़ात — जम्मू में संरक्षित\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+              "o_hi": [
+                "कोई नहीं",
+                "केवल दो",
+                "केवल एक",
+                "तीनों"
+              ],
+              "e_hi": "पुस्तक के अनुसार तीनों सही सुमेलित हैं — खालसा दरबार अभिलेख लाहौर राज्य (1800-1849) का दस्तावेज़ीकरण करते हैं, राजस्थान की रियासतों के अभिलेख राजस्थान राज्य अभिलेखागार, बीकानेर में एकत्र हैं, और डोगरा शासन (1846 से) के राजकीय कागज़ात जम्मू में संरक्षित हैं।"
             },
             {
               "q": "With reference to the archival records of the three British Presidencies, which one of the following statements is correct?",
@@ -75412,7 +75452,15 @@
                 "The early records of Fort William (Bengal Presidency) were lost during the sack of Calcutta in 1756, but Bengal Presidency records after the Battle of Plassey survive in a more or less complete series"
               ],
               "a": 3,
-              "e": "Fort William's early Bengal records were lost in the 1756 sack of Calcutta, but post-Plassey Bengal records survive nearly completely (split between the National Archives of India and the West Bengal State Archives). Madras Presidency records actually begin much earlier, from AD 1670 (containing rich Anglo-French struggle material), and Bombay Presidency's archives are housed in the Maharashtra Secretariat Record Office, Mumbai, not in Delhi."
+              "e": "Fort William's early Bengal records were lost in the 1756 sack of Calcutta, but post-Plassey Bengal records survive nearly completely (split between the National Archives of India and the West Bengal State Archives). Madras Presidency records actually begin much earlier, from AD 1670 (containing rich Anglo-French struggle material), and Bombay Presidency's archives are housed in the Maharashtra Secretariat Record Office, Mumbai, not in Delhi.",
+              "q_hi": "तीन ब्रिटिश प्रेसीडेंसियों के अभिलेखीय रिकॉर्ड के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+              "o_hi": [
+                "मद्रास प्रेसीडेंसी के अभिलेखों में कर्नाटक युद्धों के आरंभिक आंग्ल-फ्रांसीसी पत्राचार की प्रधानता है, और अठारहवीं शताब्दी के बाद की सामग्री अपेक्षाकृत कम बची है",
+                "मद्रास प्रेसीडेंसी के अभिलेख केवल 1800 के बाद से शुरू होते हैं, जो बंबई और बंगाल के अभिलेखों से काफ़ी बाद के हैं, क्योंकि फ़ोर्ट सेंट जॉर्ज के अधिकांश पुराने कागज़ात अठारहवीं शताब्दी में आग में नष्ट हो गए थे",
+                "बंबई प्रेसीडेंसी के अभिलेखागार महाराष्ट्र के राज्य अभिलेखागार के बजाय नई दिल्ली स्थित भारतीय राष्ट्रीय अभिलेखागार में रखे हैं, जिन्हें स्वतंत्रता के बाद अन्य प्रेसीडेंसी अभिलेखों के साथ वहाँ स्थानांतरित किया गया था",
+                "फ़ोर्ट विलियम (बंगाल प्रेसीडेंसी) के आरंभिक अभिलेख 1756 में कलकत्ता की लूट के दौरान नष्ट हो गए थे, किंतु प्लासी के युद्ध के बाद के बंगाल प्रेसीडेंसी के अभिलेख लगभग पूर्ण शृंखला में उपलब्ध हैं"
+              ],
+              "e_hi": "फ़ोर्ट विलियम के आरंभिक बंगाल अभिलेख 1756 में कलकत्ता की लूट में नष्ट हो गए, किंतु प्लासी के बाद के बंगाल अभिलेख लगभग पूर्ण रूप में उपलब्ध हैं (जो भारतीय राष्ट्रीय अभिलेखागार और पश्चिम बंगाल राज्य अभिलेखागार में बँटे हैं)। मद्रास प्रेसीडेंसी के अभिलेख वास्तव में कहीं पहले, 1670 ई. से शुरू होते हैं (जिनमें आंग्ल-फ्रांसीसी संघर्ष की समृद्ध सामग्री है), और बंबई प्रेसीडेंसी के अभिलेखागार महाराष्ट्र सचिवालय अभिलेख कार्यालय, मुंबई में रखे हैं, दिल्ली में नहीं।"
             },
             {
               "q": "Which one of the following correctly matches a European power's Indian settlement archives with their present foreign repository location, as they were relocated at the end of colonial rule?",
@@ -75423,7 +75471,15 @@
                 "Dutch records of Cochin and Malabar — transferred to the Hague, with none remaining in Indian archives"
               ],
               "a": 2,
-              "e": "French Chandernagore/Pondicherry records went to Paris, and Dutch East India Company records are at Rijksarchief, The Hague — correctly matched. However, the Danish sale of Tranquebar and Serampore (1845) saw records split, with remaining Danish material (1777-1845) still housed at the Madras Record Office, and Dutch Cochin/Malabar records are similarly still held at the Madras Record Office, not entirely relocated abroad; Portuguese Goa records (1700-1900) remain in Goa, not fully shifted to Lisbon."
+              "e": "French Chandernagore/Pondicherry records went to Paris, and Dutch East India Company records are at Rijksarchief, The Hague — correctly matched. However, the Danish sale of Tranquebar and Serampore (1845) saw records split, with remaining Danish material (1777-1845) still housed at the Madras Record Office, and Dutch Cochin/Malabar records are similarly still held at the Madras Record Office, not entirely relocated abroad; Portuguese Goa records (1700-1900) remain in Goa, not fully shifted to Lisbon.",
+              "q_hi": "निम्नलिखित में से कौन-सा एक किसी यूरोपीय शक्ति की भारतीय बस्तियों के अभिलेखागार का, औपनिवेशिक शासन की समाप्ति पर उनके स्थानांतरित किए जाने के बाद, उनके वर्तमान विदेशी संरक्षण-स्थल से सही मिलान करता है?",
+              "o_hi": [
+                "गोवा में सुरक्षित पुर्तगाली अभिलेख — 1961 के बाद पूरी तरह लिस्बन स्थानांतरित",
+                "त्रांकेबार और सेरामपुर के डेनिश अभिलेख — पूरी तरह कोपेनहेगन स्थानांतरित, भारत में कोई शेष नहीं",
+                "चंद्रनगर और पांडिचेरी के फ्रांसीसी अभिलेख — पेरिस ले जाए गए; डच ईस्ट इंडिया कंपनी के अभिलेख — राइक्सआर्काइफ़ (Rijksarchief), हेग में संरक्षित",
+                "कोचीन और मालाबार के डच अभिलेख — हेग स्थानांतरित, भारतीय अभिलेखागारों में कोई शेष नहीं"
+              ],
+              "e_hi": "चंद्रनगर/पांडिचेरी के फ्रांसीसी अभिलेख पेरिस गए, और डच ईस्ट इंडिया कंपनी के अभिलेख राइक्सआर्काइफ़, हेग में हैं — यह सही सुमेलित है। किंतु त्रांकेबार और सेरामपुर की डेनिश बिक्री (1845) में अभिलेख बँट गए, शेष डेनिश सामग्री (1777-1845) अब भी मद्रास अभिलेख कार्यालय में रखी है, और कोचीन/मालाबार के डच अभिलेख भी इसी प्रकार मद्रास अभिलेख कार्यालय में हैं, पूरी तरह विदेश नहीं भेजे गए; गोवा के पुर्तगाली अभिलेख (1700-1900) गोवा में ही हैं, पूरी तरह लिस्बन नहीं ले जाए गए।"
             },
             {
               "q": "Which one of the following was the first newspaper published in India, and in what year?",
@@ -75434,7 +75490,15 @@
                 "The Calcutta Gazette, an official government publication started in 1784 that is sometimes mistaken for India's earliest newspaper"
               ],
               "a": 0,
-              "e": "James Augustus Hickey published The Bengal Gazette (or Calcutta General Advertiser) in 1780 — the first newspaper in India; his press was seized within two years for criticising government officials. William Bolts had earlier (1776) only ANNOUNCED an intention to publish a newspaper after resigning from the Company, but his plan was blocked before materialising, so no Bolts newspaper was actually published."
+              "e": "James Augustus Hickey published The Bengal Gazette (or Calcutta General Advertiser) in 1780 — the first newspaper in India; his press was seized within two years for criticising government officials. William Bolts had earlier (1776) only ANNOUNCED an intention to publish a newspaper after resigning from the Company, but his plan was blocked before materialising, so no Bolts newspaper was actually published.",
+              "q_hi": "भारत में प्रकाशित पहला समाचार-पत्र निम्नलिखित में से कौन-सा था, और किस वर्ष?",
+              "o_hi": [
+                "'बंगाल गज़ट या कलकत्ता जनरल एडवरटाइज़र', जिसे जेम्स ऑगस्टस हिकी ने 1780 में प्रकाशित किया",
+                "'बॉम्बे हेराल्ड', जो 1789 में भारत के पश्चिमी तट के पहले अंग्रेज़ी-भाषी समाचार-पत्र के रूप में आरंभ हुआ और किसी भी कलकत्ता प्रकाशन से पूर्व का था",
+                "1776 में विलियम बोल्ट्स द्वारा किया गया एक समाचार-पत्र का प्रयास, जिसे प्रायः भारत का सबसे पहला बताया जाता है, किंतु ईस्ट इंडिया कंपनी ने उसके पहले अंक के प्रकट होने से पूर्व ही उसे दबा दिया",
+                "'कलकत्ता गज़ट', जो 1784 में आरंभ हुआ एक सरकारी प्रकाशन था और जिसे कभी-कभी भारत का सबसे पहला समाचार-पत्र समझ लिया जाता है"
+              ],
+              "e_hi": "जेम्स ऑगस्टस हिकी ने 1780 में 'द बंगाल गज़ट' (या कलकत्ता जनरल एडवरटाइज़र) प्रकाशित किया — यही भारत का पहला समाचार-पत्र था; सरकारी अधिकारियों की आलोचना के कारण दो वर्ष के भीतर उसका प्रेस ज़ब्त कर लिया गया। विलियम बोल्ट्स ने इससे पहले (1776 में) कंपनी से त्यागपत्र देने के बाद केवल समाचार-पत्र निकालने की मंशा की घोषणा की थी, किंतु उनकी योजना साकार होने से पहले ही रोक दी गई, अतः बोल्ट्स का कोई समाचार-पत्र वास्तव में प्रकाशित नहीं हुआ।"
             },
             {
               "q": "Consider the following pairs of nationalist/revolutionary newspapers published from abroad and their base cities:\n1. Indian Sociologist (Shyamji Krishnavarma) — London\n2. Bande Matram (Madam Cama) — Paris\n3. Talwar (Virendranath Chattopadhyay) — Berlin\n4. Ghadar (Lala Hardayal) — San Francisco\nHow many of the above pairs are correctly matched?",
@@ -75445,7 +75509,15 @@
                 "All four"
               ],
               "a": 3,
-              "e": "All four pairs are correctly matched — these newspapers, published by Indian revolutionaries living abroad, were aimed at infusing nationalist sentiment among overseas Indians: Indian Sociologist from London, Bande Matram from Paris, Talwar from Berlin, and Ghadar from San Francisco."
+              "e": "All four pairs are correctly matched — these newspapers, published by Indian revolutionaries living abroad, were aimed at infusing nationalist sentiment among overseas Indians: Indian Sociologist from London, Bande Matram from Paris, Talwar from Berlin, and Ghadar from San Francisco.",
+              "q_hi": "विदेश से प्रकाशित राष्ट्रवादी/क्रांतिकारी समाचार-पत्रों और उनके केंद्र-नगरों के निम्नलिखित युग्मों पर विचार कीजिए:\n1. इंडियन सोशियोलॉजिस्ट (श्यामजी कृष्ण वर्मा) — लंदन\n2. बंदे मातरम् (मैडम कामा) — पेरिस\n3. तलवार (वीरेंद्रनाथ चट्टोपाध्याय) — बर्लिन\n4. ग़दर (लाला हरदयाल) — सैन फ्रांसिस्को\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+              "o_hi": [
+                "केवल तीन",
+                "केवल दो",
+                "केवल एक",
+                "सभी चारों"
+              ],
+              "e_hi": "चारों युग्म सही सुमेलित हैं — विदेश में रहने वाले भारतीय क्रांतिकारियों द्वारा प्रकाशित इन समाचार-पत्रों का उद्देश्य प्रवासी भारतीयों में राष्ट्रवादी भावना का संचार करना था: इंडियन सोशियोलॉजिस्ट लंदन से, बंदे मातरम् पेरिस से, तलवार बर्लिन से और ग़दर सैन फ्रांसिस्को से।"
             },
             {
               "q": "Which one of the following journalists is INCORRECTLY paired with the newspaper they edited/founded?",
@@ -75456,7 +75528,15 @@
                 "Dadabhai Naoroji — Kesari and Mahratta"
               ],
               "a": 3,
-              "e": "Kesari and Mahratta were edited by Bal Gangadhar Tilak, not Dadabhai Naoroji — Naoroji's paper was actually the Voice of India. Surendranath Banerjea (Bengalee) and Gopal Krishna Gokhale (Sudharak) are correctly paired."
+              "e": "Kesari and Mahratta were edited by Bal Gangadhar Tilak, not Dadabhai Naoroji — Naoroji's paper was actually the Voice of India. Surendranath Banerjea (Bengalee) and Gopal Krishna Gokhale (Sudharak) are correctly paired.",
+              "q_hi": "निम्नलिखित में से कौन-सा पत्रकार अपने द्वारा संपादित/स्थापित समाचार-पत्र के साथ गलत युग्मित है?",
+              "o_hi": [
+                "सुरेंद्रनाथ बनर्जी — बंगाली",
+                "बाल गंगाधर तिलक — केसरी और मराठा",
+                "गोपाल कृष्ण गोखले — सुधारक",
+                "दादाभाई नौरोजी — केसरी और मराठा"
+              ],
+              "e_hi": "केसरी और मराठा का संपादन बाल गंगाधर तिलक ने किया था, दादाभाई नौरोजी ने नहीं — नौरोजी का समाचार-पत्र वास्तव में 'वॉयस ऑफ़ इंडिया' था। सुरेंद्रनाथ बनर्जी (बंगाली) और गोपाल कृष्ण गोखले (सुधारक) सही युग्मित हैं।"
             }
           ],
           "test2": [
@@ -75469,7 +75549,15 @@
                 "The Sanyasi Revolt of the 1760s"
               ],
               "a": 3,
-              "e": "Anandamath (1882) depicts the Sanyasi Revolt of the 1760s — a period of ascetic/monastic uprisings in Bengal — and remains famous chiefly for popularising the song 'Vande Mataram', later a key anthem of the nationalist movement."
+              "e": "Anandamath (1882) depicts the Sanyasi Revolt of the 1760s — a period of ascetic/monastic uprisings in Bengal — and remains famous chiefly for popularising the song 'Vande Mataram', later a key anthem of the nationalist movement.",
+              "q_hi": "बंकिम चंद्र चटर्जी का उपन्यास 'आनंदमठ' (1882), जो अपने प्रभावशाली गीत 'वंदे मातरम्' के लिए प्रसिद्ध है, निम्नलिखित में से किस ऐतिहासिक घटना के चित्रण पर केंद्रित है?",
+              "o_hi": [
+                "1855-56 का संथाल विद्रोह",
+                "1859-60 का नील विद्रोह",
+                "1857 का विद्रोह",
+                "1760 के दशक का संन्यासी विद्रोह"
+              ],
+              "e_hi": "आनंदमठ (1882) में 1760 के दशक के संन्यासी विद्रोह का चित्रण है — जो बंगाल में संन्यासियों/साधुओं के विद्रोहों का काल था — और यह मुख्यतः 'वंदे मातरम्' गीत को लोकप्रिय बनाने के लिए प्रसिद्ध है, जो बाद में राष्ट्रवादी आंदोलन का एक प्रमुख गान बन गया।"
             },
             {
               "q": "With reference to 'Company Paintings' (also known as 'Patna Kalam'), which one of the following statements is correct?",
@@ -75480,7 +75568,15 @@
                 "They mainly depicted religious and mythological themes, with artists showing little interest in everyday life, trade, festivals or the other secular subjects that Company patrons typically commissioned"
               ],
               "a": 1,
-              "e": "Company Paintings (Patna Kalam) developed under East India Company patronage and depicted everyday scenes — trades, festivals, dances, and attire — remaining popular through the 19th century until photography's introduction in India in the 1840s gradually supplanted them."
+              "e": "Company Paintings (Patna Kalam) developed under East India Company patronage and depicted everyday scenes — trades, festivals, dances, and attire — remaining popular through the 19th century until photography's introduction in India in the 1840s gradually supplanted them.",
+              "q_hi": "'कंपनी चित्रकला' (जिसे 'पटना कलम' भी कहा जाता है) के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+              "o_hi": [
+                "इनका निर्माण पहली बार केवल 1840 के दशक में भारत में फ़ोटोग्राफ़ी के आगमन के बाद हुआ, जो ईस्ट इंडिया कंपनी के संरक्षण में नहीं, बल्कि नए यांत्रिक माध्यम की प्रतिक्रिया में उत्पन्न एक भावुक प्रतिक्रिया के रूप में उभरीं",
+                "ये ईस्ट इंडिया कंपनी के संरक्षण में उभरीं और 1840 के दशक में भारत में फ़ोटोग्राफ़ी के आगमन तक 19वीं शताब्दी भर लोकप्रिय बनी रहीं",
+                "इनका उद्भव यूरोपीय माँग से सर्वथा स्वतंत्र रूप से कलकत्ता के कला-बाज़ारों में हुआ, और ये ईस्ट इंडिया कंपनी के संरक्षकों से बहुत कम संबंध रखते हुए देशज मुग़ल लघुचित्र परंपराओं पर आधारित थीं",
+                "इनमें मुख्यतः धार्मिक और पौराणिक विषय चित्रित थे, और कलाकारों ने दैनिक जीवन, व्यापार, त्योहारों या अन्य उन धर्मनिरपेक्ष विषयों में बहुत कम रुचि दिखाई जिन्हें कंपनी के संरक्षक प्रायः बनवाते थे"
+              ],
+              "e_hi": "कंपनी चित्रकला (पटना कलम) ईस्ट इंडिया कंपनी के संरक्षण में विकसित हुई और इसमें रोज़मर्रा के दृश्य — व्यवसाय, त्योहार, नृत्य और पहनावे — चित्रित किए गए; यह 19वीं शताब्दी भर लोकप्रिय रही, जब तक कि 1840 के दशक में भारत में फ़ोटोग्राफ़ी के आगमन ने धीरे-धीरे इसकी जगह नहीं ले ली।"
             },
             {
               "q": "Which one of the following pairs of a painting/artwork and its historical association is correctly matched?",
@@ -75491,7 +75587,15 @@
                 "Kalighat painting — exclusively depicted British colonial administrators and had no social commentary"
               ],
               "a": 2,
-              "e": "'Relief of Lucknow' (1859) by Thomas Jones Barker commemorates British actions during the suppression of the 1857 Revolt. 'In Memoriam' actually depicts anguished British women and children during the revolt (not any coronation); Kalighat painting depicted ordinary people's everyday lives and satirised social evils, not exclusively British administrators; and the Bengal School (led by Abanindranath Tagore, with E.B. Havell and A.K. Coomaraswamy) emerged as a NATIONALIST reaction drawing on Indian mythology and cultural heritage, not to promote European academic realism."
+              "e": "'Relief of Lucknow' (1859) by Thomas Jones Barker commemorates British actions during the suppression of the 1857 Revolt. 'In Memoriam' actually depicts anguished British women and children during the revolt (not any coronation); Kalighat painting depicted ordinary people's everyday lives and satirised social evils, not exclusively British administrators; and the Bengal School (led by Abanindranath Tagore, with E.B. Havell and A.K. Coomaraswamy) emerged as a NATIONALIST reaction drawing on Indian mythology and cultural heritage, not to promote European academic realism.",
+              "q_hi": "निम्नलिखित में से किस चित्र/कलाकृति और उसके ऐतिहासिक संबंध का युग्म सही सुमेलित है?",
+              "o_hi": [
+                "'इन मेमोरियम' (जोसेफ़ नोएल पैटन) — रानी विक्टोरिया के भारत की साम्राज्ञी के रूप में राज्याभिषेक को दर्शाता है",
+                "बंगाल स्कूल — भारतीय कला में विशुद्ध यूरोपीय शैक्षणिक यथार्थवाद को बढ़ावा देने के लिए स्थापित किया गया था",
+                "'रिलीफ़ ऑफ़ लखनऊ' (थॉमस जोन्स बार्कर, 1859) — 1857 के विद्रोह के दौरान ब्रिटिश कार्रवाइयों का स्मरण कराता है",
+                "कालीघाट चित्रकला — इसमें केवल ब्रिटिश औपनिवेशिक प्रशासकों का चित्रण था और इसमें कोई सामाजिक टिप्पणी नहीं थी"
+              ],
+              "e_hi": "थॉमस जोन्स बार्कर की 'रिलीफ़ ऑफ़ लखनऊ' (1859) 1857 के विद्रोह के दमन के दौरान ब्रिटिश कार्रवाइयों का स्मरण कराती है। 'इन मेमोरियम' वास्तव में विद्रोह के दौरान व्यथित ब्रिटिश महिलाओं और बच्चों को दर्शाती है (किसी राज्याभिषेक को नहीं); कालीघाट चित्रकला में आम लोगों के दैनिक जीवन का चित्रण और सामाजिक बुराइयों पर व्यंग्य था, केवल ब्रिटिश प्रशासकों का नहीं; और बंगाल स्कूल (अवनींद्रनाथ टैगोर के नेतृत्व में, ई.बी. हैवेल और ए.के. कुमारस्वामी के साथ) भारतीय पौराणिकता और सांस्कृतिक विरासत पर आधारित एक राष्ट्रवादी प्रतिक्रिया के रूप में उभरा, न कि यूरोपीय शैक्षणिक यथार्थवाद को बढ़ावा देने के लिए।"
             },
             {
               "q": "Consider the following statements about 'oral evidence' as a source for the history of Modern India:\n1. Oral history involves constructing history using non-written sources such as personal reminiscences.\n2. Oral sources allow historians to broaden the boundaries of their discipline and can help corroborate findings from other historical sources.\n3. All professional historians consider oral history to be as reliable and verifiable as official archival records.\nWhich of the statements given above is/are correct?",
@@ -75502,7 +75606,15 @@
                 "2 and 3 only"
               ],
               "a": 2,
-              "e": "Statements 1 and 2 are correct. Statement 3 is incorrect — the text explicitly notes that many historians remain SCEPTICAL of the veracity of oral history, meaning it is not universally regarded as being on par with official archival records in terms of reliability."
+              "e": "Statements 1 and 2 are correct. Statement 3 is incorrect — the text explicitly notes that many historians remain SCEPTICAL of the veracity of oral history, meaning it is not universally regarded as being on par with official archival records in terms of reliability.",
+              "q_hi": "आधुनिक भारत के इतिहास के स्रोत के रूप में 'मौखिक साक्ष्य' के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. मौखिक इतिहास में व्यक्तिगत संस्मरणों जैसे अलिखित स्रोतों का उपयोग करके इतिहास का निर्माण किया जाता है।\n2. मौखिक स्रोत इतिहासकारों को अपने विषय की सीमाओं का विस्तार करने देते हैं और अन्य ऐतिहासिक स्रोतों से प्राप्त निष्कर्षों की पुष्टि करने में सहायक हो सकते हैं।\n3. सभी पेशेवर इतिहासकार मौखिक इतिहास को आधिकारिक अभिलेखीय रिकॉर्ड जितना ही विश्वसनीय और सत्यापन-योग्य मानते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 1",
+                "केवल 1 और 2",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं। कथन 3 गलत है — पाठ में स्पष्ट उल्लेख है कि अनेक इतिहासकार मौखिक इतिहास की सत्यता के प्रति संशयी बने रहते हैं, अर्थात् विश्वसनीयता की दृष्टि से इसे आधिकारिक अभिलेखीय रिकॉर्ड के समकक्ष सार्वभौमिक रूप से नहीं माना जाता।"
             },
             {
               "q": "Which one of the following statements about foreign repositories of source material on Modern Indian history is correct?",
@@ -75513,7 +75625,15 @@
                 "The India Office Records in London hold the minutes and correspondence of the Board of Control/Commissioners for the Affairs of India, along with records of the Secretary of State and the India Council"
               ],
               "a": 3,
-              "e": "The India Office Records (London) hold Board of Control/Commissioners correspondence, Secretary of State records, and India Council papers. They are located in LONDON, not Paris. The Archives Nationale, Paris holds French (not Portuguese) colonial records, and the West Pakistan Record Office (Lahore)/Peshawar records ARE valuable for regional history and India's frontier relations with Afghanistan and Iran."
+              "e": "The India Office Records (London) hold Board of Control/Commissioners correspondence, Secretary of State records, and India Council papers. They are located in LONDON, not Paris. The Archives Nationale, Paris holds French (not Portuguese) colonial records, and the West Pakistan Record Office (Lahore)/Peshawar records ARE valuable for regional history and India's frontier relations with Afghanistan and Iran.",
+              "q_hi": "आधुनिक भारतीय इतिहास की स्रोत-सामग्री के विदेशी संग्रहों के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+              "o_hi": [
+                "इंडिया ऑफ़िस रिकॉर्ड्स, अपने नाम के बावजूद, वास्तव में लंदन के बजाय पेरिस में रखे हैं, जिन्हें भारत की स्वतंत्रता के बाद फ्रांसीसी संस्थान द्वारा वहाँ स्थानांतरित किया गया था",
+                "लाहौर स्थित पश्चिमी पाकिस्तान अभिलेख कार्यालय और पेशावर के अभिलेखागारों में मुख्यतः 1947 के बाद की अवधि का प्रशासनिक पत्राचार है, और ब्रिटिश भारत के स्वतंत्रता-पूर्व क्षेत्रीय या सीमांत इतिहास के लिए इनमें मूल्यवान सामग्री बहुत कम है",
+                "पेरिस स्थित आर्काइव्ज़ नेशनल्स (Archives Nationales) में मुख्यतः पांडिचेरी जैसे फ्रांसीसी औपनिवेशिक अधिकार-क्षेत्रों से संबंधित अभिलेख हैं, और ब्रिटिश भारत के व्यापक इतिहास के केवल आनुषंगिक संदर्भ हैं",
+                "लंदन स्थित इंडिया ऑफ़िस रिकॉर्ड्स में बोर्ड ऑफ़ कंट्रोल/भारतीय मामलों के आयुक्तों की कार्यवृत्त और पत्राचार, साथ ही राज्य सचिव और भारत परिषद के अभिलेख रखे हैं"
+              ],
+              "e_hi": "इंडिया ऑफ़िस रिकॉर्ड्स (लंदन) में बोर्ड ऑफ़ कंट्रोल/आयुक्तों का पत्राचार, राज्य सचिव के अभिलेख और भारत परिषद के कागज़ात रखे हैं। वे लंदन में स्थित हैं, पेरिस में नहीं। आर्काइव्ज़ नेशनल, पेरिस में फ्रांसीसी (पुर्तगाली नहीं) औपनिवेशिक अभिलेख हैं, और पश्चिमी पाकिस्तान अभिलेख कार्यालय (लाहौर)/पेशावर के अभिलेख क्षेत्रीय इतिहास तथा अफ़ग़ानिस्तान और ईरान के साथ भारत के सीमांत संबंधों के लिए मूल्यवान हैं।"
             },
             {
               "q": "Which one of the following genres of source material is most associated with providing 'interesting as well as useful glimpses' into 18th and early 19th century Indian history, but is generally regarded as less definitively authoritative than official archival records?",
@@ -75524,7 +75644,15 @@
                 "Memoirs, biographies and travel accounts of contemporary and semi-contemporary writers"
               ],
               "a": 3,
-              "e": "Memoirs, biographies and travel accounts (by figures like Bishop Heber, Abbe Dubois, and various British and non-British travellers) are described as giving useful glimpses into the period but are supplementary in nature, unlike official archival material such as parliamentary papers, judicial records, or Survey of India records, which carry more direct administrative authority."
+              "e": "Memoirs, biographies and travel accounts (by figures like Bishop Heber, Abbe Dubois, and various British and non-British travellers) are described as giving useful glimpses into the period but are supplementary in nature, unlike official archival material such as parliamentary papers, judicial records, or Survey of India records, which carry more direct administrative authority.",
+              "q_hi": "18वीं और 19वीं शताब्दी के आरंभिक भारतीय इतिहास की 'रोचक तथा उपयोगी झलकें' प्रदान करने से सर्वाधिक जुड़ी हुई, किंतु आधिकारिक अभिलेखीय रिकॉर्ड की तुलना में सामान्यतः कम निर्णायक रूप से प्रामाणिक मानी जाने वाली स्रोत-सामग्री की विधा निम्नलिखित में से कौन-सी है?",
+              "o_hi": [
+                "मेयर्स कोर्ट के न्यायिक अभिलेख, जो किस्सागोई के रंग के बजाय कानूनी कठोरता के लिए मूल्यवान हैं",
+                "ब्रिटिश सरकार के संसदीय कागज़ात, जो व्यक्तिगत विवरण के बजाय आधिकारिक विवरण के लिए बहुमूल्य हैं",
+                "भारतीय सर्वेक्षण विभाग के अभिलेख, जो मुख्यतः वृत्तांतात्मक आँकड़ों के बजाय मानचित्रण संबंधी आँकड़ों के लिए उपयोगी हैं",
+                "समकालीन और अर्ध-समकालीन लेखकों के संस्मरण, जीवनियाँ और यात्रा-वृत्तांत"
+              ],
+              "e_hi": "संस्मरण, जीवनियाँ और यात्रा-वृत्तांत (बिशप हेबर, अब्बे दुबोआ और विभिन्न ब्रिटिश तथा गैर-ब्रिटिश यात्रियों जैसे व्यक्तियों द्वारा) उस काल की उपयोगी झलकें देने वाले बताए गए हैं, किंतु वे पूरक प्रकृति के हैं, जबकि संसदीय कागज़ात, न्यायिक अभिलेख या भारतीय सर्वेक्षण विभाग के अभिलेख जैसी आधिकारिक अभिलेखीय सामग्री को अधिक प्रत्यक्ष प्रशासनिक प्रामाणिकता प्राप्त है।"
             },
             {
               "q": "Nearly one-third of the founding members of the Indian National Congress (1885) shared which one of the following professional backgrounds, reflecting the close link between the press and early nationalist politics?",
@@ -75535,7 +75663,15 @@
                 "Legal practice as barristers only"
               ],
               "a": 1,
-              "e": "The text specifically notes that nearly one-third of the founding fathers of the Indian National Congress in 1885 were journalists, underscoring the deep connection between the vernacular and English-language press and the early nationalist movement — several of whom also edited influential newspapers of the era."
+              "e": "The text specifically notes that nearly one-third of the founding fathers of the Indian National Congress in 1885 were journalists, underscoring the deep connection between the vernacular and English-language press and the early nationalist movement — several of whom also edited influential newspapers of the era.",
+              "q_hi": "भारतीय राष्ट्रीय कांग्रेस (1885) के लगभग एक-तिहाई संस्थापक सदस्य निम्नलिखित में से किस पेशेवर पृष्ठभूमि के थे, जो प्रेस और आरंभिक राष्ट्रवादी राजनीति के बीच घनिष्ठ संबंध को दर्शाता है?",
+              "o_hi": [
+                "सैन्य सेवा",
+                "पत्रकारिता",
+                "चिकित्सा",
+                "केवल बैरिस्टर के रूप में वकालत"
+              ],
+              "e_hi": "पाठ में विशेष रूप से उल्लेख है कि 1885 में भारतीय राष्ट्रीय कांग्रेस के लगभग एक-तिहाई संस्थापक पत्रकार थे, जो देशी भाषा तथा अंग्रेज़ी भाषा के प्रेस और आरंभिक राष्ट्रवादी आंदोलन के बीच गहरे संबंध को रेखांकित करता है — इनमें से कई उस युग के प्रभावशाली समाचार-पत्रों का संपादन भी करते थे।"
             },
             {
               "q": "Which one of the following statements correctly describes the significance of 'private archives' as a source for Modern Indian history?",
@@ -75546,7 +75682,15 @@
                 "Most private collections were transferred to government custody after 1947 and reorganised into official series, losing their original character as independent family or individual archives"
               ],
               "a": 1,
-              "e": "Private archives include both political papers (nationalist leaders' records and INC papers, housed at the Nehru Memorial Museum and Library, New Delhi) and economic material (bank/business house/chamber of commerce archives) — they are available within India, not solely abroad, and were not systematically destroyed post-1947."
+              "e": "Private archives include both political papers (nationalist leaders' records and INC papers, housed at the Nehru Memorial Museum and Library, New Delhi) and economic material (bank/business house/chamber of commerce archives) — they are available within India, not solely abroad, and were not systematically destroyed post-1947.",
+              "q_hi": "आधुनिक भारतीय इतिहास के स्रोत के रूप में 'निजी अभिलेखागार' के महत्त्व का सही वर्णन निम्नलिखित में से कौन-सा कथन करता है?",
+              "o_hi": [
+                "ये मुख्यतः ब्रिटेन के विश्वविद्यालय पुस्तकालयों जैसे विदेश स्थित विशिष्ट निजी संग्रहालयों में सुरक्षित हैं, क्योंकि भारतीय अभिलेखागार सामान्यतः व्यक्तिगत पारिवारिक कागज़ात स्वीकार नहीं करते",
+                "इनमें प्रतिष्ठित व्यक्तियों और परिवारों के कागज़ात और दस्तावेज़ शामिल हैं, जिनमें राष्ट्रवादी नेताओं के कागज़ात और नेहरू स्मारक संग्रहालय एवं पुस्तकालय में रखे भारतीय राष्ट्रीय कांग्रेस के अभिलेख आते हैं",
+                "इनमें मुख्यतः बैंकों, वाणिज्य मंडलों और व्यापारिक प्रतिष्ठानों के व्यावसायिक अभिलेख हैं, जिनमें राजनीतिक या राष्ट्रवादी गतिविधियों से संबंधित पत्राचार बहुत कम है",
+                "अधिकांश निजी संग्रह 1947 के बाद सरकारी अभिरक्षा में स्थानांतरित कर दिए गए और आधिकारिक शृंखलाओं में पुनर्गठित हुए, जिससे स्वतंत्र पारिवारिक या व्यक्तिगत अभिलेखागार के रूप में उनका मूल स्वरूप समाप्त हो गया"
+              ],
+              "e_hi": "निजी अभिलेखागार में राजनीतिक कागज़ात (राष्ट्रवादी नेताओं के अभिलेख और नेहरू स्मारक संग्रहालय एवं पुस्तकालय, नई दिल्ली में रखे INC के कागज़ात) तथा आर्थिक सामग्री (बैंक/व्यावसायिक प्रतिष्ठान/वाणिज्य मंडल के अभिलेखागार) दोनों शामिल हैं — वे भारत के भीतर उपलब्ध हैं, केवल विदेश में नहीं, और 1947 के बाद उन्हें व्यवस्थित रूप से नष्ट नहीं किया गया।"
             }
           ]
         }

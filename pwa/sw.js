@@ -1,5 +1,5 @@
 /* Cache-first for offline use; refreshes the cached copy in the background when online. */
-const CACHE = 'upsc-prep-v1791891824';
+const CACHE = 'upsc-prep-v1795831406';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
