@@ -934,7 +934,8 @@ function splitNumbered(block){
 function formatQuestionHTML(raw){
   /* Assertion-Reason style questions: put Assertion, Reason, and the closing
      question each on their own line, same as numbered-statement questions. */
-  const arMatch = raw.match(/^([\s\S]*?)\bAssertion\s*\(A\)\s*:\s*([\s\S]*?)\s*\bReason\s*\(R\)\s*:\s*([\s\S]*)$/i);
+  const arMatch = raw.match(/^([\s\S]*?)(?:\bAssertion|अभिकथन)\s*\(A\)\s*:\s*([\s\S]*?)\s*(?:\bReason|कारण)\s*\(R\)\s*:\s*([\s\S]*)$/i);
+  const arHindi = !!arMatch && /अभिकथन/.test(raw);
   if(arMatch){
     const introText = arMatch[1].trim();
     const assertionText = arMatch[2].trim();
@@ -944,12 +945,20 @@ function formatQuestionHTML(raw){
     if(qMatch && qMatch[1].length < reasonAndTail.length){
       arTail = qMatch[1].trim();
       reasonAndTail = reasonAndTail.slice(0, qMatch.index).trim();
+    } else if(/\?\s*$/.test(reasonAndTail)){
+      /* Hindi (no Latin capital to anchor on): split at the last sentence-ending mark before the closing question. */
+      const cut = Math.max(reasonAndTail.lastIndexOf('।'), reasonAndTail.lastIndexOf('॥'), reasonAndTail.lastIndexOf('.'));
+      const cand = cut > -1 ? reasonAndTail.slice(cut+1).trim() : '';
+      if(cand && cand.length <= 220){
+        arTail = cand;
+        reasonAndTail = reasonAndTail.slice(0, cut+1).trim();
+      }
     }
     let arHtml = '';
     if(introText) arHtml += `<div class="q-intro">${escapeHtml(introText)}</div>`;
     arHtml += '<div class="q-statements">';
-    arHtml += `<div class="q-stmt"><b>Assertion (A):</b>${escapeHtml(assertionText)}</div>`;
-    arHtml += `<div class="q-stmt"><b>Reason (R):</b>${escapeHtml(reasonAndTail)}</div>`;
+    arHtml += `<div class="q-stmt"><b>${arHindi ? 'अभिकथन (A):' : 'Assertion (A):'}</b>${escapeHtml(assertionText)}</div>`;
+    arHtml += `<div class="q-stmt"><b>${arHindi ? 'कारण (R):' : 'Reason (R):'}</b>${escapeHtml(reasonAndTail)}</div>`;
     arHtml += '</div>';
     if(arTail) arHtml += `<div class="q-closing">${escapeHtml(arTail)}</div>`;
     return arHtml;
