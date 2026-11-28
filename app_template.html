@@ -957,7 +957,8 @@ function formatQuestionHTML(raw){
 
   /* Match-the-following style questions: "List-I: A. ... B. ... List-II: 1. ... 2. ..." —
      put each lettered/numbered item on its own line under a bold List-I / List-II label. */
-  const mlMatch = raw.match(/^([\s\S]*?)\bList-?\s*I\s*:\s*([\s\S]*?)\bList-?\s*II\s*:\s*([\s\S]*)$/i);
+  const mlMatch = raw.match(/^([\s\S]*?)(?:\bList-?\s*I|सूची-?\s*I)\s*:\s*([\s\S]*?)(?:\bList-?\s*II|सूची-?\s*II)\s*:\s*([\s\S]*)$/i);
+  const mlHindi = !!mlMatch && /सूची/.test(raw);
   if(mlMatch){
     const introText = mlMatch[1].trim();
     const listIBlock = mlMatch[2].trim();
@@ -982,10 +983,10 @@ function formatQuestionHTML(raw){
     if(listIItems.length >= 2 && listIIItems.length >= 2){
       let html = '';
       if(introText) html += `<div class="q-intro">${escapeHtml(introText)}</div>`;
-      html += '<div class="q-list-label">List-I:</div><div class="q-statements">';
+      html += `<div class="q-list-label">${mlHindi ? 'सूची-I:' : 'List-I:'}</div><div class="q-statements">`;
       listIItems.forEach(s=>{ html += `<div class="q-stmt"><b>${s.n}.</b>${escapeHtml(s.text)}</div>`; });
       html += '</div>';
-      html += '<div class="q-list-label">List-II:</div><div class="q-statements">';
+      html += `<div class="q-list-label">${mlHindi ? 'सूची-II:' : 'List-II:'}</div><div class="q-statements">`;
       listIIItems.forEach(s=>{ html += `<div class="q-stmt"><b>${s.n}.</b>${escapeHtml(s.text)}</div>`; });
       html += '</div>';
       if(mlTail) html += `<div class="q-closing">${escapeHtml(mlTail)}</div>`;
