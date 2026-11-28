@@ -467,6 +467,7 @@ function setLang(lang){
   currentLang = lang;
   localStorage.setItem('upscPrepLang', lang);
   updateLangBtn();
+  if(typeof i18nApply === 'function') i18nApply();
   // Re-render whichever screen is currently showing question content.
   const quizScreen = document.getElementById('quiz-screen');
   const resultScreen = document.getElementById('result-screen');
@@ -479,6 +480,135 @@ function setLang(lang){
 
 /* ==================== STATE ==================== */
 let state = { mode:null, chapterId:null, level:null, idx:0, list:[], answers:[] };
+
+/* ==================== UI TRANSLATION (EN -> HI) ====================
+   Translates everything that is not question content: subject names, chapter titles/descriptions,
+   buttons, labels and messages. Works on the rendered DOM so every screen is covered, and is
+   reversible (switching back to English restores the original text). */
+const I18N_PHRASES = {
+  'Log in':'लॉग इन','Sign up':'साइन अप','Log out':'लॉग आउट','🏆 Leaderboard':'🏆 लीडरबोर्ड','Leaderboard':'लीडरबोर्ड',
+  'UPSC Prep':'UPSC प्रेप','Subject-wise & topic-wise practice, from basic to advanced':'विषयवार और अध्यायवार अभ्यास — बुनियादी से उन्नत स्तर तक',
+  'Choose a subject':'विषय चुनें','Coming soon':'जल्द आ रहा है','Being added next':'जल्द ही जोड़ा जाएगा',
+  'Subjects':'विषय','Chapters':'अध्याय','CHAPTERS':'अध्याय','Choose difficulty':'कठिनाई स्तर चुनें','Full Subject Test':'संपूर्ण विषय टेस्ट',
+  'Mixed questions sampled across all available chapters — good for a final revision check.':'सभी उपलब्ध अध्यायों से मिश्रित प्रश्न — अंतिम दोहराव की जाँच के लिए उपयोगी।',
+  '← Back':'← वापस','← Previous':'← पिछला','Next':'अगला','Finish':'समाप्त करें',
+  'Welcome back':'वापसी पर स्वागत है','Log in to continue your UPSC prep':'अपनी UPSC तैयारी जारी रखने के लिए लॉग इन करें',
+  'Create your account':'अपना खाता बनाएँ','Email':'ईमेल','Password':'पासवर्ड','Display name':'प्रदर्शित नाम','Create account':'खाता बनाएँ',
+  'Shown on the leaderboard':'लीडरबोर्ड पर दिखाया जाएगा','At least 6 characters':'कम से कम 6 अक्षर','Continue without an account':'बिना खाते के जारी रखें',
+  'Tests taken':'दिए गए टेस्ट','Accuracy':'शुद्धता','Correct answers':'सही उत्तर','Recent attempts':'हाल के प्रयास',
+  'Top scorers':'शीर्ष स्कोरर','Ranked by total correct answers across all tests.':'सभी टेस्टों में कुल सही उत्तरों के आधार पर रैंक।',
+  'SCORE':'स्कोर','Correct':'सही','Wrong':'गलत','Skipped':'छोड़े गए','Total':'कुल',
+  'Retry this test':'यह टेस्ट दोबारा दें','Back to chapters':'अध्यायों पर वापस','Review':'समीक्षा','Loading...':'लोड हो रहा है...',
+  'Not answered —':'उत्तर नहीं दिया —','Not saved':'सहेजा नहीं गया','Score saved to your profile and the leaderboard.':'आपका स्कोर प्रोफ़ाइल और लीडरबोर्ड में सहेज लिया गया।',
+  'Could not load history.':'इतिहास लोड नहीं हो सका।','No tests taken yet — go attempt one!':'अभी तक कोई टेस्ट नहीं दिया — एक टेस्ट दीजिए!',
+  'Could not load the leaderboard right now.':'अभी लीडरबोर्ड लोड नहीं हो सका।','No scores yet — be the first on the board!':'अभी कोई स्कोर नहीं — सबसे पहले बोर्ड पर आइए!',
+  'Basic':'बुनियादी','Intermediate':'मध्यम','Advanced':'उन्नत','UPSC':'UPSC',
+  'Core facts & definitions':'मूल तथ्य और परिभाषाएँ','Statements, exceptions & comparisons':'कथन, अपवाद और तुलनाएँ','Landmark cases, doctrines & amendments':'ऐतिहासिक मामले, सिद्धांत और संशोधन',
+  'Real exam-level toughness — statements, matching & assertion-reason':'वास्तविक परीक्षा स्तर — कथन, मिलान और अभिकथन-कारण',
+  'UPSC-level practice set — statements, matching & assertion-reason':'UPSC स्तर का अभ्यास सेट — कथन, मिलान और अभिकथन-कारण',
+  'Ancient, Medieval & Modern':'प्राचीन, मध्यकालीन और आधुनिक','Physical, Indian & World':'भौतिक, भारतीय और विश्व',
+  'Environment & Ecology':'पर्यावरण और पारिस्थितिकी','Biodiversity, climate, conservation':'जैव विविधता, जलवायु, संरक्षण',
+  'Science & Technology':'विज्ञान और प्रौद्योगिकी','Current developments':'वर्तमान घटनाक्रम','Current Affairs':'समसामयिकी','Monthly compilations':'मासिक संकलन',
+  'Sign up to save scores & join the leaderboard':'स्कोर सहेजने और लीडरबोर्ड में शामिल होने के लिए साइन अप करें',
+  'No scores yet — be the first to take a test!':'अभी कोई स्कोर नहीं — सबसे पहले टेस्ट दीजिए!','(you)':'(आप)',
+  'Not saved —':'सहेजा नहीं गया —','sign in':'साइन इन करें','to save your score and appear on the leaderboard.':'अपना स्कोर सहेजने और लीडरबोर्ड पर आने के लिए।',
+  'Please choose a display name.':'कृपया एक प्रदर्शित नाम चुनें।','Please fill in email and password.':'कृपया ईमेल और पासवर्ड भरें।',
+  'Password must be at least 6 characters.':'पासवर्ड कम से कम 6 अक्षर का होना चाहिए।','Logged in!':'लॉग इन हो गया!',
+  'Account created! You are logged in.':'खाता बन गया! आप लॉग इन हैं।',
+  'Could not reach the account server right now. You can still use the app without an account -- just pick a subject below.':'अभी खाता सर्वर से संपर्क नहीं हो सका। आप बिना खाते के भी ऐप का उपयोग कर सकते हैं — बस नीचे से कोई विषय चुनें।',
+  'Creating account...':'खाता बनाया जा रहा है...','Logging in...':'लॉग इन हो रहा है...',
+  'Go back? Your progress on this test will be lost.':'वापस जाएँ? इस टेस्ट की आपकी प्रगति खो जाएगी।'
+};
+const I18N_SUBJECTS = {};     // English subject title -> Hindi
+const I18N_DATA = {};         // English chapter title/desc -> Hindi
+Object.values(SUBJECT_DATA).forEach(s=>{
+  if(s.title_hi) I18N_SUBJECTS[s.title] = s.title_hi;
+  s.chapters.forEach(c=>{
+    if(c.title_hi) I18N_DATA[c.title] = c.title_hi;
+    if(c.desc && c.desc_hi) I18N_DATA[c.desc] = c.desc_hi;
+  });
+});
+function i18nTr(s){
+  const t = s.trim();
+  if(!t) return s;
+  const lead = s.slice(0, s.indexOf(t)), trail = s.slice(s.indexOf(t) + t.length);
+  return lead + i18nCore(t) + trail;
+}
+function i18nCore(t){
+  if(I18N_PHRASES[t] !== undefined) return I18N_PHRASES[t];
+  if(I18N_SUBJECTS[t] !== undefined) return I18N_SUBJECTS[t];
+  if(I18N_DATA[t] !== undefined) return I18N_DATA[t];
+  let m;
+  if((m = t.match(/^(\d+) Qs$/))) return `${m[1]} प्रश्न`;
+  if((m = t.match(/^(\d+) of (\d+) chapters ready$/))) return `${m[2]} में से ${m[1]} अध्याय तैयार`;
+  if((m = t.match(/^Question (\d+) of (\d+)$/))) return `प्रश्न ${m[1]} / ${m[2]}`;
+  if((m = t.match(/^(.+) · (\d+) random questions across all chapters$/))) return `${i18nCore(m[1])} · सभी अध्यायों से ${m[2]} यादृच्छिक प्रश्न`;
+  if((m = t.match(/^(.+) · (\d+) questions$/))) return `${i18nCore(m[1])} · ${m[2]} प्रश्न`;
+  if((m = t.match(/^(.+) — Full (.+) Test$/))) return `${i18nCore(m[1])} — संपूर्ण ${i18nCore(m[2])} टेस्ट`;
+  if((m = t.match(/^Full (.+) Test( — (.+) Level)?$/))) return `संपूर्ण ${i18nCore(m[1])} टेस्ट` + (m[3] ? ` — ${i18nCore(m[3])} स्तर` : '');
+  if((m = t.match(/^Full (.+) Test — (.+) Level$/))) return `संपूर्ण ${i18nCore(m[1])} टेस्ट — ${i18nCore(m[2])} स्तर`;
+  if((m = t.match(/^(.+) Level$/))) return `${i18nCore(m[1])} स्तर`;
+  if((m = t.match(/^Test (\d+)$/))) return `टेस्ट ${m[1]}`;
+  if((m = t.match(/^UPSC (\d+)$/))) return `UPSC ${m[1]}`;
+  if((m = t.match(/^Member since (.+)$/))) return `सदस्यता तिथि: ${m[1]}`;
+  if((m = t.match(/^correct · (\d+)% acc · (\d+) tests?$/))) return `सही · ${m[1]}% शुद्धता · ${m[2]} टेस्ट`;
+  if((m = t.match(/^(.+) · (.+) · (\d{1,4}[\/.\-]\d{1,2}[\/.\-]\d{1,4})$/))) return `${i18nCore(m[1])} · ${i18nCore(m[2])} · ${m[3]}`;
+  if((m = t.match(/^(.+) \(you\)$/))) return `${m[1]} (आप)`;
+  if((m = t.match(/^Your answer:$/))) return 'आपका उत्तर:';
+  if(t === 'Your answer:') return 'आपका उत्तर:';
+  if(t === 'Correct answer:') return 'सही उत्तर:';
+  if((m = t.match(/^(\d+) (?:out of|\/) (\d+) correct$/))) return `${m[2]} में से ${m[1]} सही`;
+  return t;
+}
+const i18nOrig = new WeakMap();   // text node / element -> {orig, out}
+let i18nBusy = false;
+function i18nNode(node){
+  const prev = i18nOrig.get(node);
+  const cur = node.nodeValue;
+  const orig = (prev && prev.out === cur) ? prev.orig : cur;
+  const out = currentLang === 'hi' ? i18nTr(orig) : orig;
+  if(out !== cur) node.nodeValue = out;
+  if(out !== orig || prev) i18nOrig.set(node, {orig, out});
+}
+const i18nAttrOrig = new WeakMap();   // element -> {attr: {orig, out}}
+function i18nAttrs(el){
+  if(el.id === 'lang-toggle-btn') return;
+  const rec = i18nAttrOrig.get(el) || {};
+  ['placeholder','title','aria-label'].forEach(a=>{
+    if(!el.hasAttribute(a)) return;
+    const cur = el.getAttribute(a);
+    const prev = rec[a];
+    const orig = (prev && prev.out === cur) ? prev.orig : cur;
+    const out = currentLang === 'hi' ? i18nTr(orig) : orig;
+    if(out !== cur) el.setAttribute(a, out);
+    rec[a] = {orig, out};
+  });
+  i18nAttrOrig.set(el, rec);
+}
+function i18nApply(root){
+  if(i18nBusy) return;
+  i18nBusy = true;
+  try{
+    const base = root || document.body;
+    const walker = document.createTreeWalker(base, NodeFilter.SHOW_TEXT, null);
+    let n; const nodes = [];
+    while((n = walker.nextNode())){
+      const p = n.parentNode;
+      if(p && (p.tagName === 'SCRIPT' || p.tagName === 'STYLE')) continue;
+      if(p && p.closest && p.closest('#q-text, #options, #explain, .rq, .ra b, .q-stmt, .q-intro, .q-closing')) continue; // question content has its own _hi fields
+      nodes.push(n);
+    }
+    nodes.forEach(i18nNode);
+    base.querySelectorAll && base.querySelectorAll('[placeholder],[title],[aria-label]').forEach(i18nAttrs);
+    document.title = currentLang === 'hi' ? 'UPSC प्रेप — अभ्यास ऐप' : 'UPSC Prep — Practice App';
+  } finally { i18nBusy = false; }
+}
+let i18nTimer = null;
+new MutationObserver(()=>{
+  if(i18nBusy) return;
+  clearTimeout(i18nTimer);
+  i18nTimer = setTimeout(()=>{ if(currentLang === 'hi') i18nApply(); }, 0);
+}).observe(document.body, {childList:true, subtree:true, characterData:true});
 
 /* ==================== SCREENS ==================== */
 const screens = {
@@ -1195,7 +1325,7 @@ document.getElementById('next-btn').onclick = ()=>{
 };
 
 document.getElementById('quiz-back-btn').onclick = ()=>{
-  if(confirm('Go back? Your progress on this test will be lost.')){
+  if(confirm(currentLang==='hi' ? I18N_PHRASES['Go back? Your progress on this test will be lost.'] : 'Go back? Your progress on this test will be lost.')){
     if(state.mode === 'subject') renderChapterList(state.subjectKey);
     else renderLevelSelect({mode:'chapter', chapterId:state.chapterId});
   }
@@ -1314,6 +1444,7 @@ function renderReviewList(){
 document.getElementById('retry-btn').onclick = ()=> startQuiz({mode:state.mode, chapterId:state.chapterId, level:state.level});
 document.getElementById('chapters-btn').onclick = ()=> renderChapterList(state.subjectKey);
 
+if(currentLang === 'hi') i18nApply();
 initAuth();
 </script>
 </body>

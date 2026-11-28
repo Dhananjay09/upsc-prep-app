@@ -829,7 +829,9 @@
               "e": "All three are correct: <b>Patel</b> added the States portfolio in 1947; <b>Dr. John Mathai</b> moved from Industries & Supplies to Railways & Transport; <b>Jagjivan Ram</b> retained Labour in both governments."
             }
           ]
-        }
+        },
+        "title_hi": "ऐतिहासिक पृष्ठभूमि",
+        "desc_hi": "1950 से पूर्व भारत में ब्रिटिश संवैधानिक विकास — कंपनी का शासन (1773-1858) और ताज का शासन (1858-1947)"
       },
       {
         "id": "making_of_constitution",
@@ -1658,7 +1660,9 @@
               "e": "Statements 1 and 3 are correct. Statement 2 is incorrect — <b>Sir B.N. Rau was the Constitutional Advisor</b>, but was not himself one of the seven formal members of the Drafting Committee."
             }
           ]
-        }
+        },
+        "title_hi": "संविधान का निर्माण",
+        "desc_hi": "संविधान सभा: गठन, संरचना, समितियाँ, संविधान का अधिनियमन और प्रवर्तन"
       },
       {
         "id": "concept_of_constitution",
@@ -2487,7 +2491,9 @@
               "e": "Both are true, and R correctly explains why this element belongs within Henkin's broader constitutionalism framework."
             }
           ]
-        }
+        },
+        "title_hi": "संविधान की अवधारणा",
+        "desc_hi": "संविधान का अर्थ, कार्य, गुण और वर्गीकरण; संविधानवाद और उसके तत्त्व"
       },
       {
         "id": "salient_features",
@@ -3316,7 +3322,9 @@
               "e": "Statement 3 is incorrect — freedom of trade, commerce and inter-course is drawn from the <b>Australian</b> Constitution, not the Canadian one (Canada is the source of a strong Centre and residuary powers). Statements 1 and 2 are correct."
             }
           ]
-        }
+        },
+        "title_hi": "संविधान की मुख्य विशेषताएँ",
+        "desc_hi": "भारतीय संविधान की 17 मुख्य विशेषताएँ, उसकी आलोचनाएँ, तथा भाग/अनुच्छेद/अनुसूचियाँ/स्रोत सारणियाँ"
       },
       {
         "id": "preamble",
@@ -4145,7 +4153,9 @@
               "e": "Both are true and R correctly explains A — liberty is 'qualified' precisely because the Fundamental Rights that carry it are subject to reasonable restrictions within the Constitution, meaning liberty is not an unrestricted license."
             }
           ]
-        }
+        },
+        "title_hi": "प्रस्तावना",
+        "desc_hi": "भारत के संविधान की प्रस्तावना का पाठ, घटक, मुख्य शब्द, महत्त्व, वाद-योग्यता और संशोधनीयता"
       },
       {
         "id": "union_and_territory",
@@ -4974,7 +4984,9 @@
               "e": "Both are true and R explains A — because Article 3 lets Parliament act without needing a state's consent (only a non-binding reference), Indian states lack the constitutional guarantee of territorial integrity that American states enjoy."
             }
           ]
-        }
+        },
+        "title_hi": "संघ और उसका राज्यक्षेत्र",
+        "desc_hi": "अनुच्छेद 1-4, संघ बनाम महासंघ बहस, राज्यों के पुनर्गठन की संसद की शक्ति, और भारत के राज्यों एवं संघ राज्यक्षेत्रों का ऐतिहासिक विकास"
       },
       {
         "id": "citizenship",
@@ -5803,7 +5815,9 @@
               "e": "Statement 3 is incorrect and in fact inverts the real relationship — it is precisely <b>because</b> the constitutional provisions are minimal that the Citizenship Act has needed <b>repeated amendment</b> (1986, 1992, 2003, 2005, 2015, 2019, among others) to address new situations as they arose. Statements 1 and 2 correctly explain the rationale and consequence of this deliberately lean constitutional design."
             }
           ]
-        }
+        },
+        "title_hi": "नागरिकता",
+        "desc_hi": "अनुच्छेद 5-11, नागरिकता अधिनियम 1955, अर्जन के पाँच तथा समाप्ति के तीन तरीके, भारतीय प्रवासी नागरिकता (OCI) योजना, और नागरिकता (संशोधन) अधिनियम 2019"
       },
       {
         "id": "fundamental_rights",
@@ -6687,7 +6701,9 @@
               "e": "All three statements are correct and trace India's shifting preventive-detention/anti-terror legal framework — several laws (MISA, TADA, POTA) were enacted and later repealed amid controversy over misuse, while UAPA has instead been repeatedly amended and strengthened (2004, 2008, 2012, 2019) rather than repealed, making it India's principal ongoing anti-terror statute today."
             }
           ]
-        }
+        },
+        "title_hi": "मौलिक अधिकार",
+        "desc_hi": "अनुच्छेद 12-35: छह मौलिक अधिकार, उनकी विशेषताएँ और अपवाद, रिट एवं अनुच्छेद 32, अनुच्छेद 21 का विस्तार करने वाले ऐतिहासिक वाद, आरक्षण संबंधी न्यायशास्त्र, और भाग III की आलोचना/महत्त्व"
       },
       {
         "id": "dpsp",
@@ -7516,7 +7532,9 @@
               "e": "Statement 2 is incorrect — Directive Principles remain non-justiciable, so they do NOT make the Preamble's ideals court-enforceable; rather, they simply give more concrete, elaborated expression to the same broad ideals the Preamble states in brief. Statements 1 and 3 are correct — both the Preamble and DPSP share the trait of being non-justiciable while still holding real interpretive and moral significance."
             }
           ]
-        }
+        },
+        "title_hi": "राज्य के नीति निदेशक तत्त्व",
+        "desc_hi": "अनुच्छेद 36-51: नीति निदेशक तत्त्वों का वर्गीकरण, विशेषताएँ, अनुमति/बाध्यता, आलोचना और उपयोगिता, मौलिक अधिकार-नीति निदेशक तत्त्व संघर्ष एवं उसका समाधान, तथा क्रियान्वयन के उपाय"
       },
       {
         "id": "fundamental_duties",
@@ -8125,7 +8143,9 @@
               "e": "Statement 3 is incorrect — the 2002 expansion occurred under the <b>NDA/BJP-led government</b>, not the Congress party that introduced the original ten duties in 1976, which actually strengthens (not weakens) the point in statement 2 about the concept outgrowing its politically charged origins. Statements 1 and 2 are correct."
             }
           ]
-        }
+        },
+        "title_hi": "मौलिक कर्तव्य",
+        "desc_hi": "अनुच्छेद 51क: स्वर्ण सिंह समिति से उत्पत्ति, ग्यारह कर्तव्यों की सूची, विशेषताएँ, आलोचना, महत्त्व, और मौलिक अधिकार-नीति निदेशक तत्त्व-मौलिक कर्तव्य संबंध"
       },
       {
         "id": "amendment_of_constitution",
@@ -8690,7 +8710,9 @@
               "e": "All three statements are correct and together capture the full significance of the basic structure doctrine as an overarching, procedure-independent limitation — no matter which of the three routes Parliament uses to amend the Constitution, none of them can be used to destroy its basic structure, a limit that exists entirely outside and beyond the literal text of Article 368."
             }
           ]
-        }
+        },
+        "title_hi": "संविधान का संशोधन",
+        "desc_hi": "अनुच्छेद 368: प्रक्रिया, संशोधन के तीन प्रकार (साधारण बहुमत, विशेष बहुमत, विशेष बहुमत तथा राज्यों का अनुसमर्थन), प्रक्रिया की आलोचना, और लचीलेपन बनाम कठोरता पर संविधान निर्माताओं के विचार"
       },
       {
         "id": "basic_structure_doctrine",
@@ -9376,7 +9398,9 @@
               "e": "The overall pattern is one of gradual, uneven, cumulative growth — some years (1980, 2006) saw multiple contributing cases, some elements (judicial review, principle of equality) were reaffirmed by several different cases across decades, and the doctrine has continued to develop right up to 2014 and beyond, rather than being either a one-time 1973 codification or a strictly regular, non-overlapping progression."
             }
           ]
-        }
+        },
+        "title_hi": "मूल ढाँचे का सिद्धांत",
+        "desc_hi": "शंकरी प्रसाद, गोलकनाथ, केशवानंद भारती, इंदिरा नेहरू गांधी, मिनर्वा मिल्स और वामन राव वादों के माध्यम से मूल ढाँचे के सिद्धांत का विकास, तथा मूल ढाँचे के अंग के रूप में मान्य तत्त्वों की 22 वादों वाली सारणी"
       },
       {
         "id": "parliamentary_system",
@@ -10040,7 +10064,9 @@
               "e": "All three statements are correct — the book lists 'need to avoid legislature-executive conflicts' and 'nature of Indian society' (its heterogeneous, plural character) as two of the four specific reasons the framers gave for adopting the parliamentary rather than the presidential system."
             }
           ]
-        }
+        },
+        "title_hi": "संसदीय प्रणाली",
+        "desc_hi": "संसदीय एवं अध्यक्षीय सरकार की विशेषताएँ, गुण और दोष, संसदीय प्रणाली अपनाने के कारण, तथा भारतीय और ब्रिटिश मॉडल में अंतर"
       },
       {
         "id": "federal_system",
@@ -10704,7 +10730,9 @@
               "e": "All three statements are correct — this selective rigidity (applying only to federal-structure-related provisions, while the bulk of the Constitution remains flexibly amendable by Parliament alone) is exactly why the Constitution is described elsewhere in the book as striking 'a good balance between flexibility and rigidity'."
             }
           ]
-        }
+        },
+        "title_hi": "संघीय व्यवस्था",
+        "desc_hi": "संघीय और एकात्मक वर्गीकरण, भारतीय संविधान के संघीय और एकात्मक लक्षण, भारतीय संघवाद के बारे में विद्वानों की व्याख्याएँ, और संघवाद को मूल ढाँचे का लक्षण मानने वाला एस.आर. बोम्मई वाद"
       },
       {
         "id": "centre_state_relations",
@@ -11467,7 +11495,9 @@
               "e": "Statement 3 is incorrect — such a bill (affecting distribution principles) is specifically listed among the categories requiring the President's PRIOR recommendation before introduction, not something introduced without special involvement. Statements 1 and 2 are correct."
             }
           ]
-        }
+        },
+        "title_hi": "केंद्र-राज्य संबंध",
+        "desc_hi": "केंद्र और राज्यों के बीच विधायी, प्रशासनिक और वित्तीय संबंध, वित्त आयोग और GST परिषद, 1967 के बाद की प्रवृत्तियाँ एवं तनाव, तथा राजमन्नार समिति, सरकारिया आयोग और पुंछी आयोग की सिफारिशें"
       },
       {
         "id": "inter_state_relations",
@@ -12087,7 +12117,9 @@
               "e": "Statement 3 is incorrect — only the Inter-State Council derives from Article 263; the Zonal Councils and North-Eastern Council are both creations of separate ORDINARY PARLIAMENTARY ACTS (States Reorganisation Act, 1956 and North-Eastern Council Act, 1971 respectively), not the same constitutional article. Statements 1 and 2 are correct."
             }
           ]
-        }
+        },
+        "title_hi": "अंतर-राज्य संबंध",
+        "desc_hi": "अंतर-राज्य जल विवाद, अंतर-राज्य परिषद, पूर्ण विश्वास और साख खंड, अंतर-राज्य व्यापार और वाणिज्य की स्वतंत्रता, तथा पूर्वोत्तर परिषद सहित क्षेत्रीय परिषदें"
       },
       {
         "id": "emergency_provisions",
@@ -12751,7 +12783,9 @@
               "e": "Statement 3 is incorrect — Ambedkar did NOT completely reject the possibility of misuse; he explicitly acknowledged 'there is a possibility of the Articles being abused or employed for political purposes', a more cautious and less optimistic position than Tyagi's 'safety-valve' framing. Statements 1 and 2 are correct."
             }
           ]
-        }
+        },
+        "title_hi": "आपातकालीन प्रावधान",
+        "desc_hi": "अनुच्छेद 352-360 के अंतर्गत राष्ट्रीय आपातकाल, राष्ट्रपति शासन और वित्तीय आपातकाल, उनके आधार, संसदीय अनुमोदन, मौलिक अधिकारों और केंद्र-राज्य संबंधों पर प्रभाव, तथा अनुच्छेद 356 पर एस.आर. बोम्मई वाद के दिशानिर्देश"
       },
       {
         "id": "president",
@@ -13492,7 +13526,9 @@
               "e": "Statement 3 is incorrect — both the backward classes commission and the inter-state council appointment powers are classified under the President's EXECUTIVE powers and functions, not judicial powers. Statements 1 and 2 are correct."
             }
           ]
-        }
+        },
+        "title_hi": "भारत के राष्ट्रपति",
+        "desc_hi": "राष्ट्रपति का निर्वाचन, अर्हताएँ, कार्यकाल, महाभियोग और रिक्ति; कार्यपालिका, विधायी, वित्तीय, न्यायिक, कूटनीतिक, सैन्य और आपातकालीन शक्तियाँ; वीटो शक्ति; अध्यादेश जारी करने की शक्ति; क्षमादान की शक्ति; और राष्ट्रपति की संवैधानिक स्थिति"
       },
       {
         "id": "vice_president",
@@ -14079,7 +14115,9 @@
               "e": "Statement 3 is incorrect — the two roles are explicitly MUTUALLY EXCLUSIVE; while acting as President, the Vice-President does NOT perform Rajya Sabha Chairman duties (which fall to the Deputy Chairman instead), meaning both roles cannot be exercised simultaneously. Statements 1 and 2 are correct."
             }
           ]
-        }
+        },
+        "title_hi": "भारत के उपराष्ट्रपति",
+        "desc_hi": "उपराष्ट्रपति का निर्वाचन, अर्हताएँ, कार्यकाल, पद से हटाया जाना और रिक्ति, पदेन राज्यसभा सभापति और कार्यवाहक राष्ट्रपति की दोहरी भूमिका, तथा अमेरिकी उपराष्ट्रपति से तुलना"
       },
       {
         "id": "pm_council_of_ministers",
@@ -14787,7 +14825,9 @@
               "e": "Statement 3 is incorrect — Article 78 is purely an information/communication channel between the PM and the President; it grants the President no independent power to overrule cabinet decisions, which remain binding on him under Article 74. Statements 1 and 2 correctly state Article 78's two duties (communicating decisions, and furnishing information the President calls for)."
             }
           ]
-        }
+        },
+        "title_hi": "प्रधानमंत्री एवं मंत्रिपरिषद",
+        "desc_hi": "प्रधानमंत्री की नियुक्ति, शपथ, कार्यकाल और शक्तियाँ; भूमिकाओं का विवरण और राष्ट्रपति से संबंध; कार्यवाहक सरकारें; मंत्रिपरिषद के संवैधानिक प्रावधान, संरचना, उत्तरदायित्व (सामूहिक, व्यक्तिगत, और विधिक उत्तरदायित्व का अभाव); मंत्रिमंडल बनाम मंत्रिपरिषद का अंतर; और किचन कैबिनेट"
       },
       {
         "id": "cabinet_committees",
@@ -15286,7 +15326,9 @@
               "e": "Statement 3 is incorrect — the book describes this committee's mandate as covering government accommodation for MPs, central government employees, and other persons or organisations; it does not extend this to state government buildings across all states, which fall outside the Union Cabinet Committee's remit. Statements 1 and 2 are correct."
             }
           ]
-        }
+        },
+        "title_hi": "मंत्रिमंडलीय समितियाँ",
+        "desc_hi": "मंत्रिमंडलीय समितियों की विशेषताएँ, प्रकार, संरचना और कार्य; आठ कार्यात्मक मंत्रिमंडलीय समितियाँ और उनके अधिदेश; तथा मंत्रिसमूह (GoMs), जिनमें उनके प्रभावी उपयोग पर द्वितीय प्रशासनिक सुधार आयोग की सिफारिशें शामिल हैं"
       },
       {
         "id": "parliament",
@@ -15950,7 +15992,9 @@
               "e": "This statement is incorrect and reverses the constitutional position — the Speaker (or person acting as such) does NOT vote in the first instance; the Speaker only exercises a CASTING vote in case of a tie (equality of votes). The other three statements are correct."
             }
           ]
-        }
+        },
+        "title_hi": "संसद (लोकसभा एवं राज्यसभा)",
+        "desc_hi": "संघीय विधायिका की संरचना, प्रक्रियाएँ और शक्तियाँ"
       },
       {
         "id": "parliamentary_committees",
@@ -16592,7 +16636,9 @@
               "e": "The text states separate Informal Consultative Committees are constituted for all the Railway Zones, with MPs belonging to the area falling under a particular Railway Zone nominated to that zone's committee — not a single unified committee, and membership is voluntary like other consultative committees, not compulsory."
             }
           ]
-        }
+        },
+        "title_hi": "संसदीय समितियाँ",
+        "desc_hi": "कार्यपालिका की जाँच करने वाली वित्तीय, स्थायी और तदर्थ समितियाँ"
       },
       {
         "id": "supreme_court_judicial_review",
@@ -17256,7 +17302,9 @@
               "e": "This statement is incorrect — no judge of the Supreme Court has ever actually been removed through impeachment; Justice V. Ramaswami's 1991-93 case was found guilty by the enquiry committee but the impeachment motion was DEFEATED in the Lok Sabha (the Congress Party abstained), so he was not removed. The other three statements correctly describe the procedure."
             }
           ]
-        }
+        },
+        "title_hi": "उच्चतम न्यायालय एवं न्यायिक समीक्षा",
+        "desc_hi": "शीर्ष न्यायालय की शक्तियाँ, नियुक्तियाँ, कॉलेजियम और न्यायिक समीक्षा"
       },
       {
         "id": "judicial_activism_pil",
@@ -17920,7 +17968,9 @@
               "e": "This statement is incorrect and reverses the Court's actual guidance — the Supreme Court explicitly directed courts to verify petitioner credentials, discourage PIL filed for extraneous/oblique motives, and impose exemplary costs on frivolous petitions filed by 'busybodies', not to admit every PIL uncritically. The other three statements are correct."
             }
           ]
-        }
+        },
+        "title_hi": "न्यायिक सक्रियता एवं जनहित याचिका",
+        "desc_hi": "जनहित याचिका की उत्पत्ति, शिथिल किया गया सुनवाई का अधिकार (लोकस स्टैंडाई) और न्यायिक अतिक्रमण पर बहस"
       },
       {
         "id": "governor",
@@ -18573,7 +18623,9 @@
               "e": "This statement is incorrect — the book explicitly states that Governors' reservation of State Bills for the President's consideration HAS created controversy in some cases, not that it has been free of controversy. The other three statements correctly reflect issues identified regarding the Governor's functioning."
             }
           ]
-        }
+        },
+        "title_hi": "राज्यपाल",
+        "desc_hi": "राज्य के कार्यकारी प्रमुख, विवेकाधीन शक्तियाँ और केंद्र-राज्य कड़ी"
       },
       {
         "id": "cm_state_council_ministers",
@@ -19226,7 +19278,9 @@
               "e": "Both are true and R explains A — Article 163's bar on judicial enquiry into ministerial advice, together with the finality of the Governor's discretion determination, is explicitly described in the text as emphasising the confidential, intimate working relationship between the Governor and the Council of Ministers."
             }
           ]
-        }
+        },
+        "title_hi": "मुख्यमंत्री एवं राज्य मंत्रिपरिषद",
+        "desc_hi": "मुख्यमंत्री की नियुक्ति, शक्तियाँ और सामूहिक उत्तरदायित्व"
       },
       {
         "id": "state_legislature",
@@ -19857,7 +19911,9 @@
               "e": "This statement is incorrect and directly contradicts the text and option D — the Council explicitly does NOT participate in the election of the President of India or in choosing the state's representatives to the Rajya Sabha; only elected MLAs (not MLCs) have this role. The other three statements are correct."
             }
           ]
-        }
+        },
+        "title_hi": "राज्य विधानमंडल",
+        "desc_hi": "विधानसभा, विधान परिषद और विधायी प्रक्रिया"
       },
       {
         "id": "high_courts_subordinate_courts",
@@ -20499,7 +20555,9 @@
               "e": "Article 234 provides that appointment of persons (other than district judges) to a state's judicial service is made by the Governor after consultation with BOTH the State Public Service Commission and the High Court — not by any single body acting alone, and not requiring central government or Supreme Court involvement."
             }
           ]
-        }
+        },
+        "title_hi": "उच्च न्यायालय एवं अधीनस्थ न्यायालय",
+        "desc_hi": "उच्च न्यायालय के न्यायाधीश, क्षेत्राधिकार और अधीनस्थ न्यायपालिका"
       },
       {
         "id": "union_territories",
@@ -21131,7 +21189,9 @@
               "e": "This statement is incorrect and reverses the actual comparison — Parliament CAN make laws on ANY subject of the three lists (including the State List) in relation to Union Territories, unlike its generally restricted power over State List subjects for the states (barring extraordinary circumstances). The other three statements are correct."
             }
           ]
-        }
+        },
+        "title_hi": "संघ राज्यक्षेत्र",
+        "desc_hi": "प्रशासन, दिल्ली का विशेष दर्जा, और विधायिका-रहित संघ राज्यक्षेत्र"
       },
       {
         "id": "special_provisions_states",
@@ -21729,7 +21789,9 @@
               "e": "This statement is incorrect — the Constitution originally did NOT contain these special provisions; they were incorporated through various SUBSEQUENT amendments (from 1962 through 2012) as states were reorganised or elevated from Union Territory status, not present from 1950 onward. The other three statements are correct."
             }
           ]
-        }
+        },
+        "title_hi": "राज्यों के लिए विशेष प्रावधान (अनुच्छेद 371 श्रृंखला)",
+        "desc_hi": "अनुच्छेद 370, 371-371J के विशेष राज्य प्रावधान"
       },
       {
         "id": "panchayati_raj",
@@ -22327,7 +22389,9 @@
               "e": "The text explicitly states that the Janata Government's collapse prevented central-level action on the Ashok Mehta Committee's recommendations, but Karnataka, West Bengal and Andhra Pradesh nonetheless took steps to revitalise Panchayati Raj informed by some of its recommendations — contrary to the other three incorrect claims."
             }
           ]
-        }
+        },
+        "title_hi": "पंचायती राज",
+        "desc_hi": "73वाँ संशोधन, त्रिस्तरीय व्यवस्था और पेसा (PESA)"
       },
       {
         "id": "municipalities",
@@ -22969,7 +23033,9 @@
               "e": "This statement is incorrect — Part IXA explicitly does NOT apply to scheduled areas and tribal areas in the states (mirroring the panchayat exemption), contrary to the claim of unexceptional application. The other three statements are correct."
             }
           ]
-        }
+        },
+        "title_hi": "नगरपालिकाएँ",
+        "desc_hi": "74वाँ संशोधन, भाग IXक और शहरी स्थानीय शासन"
       },
       {
         "id": "election_commission",
@@ -23589,7 +23655,9 @@
               "e": "The text is explicit — the Election Commission of India has no role in panchayat/municipal elections, which are instead handled by separate State Election Commissions created via the 73rd and 74th Constitutional Amendment Acts of 1992, not via ordinary legislation or concurrent jurisdiction with the ECI."
             }
           ]
-        }
+        },
+        "title_hi": "निर्वाचन आयोग",
+        "desc_hi": "अनुच्छेद 324, नियुक्ति, शक्तियाँ और ऐतिहासिक निर्णय"
       },
       {
         "id": "upsc_state_psc",
@@ -24220,7 +24288,9 @@
               "e": "This statement is incorrect — unlike the UPSC and individual SPSCs (which ARE constitutional bodies created directly by the Constitution), a JSPSC is a STATUTORY body, created only by an Act of Parliament upon the request of the concerned states. The other three statements are correct."
             }
           ]
-        }
+        },
+        "title_hi": "संघ लोक सेवा आयोग एवं राज्य लोक सेवा आयोग",
+        "desc_hi": "लोक सेवा आयोगों से संबंधित अनुच्छेद 315-323"
       },
       {
         "id": "finance_commission",
@@ -24873,7 +24943,9 @@
               "e": "Article 280 explicitly describes the Finance Commission as a quasi-judicial body constituted every fifth year, OR at such earlier time as the President considers necessary — not a purely executive body, a fixed ten-year-interval body, or a permanent non-reconstituted body."
             }
           ]
-        }
+        },
+        "title_hi": "वित्त आयोग",
+        "desc_hi": "अनुच्छेद 280 और केंद्र-राज्य राजकोषीय हस्तांतरण"
       },
       {
         "id": "cag_attorney_general",
@@ -25526,7 +25598,9 @@
               "e": "The Attorney General is explicitly NOT a Cabinet member — a separate Law Minister handles legal matters at the Cabinet level — and, per the stated limitations, ministries/departments must route requests for AG advice through the Ministry of Law and Justice's Department of Legal Affairs, not bypass it."
             }
           ]
-        }
+        },
+        "title_hi": "CAG एवं महान्यायवादी",
+        "desc_hi": "वित्तीय प्रहरी और संघ का सर्वोच्च विधि अधिकारी"
       },
       {
         "id": "niti_aayog",
@@ -26190,7 +26264,9 @@
               "e": "Then-Finance Minister Arun Jaitley's remarks and the official rationale document explicitly criticised the Planning Commission as redundant for a command-economy era and called for moving away from the 'one-size-fits-all', 'top-down', one-way Centre-to-State policy flow — the exact opposite of the other three options."
             }
           ]
-        }
+        },
+        "title_hi": "नीति आयोग",
+        "desc_hi": "योजना आयोग का स्थान लेने वाला भारत का नीतिगत थिंक टैंक"
       },
       {
         "id": "nhrc_cvc_cbi_lokpal",
@@ -26964,7 +27040,9 @@
               "e": "The Act genuinely raised the maximum punishment from seven to ten years, and also raised (not reduced) the minimum punishment under Sections 7, 8, 9 and 12 to three years (and under Section 15 to two years) — not a reduction or a status quo scenario."
             }
           ]
-        }
+        },
+        "title_hi": "NHRC, CVC, CBI, लोकपाल एवं लोकायुक्त",
+        "desc_hi": "भ्रष्टाचार-निरोधी और मानवाधिकार प्रहरी निकाय"
       },
       {
         "id": "indian_parliamentary_group",
@@ -27097,10 +27175,13 @@
               "e": "The text states an uninterrupted flow of information to members is maintained through the IPG Newsletter, which is brought out every quarter and sent regularly to all members of the IPG, including associate members."
             }
           ]
-        }
+        },
+        "title_hi": "भारतीय संसदीय समूह",
+        "desc_hi": "राजनीति (एम. लक्ष्मीकांत की 'भारत की राजव्यवस्था', अध्याय 25 'भारतीय संसदीय समूह' से): IPG का औचित्य और संरचना (1949 में गठित, एक स्वायत्त निकाय); इसके पदाधिकारी (लोकसभा अध्यक्ष पदेन अध्यक्ष); अंतर-संसदीय संघ (IPU) के राष्ट्रीय समूह और राष्ट्रमंडल संसदीय संघ (CPA) की भारत शाखा के रूप में इसकी दोहरी भूमिका; इसके उद्देश्य और कार्य; उत्कृष्ट सांसद पुरस्कार (1995 में स्थापित); और संसदीय मैत्री समूह (PFGs)।"
       }
     ],
-    "pending": []
+    "pending": [],
+    "title_hi": "भारतीय राजव्यवस्था"
   },
   "economy": {
     "title": "Economy",
@@ -27936,7 +28017,9 @@
               "e": "The text explicitly frames 'economy' as economics being applied/practised in a specific real-world context (a country's actual economic system and activity), while 'economics' is the broader academic discipline that studies economic activities, principles and behaviour."
             }
           ]
-        }
+        },
+        "title_hi": "अर्थशास्त्र की बुनियादी अवधारणाएँ",
+        "desc_hi": "मूल अवधारणाएँ, प्रणालियाँ और बाज़ार की मूल बातें"
       },
       {
         "id": "eco_national_income",
@@ -28723,7 +28806,9 @@
               "e": "Statements 1 and 2 are correct. Statement 3 is false — India, like other DEVELOPING economies, calculates its national income primarily at CONSTANT prices, while it is the DEVELOPED nations that calculate primarily at current prices; India's CSO does release current-price data too, but only for statistical/supplementary purposes."
             }
           ]
-        }
+        },
+        "title_hi": "राष्ट्रीय आय लेखांकन",
+        "desc_hi": "GDP, GVA और राष्ट्रीय आय की माप"
       },
       {
         "id": "eco_planning_niti",
@@ -29723,7 +29808,9 @@
               "e": "Indian planning has retained its essentially single-level, sectoral character, but has increasingly incorporated multi-level regional and normative dimensions since the early 1990s — not a wholesale abandonment of sectoral planning nor an immediate post-Independence embrace of normative planning."
             }
           ]
-        }
+        },
+        "title_hi": "भारत में आर्थिक नियोजन",
+        "desc_hi": "पंचवर्षीय योजनाएँ, योजना आयोग और नीति आयोग"
       },
       {
         "id": "eco_reforms_1991",
@@ -30567,7 +30654,9 @@
               "e": "All three statements are correct — the text explicitly notes India's political parties' divided stance on reforms, criticism of the reforms as IMF-dictated, and the complicating role of emotional/identity-based issues (religion, caste) in achieving the political maturity needed for successful, sustained reform."
             }
           ]
-        }
+        },
+        "title_hi": "1991 के आर्थिक सुधार (LPG)",
+        "desc_hi": "भुगतान संतुलन संकट, LPG सुधार और औद्योगिक लाइसेंस समाप्ति"
       },
       {
         "id": "eco_agriculture",
@@ -31523,7 +31612,9 @@
               "e": "Bolsa Familia began in 2001 focused on education, expanding in 2003 to cover food and fuel, and operates as a CONDITIONAL cash transfer (subject to conditions like school attendance) reaching millions of families — not an unconditional UBI, farm-input subsidy, or World Bank fund."
             }
           ]
-        }
+        },
+        "title_hi": "कृषि और खाद्य प्रबंधन",
+        "desc_hi": "फसल ऋतुएँ, MSP, PDS, FCI और विपणन सुधार"
       },
       {
         "id": "eco_industry_policy",
@@ -32332,7 +32423,9 @@
               "e": "Statements 1 and 2 are correct. Statement 3 is false — private firms with assets of Rs. 20 crore or more COULD apply for licences in core industries outside Schedule A, meaning the sector was not under complete, exclusive Central monopoly."
             }
           ]
-        }
+        },
+        "title_hi": "उद्योग और औद्योगिक नीति",
+        "desc_hi": "औद्योगिक नीति प्रस्ताव, MSME और मेक इन इंडिया"
       },
       {
         "id": "eco_infrastructure",
@@ -33086,7 +33179,9 @@
               "e": "Both are true and R explains A: because states could borrow at 8-9% (versus the 14-15% DISCOMs were paying on their debt), the state takeover of 75% of DISCOM debt directly reduced the effective interest burden — one of UDAY's core financial-restructuring mechanisms."
             }
           ]
-        }
+        },
+        "title_hi": "अवसंरचना",
+        "desc_hi": "विद्युत, परिवहन, दूरसंचार और अवसंरचना वित्तपोषण"
       },
       {
         "id": "eco_services_it",
@@ -33884,7 +33979,9 @@
               "e": "Statements 1 and 2 are correct. Statement 3 is false — the text explicitly states that further infrastructural/regulatory reforms and FDI liberalisation in services CAN HELP diversify growth sources and provide momentum, not that they are unhelpful."
             }
           ]
-        }
+        },
+        "title_hi": "सेवा क्षेत्र और IT",
+        "desc_hi": "सेवा क्षेत्र, IT-BPM, विशेष आर्थिक क्षेत्र (SEZ) और पर्यटन"
       },
       {
         "id": "eco_money_monetary_policy",
@@ -34603,7 +34700,9 @@
               "e": "All three statements are correct, reflecting the Call Money Market's structured participant base, RBI-imposed prudential borrowing/lending limits, and the post-2016 shift steering banks toward term repos for the bulk of their short-term liquidity needs beyond the capped overnight repo facility."
             }
           ]
-        }
+        },
+        "title_hi": "मुद्रा और मौद्रिक नीति",
+        "desc_hi": "मुद्रा के कार्य, भारतीय रिज़र्व बैंक के उपकरण और मौद्रिक नीति ढाँचा"
       },
       {
         "id": "eco_banking",
@@ -35436,7 +35535,9 @@
               "e": "The RBI's deliberately broad 'umbrella' definition covers any company-form financial institution receiving deposits or lending in any manner — NBFCs are explicitly barred from having agriculture, industry, or immovable property sale/purchase/construction as their PRINCIPAL business, which is what distinguishes them from those other entity types."
             }
           ]
-        }
+        },
+        "title_hi": "बैंकिंग क्षेत्र",
+        "desc_hi": "बैंक संरचना, NPA, विलय और बेसल मानदंड"
       },
       {
         "id": "eco_financial_markets",
@@ -36269,7 +36370,9 @@
               "e": "Both statements are true and R correctly explains A — DFHI's establishment (1988) was driven precisely by these two long-standing needs: banking system liquidity equilibrium and money market instrument liquidity, addressed through its commercial 'two-way' (lender and borrower) operations."
             }
           ]
-        }
+        },
+        "title_hi": "वित्तीय बाज़ार और संस्थाएँ",
+        "desc_hi": "SEBI, शेयर बाज़ार, IPO, म्यूचुअल फंड और क्रेडिट रेटिंग"
       },
       {
         "id": "eco_inflation",
@@ -37203,7 +37306,9 @@
               "e": "Both statements are true and R explains A — since inflation targeting is a monetary policy instrument, it naturally falls within the Central Bank's (RBI's) mandate rather than the Finance Ministry's, consistent with how India's GoI-RBI Agreement on Monetary Policy Framework (2015) operationalised it."
             }
           ]
-        }
+        },
+        "title_hi": "मुद्रास्फीति और मूल्य सूचकांक",
+        "desc_hi": "मुद्रास्फीति के प्रकार, मूल्य सूचकांक और भारतीय रिज़र्व बैंक का लक्ष्यीकरण ढाँचा"
       },
       {
         "id": "eco_public_finance",
@@ -37935,7 +38040,9 @@
               "e": "Both statements are true and R explains A — India's Second Plan-era revenue surplus is cited as a cautionary historical example: while revenue surplus can free up funds for productive investment, the specific policy mix (high tax rates) that produced it in that instance had serious adverse side effects, showing surplus alone doesn't guarantee sound fiscal policy."
             }
           ]
-        }
+        },
+        "title_hi": "सार्वजनिक वित्त और बजट",
+        "desc_hi": "केंद्रीय बजट, घाटे, FRBM अधिनियम और सरकारी निधियाँ"
       },
       {
         "id": "eco_taxation",
@@ -38689,7 +38796,9 @@
               "e": "MAT credit — the excess of MAT paid over the regular tax liability in a given year — can be carried forward and adjusted against future regular tax dues; the Union Budget 2017-18 extended this carry-forward window from 10 years to 15 years, even as it simultaneously began phasing out MAT exemptions for companies from April 2017."
             }
           ]
-        }
+        },
+        "title_hi": "कर प्रणाली",
+        "desc_hi": "प्रत्यक्ष और अप्रत्यक्ष कर, GST और कर संबंधी अवधारणाएँ"
       },
       {
         "id": "eco_external_sector",
@@ -39432,7 +39541,9 @@
               "e": "A currency board represents a 'hard fix' of a currency (an extreme, rigid form of pegging) — the text cites Hong Kong as a successful example, while a comparable currency board arrangement in Argentina collapsed in 2002, illustrating the risks of hard pegs when the anchor currency or economic fundamentals come under strain."
             }
           ]
-        }
+        },
+        "title_hi": "बाह्य क्षेत्र (भुगतान संतुलन, विदेशी मुद्रा, विनिमय दर)",
+        "desc_hi": "भुगतान संतुलन, विदेशी मुद्रा भंडार और विनिमय दरें"
       },
       {
         "id": "eco_intl_orgs",
@@ -40175,7 +40286,9 @@
               "e": "Both statements are true and R explains A — analysts view the AIIB as a rival institution precisely because of perceived US/developed-country dominance of the existing Bretton Woods-era bodies, with China's AIIB positioned as an alternative avenue for infrastructure financing and enhanced voice for emerging economies."
             }
           ]
-        }
+        },
+        "title_hi": "अंतरराष्ट्रीय आर्थिक संगठन",
+        "desc_hi": "IMF, विश्व बैंक, विश्व व्यापार संगठन (WTO) और अन्य वैश्विक निकाय"
       },
       {
         "id": "eco_trade_fdi",
@@ -40894,7 +41007,9 @@
               "e": "Both statements are true and R explains A — India views RTAs as 'building blocks' supporting the multilateral WTO framework precisely because, while WTO-compliant, RTAs remain second-best (discriminatory against non-members, inefficient relative to true multilateralism), which is why India frames its RTA engagement as complementary rather than a replacement for WTO-based multilateralism."
             }
           ]
-        }
+        },
+        "title_hi": "विदेश व्यापार नीति, FDI और FPI",
+        "desc_hi": "व्यापार नीति, SEZ, FDI/FPI और पूँजी परिवर्तनीयता"
       },
       {
         "id": "eco_poverty_unemployment",
@@ -41613,7 +41728,9 @@
               "e": "A genuine challenge flagged is that the rising share of casual and contract labour makes conventional 'employed'/'unemployed' categorisations inadequate proxies for actual job quality — surveys are NOT conducted daily (the EUS is an annual survey), unemployment data IS disaggregated by gender, and the multiplicity of labour laws is itself cited as an impediment to both compliance and clean data collection."
             }
           ]
-        }
+        },
+        "title_hi": "गरीबी और बेरोज़गारी",
+        "desc_hi": "गरीबी रेखा समितियाँ, बेरोज़गारी के प्रकार, मनरेगा (MGNREGA) और बहुआयामी गरीबी सूचकांक (MPI)"
       },
       {
         "id": "eco_human_development",
@@ -42310,7 +42427,9 @@
               "e": "JAM (Jan Dhan-Aadhaar-Mobile number trinity) is a technology-enabled DBT delivery solution aimed at improving inclusion of the needy, excluding fake/duplicate accounts, and preventing corruption and leakages in the social sector delivery system — it followed, and built upon, the Jan Dhan Yojana rather than preceding it."
             }
           ]
-        }
+        },
+        "title_hi": "मानव विकास और सामाजिक क्षेत्र",
+        "desc_hi": "HDI, HDR, संबंधित सूचकांक और सतत विकास लक्ष्य (SDG)"
       },
       {
         "id": "eco_inclusive_growth",
@@ -42996,7 +43115,9 @@
               "e": "Both statements are true and R explains A — the need for a systematic disbursement channel (A) is directly addressed by PMJDY/RuPay's role in improving monitoring and local accountability (R), making the reasoning a correct explanation rather than a merely coincidental true statement."
             }
           ]
-        }
+        },
+        "title_hi": "समावेशी विकास और वित्तीय समावेशन",
+        "desc_hi": "समावेशी विकास, PMJDY, मुद्रा (MUDRA), DBT और JAM त्रिमूर्ति"
       },
       {
         "id": "eco_insurance_pension",
@@ -43715,7 +43836,9 @@
               "e": "Both statements are true and R explains A — the 'bail-in' interpretation of Section 52 (empowering write-down of failed banks' liabilities) triggered widespread public apprehension, leading the government to refer the Bill to a Joint Parliamentary Committee, even as the government itself denied such apprehensions were warranted."
             }
           ]
-        }
+        },
+        "title_hi": "बीमा और पेंशन क्षेत्र",
+        "desc_hi": "IRDAI, PMFBY, NPS, PFRDA और पेंशन सुधार"
       },
       {
         "id": "eco_capital_market_instruments",
@@ -44524,7 +44647,9 @@
               "e": "Both statements are factually true, though R is not strictly an explanation of A — rather, both illustrate a broader trend: while SBI, PSBs, LIC and GIC retain special statutory status, comparable earlier special statutes for IFCI, UTI and IDBI were repealed as those institutions were restructured/converted (e.g., via reverse mergers) during financial sector reforms."
             }
           ]
-        }
+        },
+        "title_hi": "पूँजी बाज़ार के साधन",
+        "desc_hi": "इक्विटी, बॉन्ड, डेरिवेटिव, म्यूचुअल फंड, REIT, InvIT, SGB"
       },
       {
         "id": "eco_disinvestment_psu",
@@ -45221,7 +45346,9 @@
               "e": "Both statements are true and R explains A — India's gradualist, phased approach (token disinvestment first, strategic disinvestment later, with continued emphasis on 'public ownership of PSUs as wealth of the nation') stands in explicit contrast to the more radical Thatcher-era UK model of outright privatisation, which the text notes has itself been empirically contested."
             }
           ]
-        }
+        },
+        "title_hi": "विनिवेश और सार्वजनिक क्षेत्र के उद्यम",
+        "desc_hi": "DIPAM, महारत्न/नवरत्न PSU, निजीकरण, NMP"
       },
       {
         "id": "eco_survey_budget_indices",
@@ -45940,7 +46067,9 @@
               "e": "PARA was proposed to tackle India's 'twin balance sheet' problem — high NPAs weighing on public sector banks alongside stressed corporate borrowers unable to service their loans — drawing explicitly on South East Asian economies' use of similar bad-bank-style agencies during their 1996-97 currency crisis; it was not conceived as a recapitalisation-only vehicle, a regulatory replacement for the RBI, or a deposit insurance function (which remains with the DICGC)."
             }
           ]
-        }
+        },
+        "title_hi": "आर्थिक समीक्षा, बजट दस्तावेज़ और प्रमुख सूचकांक",
+        "desc_hi": "आर्थिक समीक्षा, बजट दस्तावेज़, वैश्विक रैंकिंग और सूचकांक"
       },
       {
         "id": "eco_growth_dev_happiness",
@@ -46595,7 +46724,9 @@
               "e": "The 'circular relationship' means growth, if properly channelled into development, feeds back to accelerate further growth and expand the population covered by development — but growth achieved with neglected/ill-cared development eventually undermines growth itself, showing the two are interdependent rather than independent or automatic."
             }
           ]
-        }
+        },
+        "title_hi": "संवृद्धि, विकास और प्रसन्नता",
+        "desc_hi": "प्रगति बनाम संवृद्धि बनाम विकास, भूटान का सकल राष्ट्रीय प्रसन्नता (GNH), विश्व प्रसन्नता रिपोर्ट, ईस्टरलिन विरोधाभास और विकास नीति में व्यवहारगत अंतर्दृष्टि"
       },
       {
         "id": "eco_evolution_indian_economy",
@@ -47173,10 +47304,13 @@
               "e": "The pre-Independence period is explicitly characterised as one of 'near stagnation' with almost no structural change in production or productivity levels — the opposite of rapid industrial diversification or sustained per capita growth."
             }
           ]
-        }
+        },
+        "title_hi": "भारतीय अर्थव्यवस्था का विकासक्रम",
+        "desc_hi": "औपनिवेशिक आर्थिक विरासत, कृषि बनाम उद्योग प्रमुख प्रेरक शक्ति की बहस, नियोजित/मिश्रित अर्थव्यवस्था की उत्पत्ति और सार्वजनिक क्षेत्र के विस्तार का औचित्य"
       }
     ],
-    "pending": []
+    "pending": [],
+    "title_hi": "भारतीय अर्थव्यवस्था"
   },
   "history": {
     "title": "History",
@@ -47786,7 +47920,9 @@
               "e": "Both statements are correct and reflect nuanced historical interpretation — the lack of Harappan-style planning supports <b>independent regional development</b>, while chronological/geographic overlap with the <b>declining Harappan phase</b> suggests some cultures may have had peripheral contact."
             }
           ]
-        }
+        },
+        "title_hi": "प्रागैतिहासिक काल",
+        "desc_hi": "पाषाण युगीन संस्कृतियाँ, स्थल, उपकरण और शैल चित्रकला"
       },
       {
         "id": "hist_indus_valley",
@@ -48393,7 +48529,9 @@
               "e": "Statements 1 and 2 are correct regarding <b>Chanhudaro's</b> lack of a citadel and <b>Kalibangan's</b> inferior drainage. Statement 3 is incorrect, as <b>Banawali</b> actually showed a <b>radial</b> street pattern in parts, not a purely grid layout."
             }
           ]
-        }
+        },
+        "title_hi": "सिंधु घाटी सभ्यता",
+        "desc_hi": "हड़प्पाई स्थल, कलाकृतियाँ, लिपि, अर्थव्यवस्था और पतन"
       },
       {
         "id": "hist_vedic_religious_movements",
@@ -49000,7 +49138,9 @@
               "e": "Statements 1 and 3 are correct. Statement 2 is incorrect — Jain tradition (notably the Digambara view) holds that the original text of one of the Angas was eventually lost, so its complete, undisputed preservation cannot be asserted."
             }
           ]
-        }
+        },
+        "title_hi": "वैदिक युग एवं धार्मिक आंदोलन",
+        "desc_hi": "वैदिक समाज, राजव्यवस्था, महाजनपद, बौद्ध धर्म और जैन धर्म"
       },
       {
         "id": "hist_mauryan_empire",
@@ -49607,7 +49747,9 @@
               "e": "'<b>Devanampiya</b>' translates to 'Beloved of the Gods', while '<b>Piyadasi</b>' means 'of gracious mien' -- both titles used by Ashoka in his inscriptions."
             }
           ]
-        }
+        },
+        "title_hi": "मौर्य साम्राज्य",
+        "desc_hi": "भारत के प्रथम साम्राज्य का उदय, प्रशासन और पतन"
       },
       {
         "id": "hist_post_mauryan_period",
@@ -50214,7 +50356,9 @@
               "e": "Both statements are correct — references to Yavana goods and traders in Sangam literature point to <b>commercial and cultural exchange</b>, with no evidence of political control by the Yavanas over Tamil kingdoms."
             }
           ]
-        }
+        },
+        "title_hi": "मौर्योत्तर काल",
+        "desc_hi": "हिंद-यवन, कुषाण, सातवाहन और संगम युग"
       },
       {
         "id": "hist_gupta_empire",
@@ -50821,7 +50965,9 @@
               "e": "Kalidasa's Gupta-period dating rests on inferred <b>stylistic and cultural parallels</b> with the era, since no contemporary Gupta inscription or record explicitly names him, making the association traditional rather than conclusively documented."
             }
           ]
-        }
+        },
+        "title_hi": "गुप्त साम्राज्य एवं गुप्तोत्तर काल",
+        "desc_hi": "गुप्तों का स्वर्ण युग, पतन और हर्ष का युग"
       },
       {
         "id": "hist_south_indian_dynasties",
@@ -51428,7 +51574,9 @@
               "e": "Both statements are correct — <b>Vikramaditya I's</b> recovery of Vatapi shows the fluctuating nature of the Chalukya-Pallava rivalry, a pattern of alternating fortunes seen widely across <b>early medieval South Indian regional conflicts</b>."
             }
           ]
-        }
+        },
+        "title_hi": "दक्षिण भारतीय राजवंश",
+        "desc_hi": "पल्लव, चालुक्य, राष्ट्रकूट, चोल और पांड्य"
       },
       {
         "id": "hist_ancient_art_architecture",
@@ -52035,7 +52183,9 @@
               "e": "Statement 1 is a reasonable inference drawn by art historians. Statement 2 directly contradicts this, since shared motifs across distant sites actually suggest <b>inter-regional exchange</b>, not purely localised, isolated production."
             }
           ]
-        }
+        },
+        "title_hi": "प्राचीन भारत की कला एवं स्थापत्य",
+        "desc_hi": "स्तूप, गुफाएँ, मूर्तिकला शैलियाँ और अशोक के स्तंभ"
       },
       {
         "id": "hist_delhi_sultanate",
@@ -52642,7 +52792,9 @@
               "e": "Statement 3 is incorrect and overstated; many modern historians view Muhammad bin Tughlaq's measures, such as the capital transfer, as having rational strategic goals despite poor execution. Statements 1 and 2 are accurate, with <b>Ziauddin Barani</b> being a principal contemporary source."
             }
           ]
-        }
+        },
+        "title_hi": "दिल्ली सल्तनत",
+        "desc_hi": "पाँच राजवंश, प्रमुख शासक, सुधार और दक्षिणी राज्य"
       },
       {
         "id": "hist_vijayanagara_bahmani",
@@ -53249,7 +53401,9 @@
               "e": "All three statements are correct. The <b>Raichur doab</b> was a persistent flashpoint; the <b>Golconda diamond fields</b> lay in the Krishna-Godavari tract; and Krishnadeva Raya decisively defeated <b>Ismail Adil Shah of Bijapur</b> at the Battle of Raichur (1520), securing the doab for Vijayanagara."
             }
           ]
-        }
+        },
+        "title_hi": "विजयनगर एवं बहमनी राज्य",
+        "desc_hi": "दक्कन में सत्ता संघर्ष: विजयनगर साम्राज्य और बहमनी सल्तनत"
       },
       {
         "id": "hist_mughal_empire",
@@ -53856,7 +54010,9 @@
               "e": "All three statements are correct: Babur's victories at <b>Panipat (1526)</b> and <b>Khanwa (1527)</b> established Mughal power, and he recorded his life in the <b>Baburnama</b>, written in Chaghatai Turkish."
             }
           ]
-        }
+        },
+        "title_hi": "मुगल साम्राज्य",
+        "desc_hi": "मुगल शासक, प्रशासन, संस्कृति और पतन"
       },
       {
         "id": "hist_maratha_empire",
@@ -54463,7 +54619,9 @@
               "e": "All three statements are correct. The <b>Treaty of Bassein</b> imposed a subsidiary force at Peshwa expense with ceded territory, alarmed other Maratha chiefs (<b>Scindia, Bhonsle</b>) who saw it as compromising Maratha independence, and this resistance led directly to the <b>Second Anglo-Maratha War</b> (1803-05)."
             }
           ]
-        }
+        },
+        "title_hi": "मराठा साम्राज्य",
+        "desc_hi": "शिवाजी, पेशवा और मराठा शक्ति का उदय"
       },
       {
         "id": "hist_sikh_empire_gurus",
@@ -55070,7 +55228,9 @@
               "e": "Statements 1 and 2 are correct — <b>Sahajdhari</b> Sikhs follow Sikh teachings without formal <b>Khalsa (Amrit) initiation</b>, unlike baptised Khalsa Sikhs. Statement 3 is false, as this distinction has roots going back to the time of Guru Gobind Singh's institution of the Khalsa in 1699, well before British annexation."
             }
           ]
-        }
+        },
+        "title_hi": "सिख साम्राज्य एवं सिख गुरु",
+        "desc_hi": "सिख गुरु, खालसा और रणजीत सिंह का साम्राज्य"
       },
       {
         "id": "hist_bhakti_sufi_movements",
@@ -55677,7 +55837,9 @@
               "e": "<b>Wahdat-al-wujud</b>'s emphasis on the unity of all being parallels the non-dualism of <b>Advaita Vedanta</b>, which holds that ultimate reality is one undivided Brahman."
             }
           ]
-        }
+        },
+        "title_hi": "भक्ति एवं सूफी आंदोलन",
+        "desc_hi": "मध्यकालीन भारत में भक्ति संत और सूफी सिलसिले"
       },
       {
         "id": "hist_medieval_administration_economy",
@@ -56284,7 +56446,9 @@
               "e": "All three statements are correct. The differentiated categories (<b>khalisa, jagir, madad-i-maash</b>) served distinct administrative purposes; <b>madad-i-maash</b> grants were indeed revenue-free, reducing extractable revenue, yet they served the state's interest in supporting institutions that lent it religious and ideological legitimacy."
             }
           ]
-        }
+        },
+        "title_hi": "मध्यकालीन भारत का प्रशासन एवं अर्थव्यवस्था",
+        "desc_hi": "भू-राजस्व, मनसबदारी, व्यापार और कृषि अर्थव्यवस्था"
       },
       {
         "id": "hist_medieval_art_architecture",
@@ -56891,7 +57055,9 @@
               "e": "Both statements are correct: the <b>Gol Gumbaz</b> dome's unique acoustics create the famous whispering gallery effect, and its structural support uses intersecting arches (a distinct engineering solution) compared to the drum-and-dome system of the Taj Mahal."
             }
           ]
-        }
+        },
+        "title_hi": "मध्यकालीन भारत की कला एवं स्थापत्य",
+        "desc_hi": "भारतीय-इस्लामी तथा मुगल कला, स्थापत्य और चित्रकला"
       },
       {
         "id": "hist_european_advent_british_expansion",
@@ -57498,7 +57664,9 @@
               "e": "Both statements are correct. The <b>Charter Act of 1813</b> opened Indian trade to all British subjects but kept the China/tea monopoly, which the <b>Charter Act of 1833</b> then abolished, ending the Company's commercial character entirely."
             }
           ]
-        }
+        },
+        "title_hi": "यूरोपीय शक्तियों का आगमन एवं ब्रिटिश विस्तार",
+        "desc_hi": "यूरोपीय व्यापारिक प्रतिद्वंद्विता और ब्रिटिश सत्ता का उदय"
       },
       {
         "id": "hist_1857_revolt_reform_movements",
@@ -58105,7 +58273,9 @@
               "e": "The <b>Young Bengal Movement</b>, inspired by Derozio, promoted radical rationalism and critique of orthodox Hindu social customs among educated youth in Calcutta."
             }
           ]
-        }
+        },
+        "title_hi": "1857 का विद्रोह एवं सामाजिक-धार्मिक सुधार आंदोलन",
+        "desc_hi": "महान विद्रोह और 19वीं सदी के सुधार आंदोलन"
       },
       {
         "id": "hist_economic_impact_british_rule",
@@ -58712,7 +58882,9 @@
               "e": "Both statements are correct: the <b>Champaran Agrarian Act</b> abolished the tinkathia system, marking one of the earliest tangible legislative successes of a Gandhi-led campaign in India."
             }
           ]
-        }
+        },
+        "title_hi": "ब्रिटिश शासन का आर्थिक प्रभाव",
+        "desc_hi": "औपनिवेशिक धन-निकासी, भू-राजस्व और अनौद्योगीकरण"
       },
       {
         "id": "hist_administrative_structure_constitutional_acts",
@@ -59319,7 +59491,9 @@
               "e": "Statements 1 and 3 are correct. Statement 2 is false - the <b>1935 Act</b> actually <b>retained and even expanded</b> separate/communal representation (including for depressed classes, per the Poona Pact compromise on joint electorate with reserved seats), rather than abolishing separate electorates."
             }
           ]
-        }
+        },
+        "title_hi": "प्रशासनिक ढाँचा एवं संवैधानिक अधिनियम (1773-1935)",
+        "desc_hi": "संवैधानिक अधिनियम और प्रशासनिक विकास, 1773-1935"
       },
       {
         "id": "hist_press_education_social_change",
@@ -59926,7 +60100,9 @@
               "e": "Statement 1 is correct. Statement 2 is false - papers such as <b>'The Hindu' (1878), 'Kesari' (1881) and 'Amrita Bazar Patrika' (1868)</b> were all founded well before 1892, showing nationalist press growth predated that particular legislative milestone."
             }
           ]
-        }
+        },
+        "title_hi": "ब्रिटिश शासन में प्रेस, शिक्षा एवं सामाजिक परिवर्तन",
+        "desc_hi": "प्रेस, शिक्षा सुधार और सामाजिक परिवर्तन"
       },
       {
         "id": "hist_national_movement",
@@ -60533,7 +60709,9 @@
               "e": "The <b>Mountbatten Plan</b> laid out the concrete mechanics and an accelerated timeline for partition, leading to the creation of India and Pakistan as independent dominions on 15 August 1947."
             }
           ]
-        }
+        },
+        "title_hi": "भारतीय राष्ट्रीय आंदोलन (1885-1947)",
+        "desc_hi": "कांग्रेस की स्थापना से स्वतंत्रता और विभाजन तक"
       },
       {
         "id": "hist_peasant_tribal_movements",
@@ -61140,7 +61318,9 @@
               "e": "The riots revealed how rigid revenue demands combined with moneylender exploitation to dispossess peasants, leading the colonial state to intervene through the <b>Deccan Agriculturists' Relief Act, 1879</b>."
             }
           ]
-        }
+        },
+        "title_hi": "किसान एवं जनजातीय आंदोलन",
+        "desc_hi": "नील विद्रोह, दक्कन दंगे, चंपारण, खेड़ा और बारदोली सत्याग्रह जैसे कृषक विद्रोह, तथा संथाल हूल, मुंडा उलगुलान, कोल और भील विद्रोह सहित जनजातीय विद्रोह।"
       },
       {
         "id": "hist_revolutionary_movements_ina",
@@ -61747,7 +61927,9 @@
               "e": "Both statements are correct; the symbolic transfer of the islands and Loganathan's appointment as Governor were meant to demonstrate the Azad Hind government's claim to sovereign Indian territory, even though real control remained with Japan."
             }
           ]
-        }
+        },
+        "title_hi": "क्रांतिकारी आंदोलन एवं आज़ाद हिंद फ़ौज",
+        "desc_hi": "अनुशीलन समिति, ग़दर पार्टी, एच.एस.आर.ए., भगत सिंह, चंद्रशेखर आज़ाद और सूर्य सेन सहित क्रांतिकारी राष्ट्रवाद, तथा सुभाष चंद्र बोस के नेतृत्व में आज़ाद हिंद फ़ौज (INA), रानी झाँसी रेजिमेंट और आज़ाद हिंद फ़ौज के मुकदमे।"
       },
       {
         "id": "hist_post_independence_consolidation",
@@ -62354,7 +62536,9 @@
               "e": "Critics argued the SRC's heavy reliance on linguistic criteria left some contentious areas, like Bombay city and the Belgaum/Karwar border region, unresolved, fuelling continued regional agitation even after 1956."
             }
           ]
-        }
+        },
+        "title_hi": "स्वतंत्रता-पश्चात् एकीकरण",
+        "desc_hi": "सरदार पटेल और वी.पी. मेनन के नेतृत्व में रियासतों का एकीकरण (हैदराबाद, जूनागढ़, कश्मीर, गोवा), राज्यों का भाषाई पुनर्गठन, राज्य पुनर्गठन अधिनियम 1956 और आरंभिक राष्ट्र-निर्माण।"
       },
       {
         "id": "hist_art_forms",
@@ -62961,7 +63145,9 @@
               "e": "Statement 3 is incorrect; Rasa theory, articulated in the <b>Natyashastra</b>, underlies the aesthetic framework of Indian classical dance forms as much as drama, guiding how abhinaya evokes rasa in the audience."
             }
           ]
-        }
+        },
+        "title_hi": "भारतीय कला रूप",
+        "desc_hi": "शास्त्रीय नृत्य, हिंदुस्तानी और कर्नाटक संगीत, मधुबनी, वारली, तंजौर, पट्टचित्र जैसी चित्रकला शैलियाँ तथा मुगल/राजपूत लघुचित्र, लोक रंगमंच, कठपुतली, युद्ध कलाएँ और पारंपरिक शिल्प।"
       },
       {
         "id": "hist_communalism_partition",
@@ -63568,7 +63754,9 @@
               "e": "The INA trials briefly created rare unity across parties in defending the accused and fuelled nationalist sentiment, contributing to unrest such as the <b>1946 RIN Mutiny</b>; however, they had no direct causal link to the separate collapse of the Cabinet Mission's grouping scheme."
             }
           ]
-        }
+        },
+        "title_hi": "सांप्रदायिकता एवं विभाजन",
+        "desc_hi": "सांप्रदायिकता का उदय, मुस्लिम लीग, द्वि-राष्ट्र सिद्धांत, लाहौर प्रस्ताव 1940, क्रिप्स मिशन, भारत छोड़ो आंदोलन, कैबिनेट मिशन योजना 1946, प्रत्यक्ष कार्रवाई दिवस, माउंटबेटन योजना, भारत का विभाजन 1947, रैडक्लिफ रेखा, शरणार्थी संकट"
       },
       {
         "id": "hist_working_class_movements",
@@ -64175,7 +64363,9 @@
               "e": "The prolonged trial (1929-33) kept accused leaders away from active organising and drew notable international sympathy, including from British Labour figures. However, the case did <b>not result in a permanent ban on the CPI</b>, which continued to operate (with varying degrees of legality) thereafter, making statement 3 incorrect."
             }
           ]
-        }
+        },
+        "title_hi": "श्रमिक वर्ग आंदोलन",
+        "desc_hi": "भारतीय श्रमिक संघवाद का उदय, ए.आई.टी.यू.सी. का गठन, प्रमुख श्रमिक नेता (एन.एम. लोखंडे, नारायण मेघाजी लोखंडे, बी.पी. वाडिया, वी.वी. गिरि), कारखाना अधिनियम, श्रम पर रॉयल आयोग, श्रमिक आंदोलन पर साम्यवादी प्रभाव, बंबई/कानपुर के कपड़ा मिल हड़तालें, मेरठ षड्यंत्र केस"
       },
       {
         "id": "hist_philosophy_schools",
@@ -64782,7 +64972,9 @@
               "e": "Nyaya philosophers such as <b>Udayana</b> (in works like Nyayakusumanjali) presented cosmological/design-type arguments for Ishvara, paralleling later Western teleological arguments. However, <b>Purva Mimamsa notably did not require Ishvara</b> for its ritual efficacy theory, instead relying on apurva, making statement 3 incorrect."
             }
           ]
-        }
+        },
+        "title_hi": "भारतीय दर्शन के संप्रदाय",
+        "desc_hi": "छह आस्तिक (वैदिक) दर्शन — न्याय, वैशेषिक, सांख्य, योग, मीमांसा, वेदांत — और नास्तिक (अवैदिक) दर्शन — बौद्ध, जैन, चार्वाक/लोकायत — उनके संस्थापक, मूल सिद्धांत और प्रमुख ग्रंथ"
       },
       {
         "id": "hist_world_history",
@@ -65389,10 +65581,13 @@
               "e": "All three are correct: <b>Korea</b> was split at the <b>38th parallel</b> in 1945, <b>Vietnam</b> was divided at the <b>17th parallel</b> under the 1954 <b>Geneva Accords</b>, and the <b>1947 UN Partition Plan</b> proposed separate Jewish and Arab states in Palestine."
             }
           ]
-        }
+        },
+        "title_hi": "यूपीएससी के लिए विश्व इतिहास",
+        "desc_hi": "अमेरिकी क्रांति, फ्राँसीसी क्रांति, औद्योगिक क्रांति, जर्मनी और इटली का एकीकरण, रूसी क्रांति, प्रथम विश्व युद्ध, द्वितीय विश्व युद्ध, एशिया और अफ्रीका में उपनिवेशवाद की समाप्ति, शीत युद्ध, राष्ट्रीय सीमाओं का पुनर्निर्धारण"
       }
     ],
-    "pending": []
+    "pending": [],
+    "title_hi": "इतिहास"
   },
   "geography": {
     "title": "Geography",
@@ -66400,7 +66595,9 @@
               "e_hi": "कथन 3 गलत है — ध्रुवीय मार्गों को दो कारणों से महत्त्व दिया जाता है: वे तेज़ हैं और वे अत्यंत भीड़भाड़ वाले पारंपरिक मार्गों पर हवाई यातायात की भीड़ कम करने में भी सहायक हैं; यह दावा कि भीड़ कम करने की कोई भूमिका नहीं है, पाठ के विपरीत है। कथन 1 और 2 दिए गए विशिष्ट मार्ग-उदाहरणों का सही उल्लेख करते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "पृथ्वी और ब्रह्मांड",
+        "desc_hi": "सौरमंडल और ग्रह; पृथ्वी का आकार और विस्तार; गोलाकारता के प्रमाण; घूर्णन और परिक्रमण; दिन और रात; अक्षीय झुकाव, अयनांत और विषुव; अक्षांश और देशांतर; समय क्षेत्र और अंतरराष्ट्रीय तिथि रेखा; वृहत वृत्त मार्ग"
       },
       {
         "id": "earths_crust",
@@ -67367,7 +67564,9 @@
               "e_hi": "पाठ ग्रेनाइट, डायोराइट और गैब्रो को स्पष्ट रूप से पातालीय (अंतर्वेधी) चट्टानों के रूप में एक साथ रखता है, जो गहराई में धीरे-धीरे ठंडी होकर बड़े क्रिस्टल बनाती हैं, जबकि बेसाल्ट को सामान्य ज्वालामुखीय (बहिर्वेधी) चट्टान बताया गया है जो सतह पर तेज़ी से जमकर छोटे क्रिस्टल बनाती है।"
             }
           ]
-        }
+        },
+        "title_hi": "पृथ्वी की भूपर्पटी",
+        "desc_hi": "पृथ्वी की संरचना (सियाल, सीमा, मैंटल, क्रोड); चट्टानों का वर्गीकरण; स्थलाकृति पर चट्टानों के प्रकार का प्रभाव; भू-संचलन और पर्वत-निर्माण; पर्वत, पठार और मैदान के प्रकार"
       },
       {
         "id": "volcanism_and_earthquakes",
@@ -68334,7 +68533,9 @@
               "e_hi": "कथन 3 गलत है — पाठ कहता है कि तीव्र भूकंपों के दौरान पहाड़ियाँ 'इतनी हिल जाती हैं कि भूस्खलन व्यापक रूप से होते हैं', जो इस दावे का सीधा खंडन करता है कि भूस्खलन दुर्लभ हैं या पहाड़ी ढालें अधिक स्थिर होती हैं। कथन 1 और 2 सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "ज्वालामुखीयता और भूकंप",
+        "desc_hi": "आग्नेय अंतर्वेधी स्थलरूप; ज्वालामुखी और मैग्मा की उत्पत्ति; क्षारीय बनाम अम्लीय लावा; ज्वालामुखी के प्रकार; बहिर्वेधी स्थलरूप; प्रसिद्ध ज्वालामुखी विस्फोट; ज्वालामुखियों का वितरण; गीजर और उष्ण स्रोत; भूकंप"
       },
       {
         "id": "weathering_mass_movement_groundwater",
@@ -69090,7 +69291,9 @@
               "e_hi": "दोनों सही हैं और R, A की व्याख्या करता है — पाठ में स्पष्ट कहा गया है कि 'कुएँ शुष्क क्षेत्रों में विशेष रूप से महत्त्वपूर्ण हैं जहाँ सतही जल कम है परंतु नीचे की चट्टानों में भौमजल है', जो सतही जल की कमी को कुओं द्वारा भौमजल की उपलब्धता के महत्त्व से सीधे जोड़ता है।"
             }
           ]
-        }
+        },
+        "title_hi": "अपक्षय, मंद संचलन और भूमिगत जल",
+        "desc_hi": "अनाच्छादन और उसके चरण; रासायनिक अपक्षय (विलयन, ऑक्सीकरण, कार्बनिक अम्ल); यांत्रिक अपक्षय (तापमान परिवर्तन/अपपत्रण, आर्द्रन-शुष्कन, तुषार क्रिया, जैविक कारक); मंद संचलन (मृदा सर्पण, मृदा-प्रवाह, भूस्खलन); भूमिगत जल, सरंध्रता और पारगम्यता; जल-स्तर और जलभृत; झरने और कुएँ (आर्टीजियन कुओं सहित)"
       },
       {
         "id": "landforms_made_by_running_water",
@@ -70019,7 +70222,9 @@
               "e_hi": "कथन 3 गलत है — पाठ में कहा गया है कि ये लक्षण 'नदी मार्ग के किसी भी भाग में उत्पन्न हो सकते हैं', केवल पर्वतीय मार्ग में इनकी संख्या सबसे अधिक होती है, ये केवल वहीं सीमित नहीं हैं। कथन 1 और 2 सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "प्रवाहित जल द्वारा निर्मित स्थलरूप",
+        "desc_hi": "नदी तंत्र का विकास और अपवाह प्रतिरूप; नदी का भार और परिवहन; अपरदन प्रक्रियाएँ (अपघर्षण, संक्षारण, जलीय क्रिया, सन्निघर्षण); नदी की तीन अवस्थाएँ (ऊपरी, मध्य, निचली) और उनके स्थलरूप, जिनमें नदी अपहरण, जलप्रपात, विसर्प, गोखुर झीलें और डेल्टा शामिल हैं; नदी का नवोन्मेष; और नदियों के मानवीय पहलू"
       },
       {
         "id": "landforms_of_glaciation",
@@ -70794,7 +70999,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — पाठ सीधे तौर पर हिमानित आल्प्स में पर्यटकों की बड़ी संख्या का कारण हिमानीकरण से निर्मित भव्य दृश्यावली को बताता है, जो स्कीइंग, पर्वतारोहण और दर्शनीय स्थलों के भ्रमण जैसी लोकप्रिय गतिविधियों को सहारा देती है।"
             }
           ]
-        }
+        },
+        "title_hi": "हिमानीकरण के स्थलरूप",
+        "desc_hi": "हिमयुग और हिम-पिंडों के प्रकार (हिम चादरें, हिम टोपियाँ, नूनाटक, हिमशैल, हिमनद); उच्च भूमि हिमानीकरण के स्थलरूप (सर्क, अरेत, U-आकार की घाटियाँ, लटकती घाटियाँ, हिमोढ़, फियोर्ड); हिमानीकृत निम्न भूमियों के स्थलरूप (रॉश मुटोने, क्रैग एंड टेल, बोल्डर क्ले, आगंतुक शिलाखंड, ड्रमलिन, एस्कर, हिमोढ़ोढ़ मैदान); और हिमानीकृत स्थलरूपों के मानवीय पहलू"
       },
       {
         "id": "arid_or_desert_landforms",
@@ -71625,7 +71832,9 @@
               "e_hi": "तीनों कथन सही हैं: दोनों स्थलरूप 'कटक और खाँचा' प्रकृति साझा करते हैं; वे विशेष रूप से परतों के क्षैतिज बनाम ऊर्ध्वाधर विन्यास में भिन्न हैं; और पाठ बताता है कि यारदांग नाम मध्य एशिया से आया है, जबकि ज़्यूगेन के लिए ऐसा कोई तुलनीय नामकरण-मूल नहीं दिया गया है।"
             }
           ]
-        }
+        },
+        "title_hi": "शुष्क या मरुस्थलीय स्थलरूप",
+        "desc_hi": ""
       },
       {
         "id": "limestone_and_chalk_landforms",
@@ -72245,7 +72454,9 @@
               "e_hi": "कथन 3 गलत है — इस क्षेत्र में कार्स्ट विकास अम्लीय वर्षा-जल द्वारा चूना पत्थर के विलयन का परिणाम है, ज्वालामुखी गतिविधि का नहीं, जिसकी पाठ में कार्स्ट निर्माण के विवरण में कोई भूमिका नहीं है। कथन 1 और 2 सही हैं: दिनारिक आल्प्स क्षेत्र एक क्लासिक, सुविकसित कार्स्ट भूदृश्य है और उस व्यापक बाल्कन कार्स्ट क्षेत्र के भीतर स्थित है जिसने इस स्थलाकृति को नाम दिया।"
             }
           ]
-        }
+        },
+        "title_hi": "चूना पत्थर और खड़िया के स्थलरूप",
+        "desc_hi": ""
       },
       {
         "id": "lakes",
@@ -72827,7 +73038,9 @@
               "e_hi": "तीनों कथन सही हैं, जो पाठ में स्विट्ज़रलैंड, संयुक्त राज्य अमेरिका और स्वीडन के प्रमुख झील-तटीय पर्यटन स्थलों की सूची और आल्पीय हिमनदीय झीलों के आसपास पर्यटन के राष्ट्रीय महत्त्व के विशिष्ट उल्लेख से मेल खाते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "झीलें",
+        "desc_hi": ""
       },
       {
         "id": "coastal_landforms",
@@ -73409,7 +73622,9 @@
               "e_hi": "कथन 3 गलत है — NCERT महासागरीय धाराओं को प्रभावित करने वाले चार प्राथमिक बल बताती है: सौर ताप, पवन, गुरुत्व और कोरिऑलिस बल, केवल पवन नहीं। कथन 1 और 2 ठंडी और गर्म धाराओं के विशिष्ट वितरण का सही वर्णन करते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "तटीय स्थलरूप",
+        "desc_hi": ""
       },
       {
         "id": "islands_and_coral_reefs",
@@ -73875,7 +74090,9 @@
               "e_hi": "कथन 3 गलत है — केवल महाद्वीपीय द्वीप ही (अपने पूर्व भौतिक संबंध के कारण) मुख्य भूमि के साथ वनस्पति/जीव-जंतु की समानता साझा करते हैं; इसके विपरीत महासागरीय द्वीपों की वनस्पति और जीव-जंतु 'महाद्वीपों से असंबंधित' होते हैं। कथन 1 और 2 सही हैं, जैसा पाठ के अपने नमूना वस्तुनिष्ठ प्रश्न में मुख्य भूमि से दूरी को सबसे बड़ी विभेदक विशेषता बताया गया है।"
             }
           ]
-        }
+        },
+        "title_hi": "द्वीप और प्रवाल भित्तियाँ",
+        "desc_hi": ""
       },
       {
         "id": "the_oceans",
@@ -74400,7 +74617,9 @@
               "e_hi": "यह कथन गलत है — पाठ में दक्षिणी हिंद महासागर की धाराओं को अन्य महासागरों की तरह ही 'एक चक्र' (अगुलहास/मोज़ाम्बिक धारा, पछुआ पवन अपवाह और पश्चिमी ऑस्ट्रेलियाई धारा के माध्यम से) बनाते हुए बताया गया है, संगठित परिसंचरण से रहित नहीं। शेष तीन कथन सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "महासागर",
+        "desc_hi": ""
       },
       {
         "id": "weather",
@@ -74925,7 +75144,9 @@
               "e_hi": "कथन 2 गलत है — वाष्पीकरण (द्रव से वाष्प) और संघनन (वाष्प से द्रव) विपरीत प्रक्रियाएँ हैं जिनकी भौतिक आवश्यकताएँ भिन्न हैं (वाष्पीकरण के लिए सामान्यतः ऊष्मा आवश्यक है, संघनन के लिए ओसांक तक ठंडा होना), न कि एक ही प्रक्रिया का समान दशाओं में उलटा चलना। कथन 1 और 3 सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "मौसम",
+        "desc_hi": ""
       },
       {
         "id": "climate",
@@ -75605,7 +75826,9 @@
               "e_hi": "कथन 3 गलत है — NCERT स्पष्ट रूप से कहता है कि शीत वाताग्र उष्ण वाताग्र से अधिक तेज गति से चलता है, और अंततः उसे पकड़कर गर्म वायु को पूरी तरह भूमि से ऊपर उठा देता है (अधिविष्टन), इसका उलटा नहीं। कथन 1 और 2 सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "जलवायु",
+        "desc_hi": "सामान्य जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 10 'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' से): वायुमंडल की परतें और संघटन; सूर्यातप; तापमान को प्रभावित करने वाले कारक (अक्षांश, ऊँचाई/ह्रास दर, महाद्वीपीयता, महासागरीय धाराएँ/पवनें, ढाल/पक्ष, वनस्पति/मृदा, मेघाच्छादन); वर्षण के रूप; वर्षा के प्रकार (संवहनीय, पर्वतीय, चक्रवातीय); विश्व के दाब पेटियाँ और ग्रहीय पवनें; स्थल/समुद्री समीर, मानसून और स्थानीय पवनें; उष्णकटिबंधीय चक्रवात/हरिकेन/टॉर्नेडो; शीतोष्ण चक्रवात और प्रतिचक्रवात; तथा NCERT का सामान्य परिसंचरण मॉडल (हैडली/फेरल/ध्रुवीय कोशिकाएँ, ITCZ), एल नीनो/ENSO, वायु राशियाँ, वाताग्र और बहिरुष्णकटिबंधीय चक्रवात का निर्माण"
       },
       {
         "id": "hot_wet_equatorial_climate",
@@ -75958,7 +76181,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की सही व्याख्या करता है — एन.सी.ई.आर.टी. और गोह चेंग लियोंग दोनों विषुवतीय/Af जलवायु के घने, जैव-विविधतापूर्ण सदाबहार वन आवरण का कारण वर्षभर के उच्च तापमान और प्रचुर, भली-भाँति वितरित वर्षा को बताते हैं, जो पादप वृद्धि पर कभी शुष्कता या ठंड का प्रतिबंध नहीं लगाते।"
             }
           ]
-        }
+        },
+        "title_hi": "उष्ण आर्द्र विषुवतीय जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 15, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): विषुवतीय जलवायु का वितरण; तापमान और वर्षण की विशेषताएँ; उष्णकटिबंधीय वर्षावन और उसकी परतों की संरचना, प्रजाति विविधता और द्वितीयक वनस्पति (बेलुकार); आर्थिक जीवन, रोपण कृषि (रबड़, कोको) और विकास को प्रभावित करने वाले कारक (स्वास्थ्य, कीट, मृदा क्षरण); NCERT की कोपेन वर्गीकरण योजना और संबंधित उष्णकटिबंधीय आर्द्र (Af) जलवायु प्रकार के साथ समेकित"
       },
       {
         "id": "tropical_monsoon_and_marine_climate",
@@ -76311,7 +76536,9 @@
               "e_hi": "सही मिलान A-2, B-1, C-3 है: आम्र वर्षा केरल/तटीय कर्नाटक में आमों को पकाने में सहायक मानसून-पूर्व बौछार है; नॉरवेस्टर बंगाल/असम के सायंकालीन आँधी-तूफ़ान हैं जिन्हें 'कालबैसाखी' कहा जाता है; और लू उत्तर/उत्तर-पश्चिम भारत की ग्रीष्म ऋतु की गर्म, शुष्क पवन है — इनमें से किसी का गोह चेंग लियोंग ने विशेष रूप से नाम नहीं लिया है।"
             }
           ]
-        }
+        },
+        "title_hi": "उष्णकटिबंधीय मानसूनी और समुद्री जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 16, और NCERT कक्षा XI 'भारत: भौतिक पर्यावरण', अध्याय 4 'जलवायु', तथा NCERT कक्षा XI भाग 1 अध्याय 12 से): उष्णकटिबंधीय मानसूनी और उष्णकटिबंधीय समुद्री जलवायु का वितरण और क्रियाविधि; भारत की तीन ऋतुओं का चक्र (शीत शुष्क, उष्ण शुष्क, वर्षा) और लौटता मानसून; मानसूनी वन वनस्पति; आर्द्र धान की खेती, रोपण फसलें (चाय, कॉफी), लकड़ी कटाई (सागौन) और स्थानांतरी कृषि; NCERT के जेट धाराओं, ITCZ, मानसून के आगमन/विराम, भारतीय मानसून के समय पर एल नीनो के प्रभाव और स्थानीय तूफानों (आम्र वर्षा, काल बैसाखी, लू) के अधिक क्रियात्मक विवरण के साथ समेकित"
       },
       {
         "id": "savanna_or_sudan_climate",
@@ -76586,7 +76813,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — यह Aw जलवायु की (Af/Am की तुलना में) छोटी, कम विश्वसनीय आर्द्र ऋतु और लंबी, अधिक कठोर शुष्क ऋतु ही है जो वनस्पति को पर्णपाती, सूखा-अनुकूलित और बिखरे वृक्षों वाले घास के मैदान जैसे रूप अपनाने को विवश करती है, जैसा कि एन.सी.ई.आर.टी. और गोह चेंग लियोंग दोनों स्वतंत्र रूप से वर्णित करते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "सवाना या सूडान जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 17, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): सवाना/सूडान जलवायु का वितरण; वर्षा और तापमान की विशेषताएँ; हरमट्टन; सवाना वनस्पति (पार्कलैंड, पर्णपाती अनुकूलन) और पशु जीवन; मसाई (पशुचारक) और हौसा (स्थायी कृषक) का मानव जीवन; समस्याएँ और विकास की संभावनाएँ; NCERT के कोपेन वर्गीकरण और संबंधित उष्णकटिबंधीय आर्द्र-शुष्क (Aw) जलवायु प्रकार के साथ समेकित"
       },
       {
         "id": "hot_desert_and_midlatitude_desert_climate",
@@ -76882,7 +77111,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — अल अज़ीज़िया का चरम रिकॉर्ड उन्हीं अत्यधिक उच्च ग्रीष्मकालीन अधिकतम तापमान और बड़े ताप-परिसर का एक विशिष्ट, भली-भाँति प्रलेखित उदाहरण है जिसे एनसीईआरटी BSh/BWh (उपोष्ण स्टेपी/मरुस्थल) जलवायु प्रकार की सामान्य विशेषता बताता है, और यह उसी घटना के बारे में गोह चेंग लियोंग के अपने वर्णन की पुष्टि करता है।"
             }
           ]
-        }
+        },
+        "title_hi": "उष्ण मरुस्थलीय और मध्य-अक्षांशीय मरुस्थलीय जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 18, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): उष्ण और मध्य-अक्षांशीय मरुस्थलों का वितरण; वर्षा की क्रियाविधि (अश्व अक्षांश, ठंडी धाराएँ) और तापमान की चरम सीमाएँ; मरुद्भिद वनस्पति के अनुकूलन; मरुस्थल के निवासी (आदिम शिकारी, घुमंतू पशुपालक, कारवाँ व्यापारी, स्थायी कृषक, खनन बस्तियों के निवासी); NCERT के कोपेन वर्गीकरण और संबंधित शुष्क जलवायु (BSh, BWh, BSk, BWk) समूह के साथ समेकित"
       },
       {
         "id": "warm_temperate_western_margin_mediterranean_climate",
@@ -77157,7 +77388,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — एनसीईआरटी (ग्रीष्म में उपोष्ण उच्च वायुदाब, शीत में पछुआ पवन का प्रभाव) और गोह चेंग लियोंग (ग्रीष्म में अपतटीय व्यापारिक पवनें, शीत में अभितटीय पछुआ पवनें), दोनों स्वतंत्र रूप से इसी मौसमी पवन-पेटी विस्थापन को भूमध्यसागरीय जलवायु के विशिष्ट शीतकालीन-वर्षा, ग्रीष्मकालीन-सूखा प्रतिरूप की क्रियाविधि बताते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "उष्ण शीतोष्ण पश्चिमी तटीय (भूमध्यसागरीय) जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 19, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): भूमध्यसागरीय जलवायु का वितरण और क्रियाविधि; ग्रीष्मकालीन सूखा और शीतकालीन वर्षा की विशेषताएँ; स्थानीय पवनें (सिरॉको, मिस्ट्राल, बोरा); भूमध्यसागरीय वनस्पति (सदाबहार वन, मैक्विस/माक्की/चैपरल/मैली झाड़ियाँ, गैरीग); बागवानी, अनाज की खेती और मदिरा उत्पादन; NCERT के कोपेन वर्गीकरण और संबंधित भूमध्यसागरीय (Cs) जलवायु प्रकार के साथ समेकित"
       },
       {
         "id": "temperate_continental_steppe_climate",
@@ -77394,7 +77627,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — विनिपेग का असाधारण रूप से बड़ा वार्षिक ताप-परिसर (गोह चेंग लियोंग के अनुसार लगभग 39°C) कोपेन/एनसीईआरटी द्वारा वर्गीकृत इसकी उच्च-अक्षांशीय, महाद्वीपीय (BSk-प्रकार) स्थिति का प्रत्यक्ष परिणाम है, जो निम्न-अक्षांशीय उपोष्ण (BSh/BWh) जलवायु की तुलना में स्वाभाविक रूप से अधिक मौसमी चरमताएँ उत्पन्न करती है।"
             }
           ]
-        }
+        },
+        "title_hi": "शीतोष्ण महाद्वीपीय (स्टेपी) जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 20, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): स्टेपी, प्रेयरी, पंपास, वेल्ड और डाउन्स का वितरण; उत्तरी और दक्षिणी गोलार्ध की स्टेपी जलवायु के बीच तापमान और वर्षण का अंतर; चिनूक पवन; स्टेपी घास के मैदानों की वनस्पति; घुमंतू पशुचारण, विस्तृत यंत्रीकृत गेहूँ की खेती और पशुपालन फार्म (रैंचिंग); NCERT के कोपेन वर्गीकरण और संबंधित मध्य-अक्षांशीय स्टेपी/मरुस्थलीय (BSk/BWk) जलवायु प्रकारों के साथ समेकित"
       },
       {
         "id": "warm_temperate_eastern_margin_china_type_climate",
@@ -77650,7 +77885,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — इन क्षेत्रों के लिए NCERT का एकल Cfa वर्गीकरण गोह चेंग लियोंग के इस विचार की पुष्टि करता है कि चीन, खाड़ी और नेटाल प्रकार (मानसूनी परिवर्तन की मात्रा में) एक ही मूलभूत रूप से साझा उष्ण, आर्द्र-ग्रीष्म, पूर्वी-सीमांत उपोष्णकटिबंधीय जलवायु के रूपांतर हैं, न कि मूलतः भिन्न जलवायु प्रकार।"
             }
           ]
-        }
+        },
+        "title_hi": "उष्ण शीतोष्ण पूर्वी तटीय (चीन तुल्य) जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 21, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): चीन, खाड़ी और नेटाल उप-प्रकारों का वितरण और क्रियाविधि; मानसून-चालित तापमान/वर्षा प्रतिरूप; टाइफून, हरिकेन और स्थानीय तूफान (सदर्ली बर्स्टर, पैम्पेरो, बर्ग विंड); प्राकृतिक वनस्पति; मानसूनी चीन में धान की खेती, खाड़ी राज्यों में मक्का/कपास/तंबाकू की खेती और दक्षिणी गोलार्ध की फसल/पशुपालन अर्थव्यवस्थाएँ; NCERT के कोपेन वर्गीकरण और संबंधित आर्द्र उपोष्ण (Cfa) जलवायु प्रकार के साथ समेकित"
       },
       {
         "id": "cool_temperate_western_margin_british_type_climate",
@@ -77887,7 +78124,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — NCERT का 15°-20°C ग्रीष्मकालीन परिसर और गोह चेंग लियोंग का सौम्य, कदाचित ही गर्म ग्रीष्म का वर्णन एक ही अंतर्निहित कारण के सुसंगत, स्वतंत्र वर्णन हैं: प्रबल सागरीय प्रभाव, जो इस जलवायु प्रकार में पूरे वर्ष तापमान को मध्यम और संकीर्ण-परिसर वाला बनाए रखता है।"
             }
           ]
-        }
+        },
+        "title_hi": "शीत शीतोष्ण पश्चिमी तटीय (ब्रिटिश तुल्य) जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 22, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): ब्रिटिश तुल्य जलवायु का वितरण; तापमान/वर्षण का अंतर (लंदन बनाम होबार्ट) और उच्चावच के अनुसार वर्षा में भिन्नता; पर्णपाती वन वनस्पति; आर्थिक गतिविधियाँ, जिनमें बाजार बागवानी, मिश्रित कृषि, डेयरी, भेड़ पालन, आलू और चुकंदर की खेती शामिल हैं; NCERT के कोपेन वर्गीकरण और संबंधित पश्चिमी तटीय समुद्री (Cfb) जलवायु प्रकार के साथ समेकित"
       },
       {
         "id": "cool_temperate_continental_siberian_climate",
@@ -78124,7 +78363,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — गोह चेंग लियोंग स्वयं साइबेरियाई जलवायु पेटी में वर्षण की व्यापक भिन्नता का उल्लेख करते हैं (मध्य साइबेरिया/कनाडा में लगभग 380 मिमी, जो ध्रुव की ओर/दक्षिण की ओर और आगे 305 मिमी या उससे भी कम हो जाता है, जबकि सागर-प्रभावित सीमांतों के निकट अधिक आँकड़े हैं), इसलिए सबसे शुष्क महाद्वीपीय आंतरिक भाग का वर्णन करने वाला NCERT का कम Dw आँकड़ा एक पूरक विवरण है, विरोधाभास नहीं।"
             }
           ]
-        }
+        },
+        "title_hi": "शीत शीतोष्ण महाद्वीपीय (साइबेरियाई) जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 23, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): टैगा/उप-आर्कटिक जलवायु का वितरण; तापमान की चरम सीमाएँ (मॉस्को, चर्चिल, वर्खोयांस्क); वर्षण के प्रतिरूप और हिमपात; शंकुधारी वनों के अनुकूलन (शंक्वाकार आकार, सूचीपर्णी पत्तियाँ, सदाबहार प्रकृति); रोम-शिकार और लकड़ी कटाई पर आधारित अर्थव्यवस्थाएँ; NCERT के कोपेन वर्गीकरण और संबंधित शुष्क शीत ऋतु वाली शीत जलवायु (Dw) प्रकार के साथ समेकित"
       },
       {
         "id": "cool_temperate_eastern_margin_laurentian_climate",
@@ -78342,7 +78583,9 @@
               "e_hi": "दोनों सही हैं और R, A की व्याख्या करता है — गोह चेंग लियोंग के अपने आँकड़े दर्शाते हैं कि न्यूयॉर्क/न्यूफाउंडलैंड में अटलांटिक से प्राप्त काफ़ी समान शीतकालीन वर्षण होता है, जबकि बीजिंग में सात लगभग वर्षाविहीन शीतकालीन महीने होते हैं, और NCERT का Df/Dw (आर्द्र शीत ऋतु बनाम शुष्क शीत ऋतु) विभेद नमी-पोषित उत्तरी अमेरिकी क्षेत्र और शुष्क, मानसून-उत्क्रमित एशियाई आंतरिक भाग के इसी अंतर को सटीकता से दर्शाता है।"
             }
           ]
-        }
+        },
+        "title_hi": "शीत शीतोष्ण पूर्वी तटीय (लॉरेंशियन) जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 24, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): उत्तर अमेरिकी और एशियाई लॉरेंशियन प्रदेशों का वितरण; वर्षण व्यवस्थाओं का अंतर (न्यूयॉर्क की एकरूपता बनाम बीजिंग की मानसून जैसी सघनता); जापान की सम समुद्री जलवायु; मिश्रित शंकुधारी/पर्णपाती वनस्पति; लकड़ी कटाई, कृषि और न्यूफाउंडलैंड/जापान के मत्स्य उद्योग; NCERT के कोपेन वर्गीकरण और संबंधित आर्द्र शीत ऋतु वाली शीत जलवायु (Df) प्रकार के साथ समेकित"
       },
       {
         "id": "arctic_or_polar_climate",
@@ -78541,7 +78784,9 @@
               "e_hi": "दोनों सही हैं और R, A की व्याख्या करता है — बढ़ते हिम-दबाव के अंतर्गत हिम-चादर के विरूपण और हिमशैल-विखंडन का NCERT का वर्णन ठीक वही प्रक्रिया है जो उस विशाल, स्थायी अंटार्कटिक हिम-टोपी के मूल में है, जिसे गोह चेंग लियोंग स्वतंत्र रूप से 3,000 मीटर तक मोटी और विश्व की सबसे बड़ी एकल हिम-टोपी बताते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "आर्कटिक या ध्रुवीय जलवायु",
+        "desc_hi": "प्रादेशिक जलवायु विज्ञान (गोह चेंग लियोंग की फिजिकल जियोग्राफी, अध्याय 25, और NCERT कक्षा XI भौतिक भूगोल के मूल सिद्धांत, अध्याय 12 'विश्व की जलवायु एवं जलवायु परिवर्तन' से): हिम टोपी और टुंड्रा प्रदेशों का वितरण; चरम तापमान और स्थायी तुषार-भूमि (पर्माफ्रॉस्ट); हल्के, चक्रवात-निर्भर वर्षण प्रतिरूप; टुंड्रा वनस्पति (काई, लाइकेन, रेनडियर मॉस) और उसकी वृक्ष-रेखा की सीमा; आर्कटिक के मूल निवासी (एस्किमो, लैप, सामोयेद, याकुत) और उनके अनुकूलन; आर्कटिक का हालिया खनिज/नौवहन विकास; NCERT के कोपेन वर्गीकरण और संबंधित ध्रुवीय जलवायु (ET टुंड्रा, EF हिम टोपी) प्रकारों के साथ समेकित — अध्याय 15 से शुरू हुए विश्व जलवायु प्रकारों के क्रम का समापन"
       },
       {
         "id": "agriculture",
@@ -78797,7 +79042,9 @@
               "e_hi": "दोनों सही हैं और R, A की व्याख्या करता है — NCERT भारत की अपेक्षाकृत कम प्रति हेक्टेयर फसल उपज और कम कृषि श्रम उत्पादकता को देश के सीमित भूमि संसाधनों पर जनसंख्या के अत्यधिक दबाव से स्पष्ट रूप से जोड़ता है, जो अकेले प्रौद्योगिकी अपनाने से अलग एक विशिष्ट संरचनात्मक बाधा है।"
             }
           ]
-        }
+        },
+        "title_hi": "कृषि",
+        "desc_hi": "मानव/आर्थिक भूगोल (गोह चेंग लियोंग की फिजिकल एंड ह्यूमन जियोग्राफी, अध्याय 26, और NCERT कक्षा XII 'भारत: लोग और अर्थव्यवस्था', अध्याय 5 'भूमि संसाधन तथा कृषि' से): कृषि को प्रभावित करने वाले कारक (जलवायु, उच्चावच, मृदा, जैविक, आर्थिक); मृदा अपरदन के कारण और संरक्षण तकनीकें; सिंचाई की विधियाँ; विश्व के कृषि प्रकारों का वर्गीकरण (निर्वाह, रोपण, विस्तृत यंत्रीकृत, पशुचारण, मिश्रित); विश्व के चावल/गेहूँ फसल के आँकड़े; NCERT के भारत-विशिष्ट भूमि उपयोग वर्गों, सामान्य संपत्ति संसाधनों, फसल ऋतुओं (खरीफ/रबी/जायद), भारत के चावल/गेहूँ/दलहन आँकड़ों और हरित क्रांति के साथ समेकित"
       },
       {
         "id": "fuel_and_power",
@@ -79053,7 +79300,9 @@
               "e_hi": "तीनों कथन सही हैं, जो NCERT द्वारा ट्रॉम्बे संस्थान के BARC में पुनर्नामकरण, केरल/तमिलनाडु के समुद्र-तट रेत में मोनाज़ाइट/इल्मेनाइट से थोरियम की प्राप्ति, तथा लांबा (कच्छ, गुजरात) पवन फार्म के एशिया में सबसे बड़ा होने के वर्णन से मेल खाते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "ईंधन और शक्ति",
+        "desc_hi": "मानव/आर्थिक भूगोल (गोह चेंग लियोंग की फिजिकल एंड ह्यूमन जियोग्राफी, अध्याय 27, और NCERT कक्षा XII 'भारत: लोग और अर्थव्यवस्था', अध्याय 7 'खनिज तथा ऊर्जा संसाधन' से): कोयले के प्रकार और विश्व वितरण; पेट्रोलियम का निर्माण, अन्वेषण, परिवहन और परिशोधन; जलविद्युत बनाम तापीय शक्ति और विश्व की प्रमुख बाँध परियोजनाएँ; NCERT के भारत-विशिष्ट खनिज पेटियों, लौह अयस्क/मैंगनीज भूगोल, भारतीय कोयला क्षेत्रों, पेट्रोलियम/प्राकृतिक गैस क्षेत्रों, परमाणु ऊर्जा संस्थानों और अपारंपरिक ऊर्जा स्रोतों (सौर, पवन, ज्वारीय, भूतापीय, जैव ऊर्जा) के साथ समेकित"
       },
       {
         "id": "manufacturing_industry_and_iron_steel",
@@ -79309,7 +79558,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — NCERT चीनी कारखानों की गन्ना खेतों से निकटता को स्पष्ट रूप से इस तथ्य से जोड़ता है कि गन्ना भार-ह्रास वाली फसल है जिसकी सुक्रोज़ मात्रा ढुलाई के दौरान घटती है, इसलिए अच्छी चीनी प्राप्ति के लिए 24 घंटे में पेराई आवश्यक है, जो सूती वस्त्र उद्योग की तुलना में कच्चे माल की कहीं अधिक सख्त बाध्यता है।"
             }
           ]
-        }
+        },
+        "title_hi": "विनिर्माण उद्योग और लौह-इस्पात उद्योग",
+        "desc_hi": "मानव/आर्थिक भूगोल (गोह चेंग लियोंग की फिजिकल एंड ह्यूमन जियोग्राफी, अध्याय 28, और NCERT कक्षा XII 'भारत: लोग और अर्थव्यवस्था', अध्याय 8 'विनिर्माण उद्योग' से): विनिर्माण उद्योगों के आठ समूह; औद्योगिक अवस्थिति के कारक (कच्चा माल, शक्ति, परिवहन, बाजार, मानव संसाधन, पूँजी, अन्य कारक) और औद्योगिक जड़ता; लौह/इस्पात अयस्क के प्रकार, गुण, मिश्रधातुकरण और इस्पात निर्माण की प्रक्रियाएँ (बेसेमर, गिलक्रिस्ट-टॉमस, खुली भट्ठी, विद्युत, ऑक्सीजन); लौह-इस्पात की अवस्थिति में ऐतिहासिक बदलाव (वनों से कोयला क्षेत्रों, फिर अयस्क क्षेत्रों और तटीय स्थलों तक) और विश्व उत्पादन का वितरण; NCERT के भारत-विशिष्ट एकीकृत इस्पात संयंत्रों (टिस्को, इस्को, विश्वेश्वरैया, राउरकेला, भिलाई, दुर्गापुर, बोकारो, विशाखापत्तनम, विजयनगर, सलेम) तथा सूती वस्त्र और चीनी उद्योगों के साथ समेकित"
       },
       {
         "id": "world_population",
@@ -79565,7 +79816,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — NCERT चरण III की लगभग 2.2% औसत वार्षिक वृद्धि दर (भारत की सर्वाधिक सतत दर) का श्रेय घटती मृत्यु दर, लगातार उच्च प्रजनन दर, जीवन स्थितियों में सुधार करने वाली स्वतंत्रता-पश्चात योजना, तथा तिब्बत, बांग्लादेश, नेपाल और पाकिस्तान से अतिरिक्त प्रवासी आगमन के संयोजन को देता है।"
             }
           ]
-        }
+        },
+        "title_hi": "विश्व जनसंख्या",
+        "desc_hi": "मानव/आर्थिक भूगोल (गोह चेंग लियोंग की फिजिकल एंड ह्यूमन जियोग्राफी, अध्याय 29, और NCERT कक्षा XII 'भारत: लोग और अर्थव्यवस्था', अध्याय 1 'जनसंख्या: वितरण, घनत्व, वृद्धि एवं संघटन' से): विश्व जनसंख्या का आकार और माल्थस का वृद्धि सिद्धांत; जनसंख्या वितरण को प्रभावित करने वाले भौगोलिक कारक (जलवायु, उच्चावच, मृदा, खनिज); विश्व वितरण प्रतिरूप (विरल, मध्यम, सघन प्रदेश); उत्तर-पश्चिमी यूरोप बनाम अमेज़न बेसिन का तुलनात्मक अध्ययन; जनसंख्या की समस्याएँ और समाधान (परिवार नियोजन, खाद्य उपज, प्रवास); NCERT के भारत-विशिष्ट जनगणना इतिहास, घनत्व मापों (कुल/शरीर क्रियात्मक/कृषि), भारत की जनसंख्या वृद्धि के चार ऐतिहासिक चरणों, प्रादेशिक वृद्धि भिन्नता और किशोर जनसंख्या के साथ समेकित"
       },
       {
         "id": "world_communications",
@@ -79821,7 +80074,9 @@
               "e_hi": "A और R दोनों सत्य हैं और R, A की व्याख्या करता है — NCERT भारतीय अंतर्देशीय जलमार्गों के पतन का कारण सड़क/रेल से प्रतिस्पर्धा के साथ-साथ सिंचाई हेतु नदी जल के मोड़े जाने से नौगम्य गहराई में कमी जैसे भारत-विशिष्ट कारक को बताता है, जो गोह चेंग लियोंग के शीतोष्ण क्षेत्र के जलमार्गों के वर्णन में चर्चित नहीं है।"
             }
           ]
-        }
+        },
+        "title_hi": "विश्व संचार",
+        "desc_hi": "मानव/आर्थिक भूगोल (गोह चेंग लियोंग की फिजिकल एंड ह्यूमन जियोग्राफी, अध्याय 30, और NCERT कक्षा XII 'भारत: लोग और अर्थव्यवस्था', अध्याय 10 'परिवहन तथा संचार' से): परिवहन का ऐतिहासिक विकास (भारवाही पशुओं से रेल इंजनों और विमानों तक); सड़क, रेल और अंतर्देशीय जलमार्ग परिवहन; महासागरीय पोतों के प्रकार और विश्व के नौवहन मार्ग (उत्तर अटलांटिक, पनामा, ट्रांस-प्रशांत, केप, दक्षिण अटलांटिक, स्वेज); वायु परिवहन का असमान विकास; संचार का विकास (वाणी, लेखन, डाक, दूरसंचार); NCERT के भारत-विशिष्ट सड़क जाल और राजमार्ग परियोजनाओं (स्वर्णिम चतुर्भुज, राष्ट्रीय/राज्य राजमार्ग, सीमा सड़क संगठन), भारतीय रेलवे (गेज, क्षेत्र, कोंकण रेलवे) और अंतर्देशीय जलमार्गों के साथ समेकित"
       },
       {
         "id": "settlements_and_town_sites",
@@ -80058,7 +80313,9 @@
               "e_hi": "A और R दोनों सत्य हैं और R, A की व्याख्या करता है — NCERT स्पष्ट रूप से चंडीगढ़, भुवनेश्वर, गांधीनगर और दिसपुर को स्वतंत्रता-पश्चात प्रशासनिक-मुख्यालय नगर बताता है, जिनकी उत्पत्ति मुंबई, चेन्नई और कोलकाता के उन ब्रिटिशकालीन तटीय व्यापारिक/प्रशासनिक केंद्रों से भिन्न है जो पिछली शताब्दियों में विकसित हुए थे।"
             }
           ]
-        }
+        },
+        "title_hi": "बस्तियाँ और नगर स्थल",
+        "desc_hi": "मानव/आर्थिक भूगोल (गोह चेंग लियोंग की फिजिकल एंड ह्यूमन जियोग्राफी, अध्याय 31 'बस्तियाँ तथा नगरीकरण', और NCERT कक्षा XII 'भारत: लोग और अर्थव्यवस्था', अध्याय 4 'मानव बस्तियाँ' से): विकीर्ण बनाम संकेंद्रित बस्तियाँ; स्थल बनाम स्थिति; अनुकूल स्थल/स्थिति संयोजन (जलोढ़ मैदान, तटीय निम्न भूमियाँ, सुरक्षित तटरेखाएँ, मार्ग-केंद्र, जलविद्युत स्थल, झील तट, खनिज संपदा, रक्षात्मक स्थल, नदी-तटीय स्थल जिनमें दर्रा/मोड़/संगम/संकरी घाटी/नौगम्यता-सीमा/सेतु नगर शामिल हैं); नगरों का प्रकार्यात्मक वर्गीकरण (बाजार, औद्योगिक, वाणिज्यिक, खनन, प्रशासनिक, सांस्कृतिक, धार्मिक, राजकीय, पर्यटन, और पत्तन प्रकार जिनमें मालगोदाम पत्तन और बाह्य पत्तन शामिल हैं); नगरीकरण, नगर-समूहन (कोनर्बेशन) और नगरीय समस्याएँ; NCERT की भारत-विशिष्ट ग्रामीण बस्ती प्रारूपों (गुच्छित, अर्ध-गुच्छित, पल्लीकृत, परिक्षिप्त), भारतीय नगरों के प्राचीन/मध्यकालीन/आधुनिक विकास, तथा भारत की नगरीकरण प्रवृत्तियों और नगर-आकार/प्रकार्यात्मक वर्गीकरण के साथ समेकित — 31 अध्यायों वाले भूगोल पाठ्यक्रम का समापन"
       },
       {
         "id": "india_location",
@@ -80200,7 +80457,9 @@
               "e_hi": "कथन 3 गलत है — NCERT भारत की भू-आकृतियों, जलवायु, मृदा प्रकारों और प्राकृतिक वनस्पति में बड़ी विविधता का श्रेय उसकी अक्षांशीय अवस्थिति (उष्णकटिबंधीय से उपोष्णकटिबंधीय/उष्ण शीतोष्ण क्षेत्रों तक विस्तार) को देता है, केवल देशांतरीय विस्तार को नहीं। कथन 1 और 2 सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "भारत - अवस्थिति",
+        "desc_hi": "भारत का भौतिक भूगोल (NCERT कक्षा XI भाग 2 'भारत: भौतिक पर्यावरण', अध्याय 1 'भारत - अवस्थिति' से): भारत का अक्षांशीय/देशांतरीय विस्तार और उसके निहितार्थ; मानक याम्योत्तर और भारतीय मानक समय; भारत का आकार, क्षेत्रफल में स्थान और तटरेखा; हिमालय और हिंद महासागर से घिरी भौगोलिक इकाई के रूप में भारतीय उपमहाद्वीप; भारत के पड़ोसी देश और भौतिक अवरोध। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक भारत की विशिष्ट अवस्थिति और सीमाओं को इतनी गहराई से नहीं समझाती।"
       },
       {
         "id": "natural_vegetation_india",
@@ -80399,7 +80658,9 @@
               "e_hi": "यह कथन गलत है — एनसीईआरटी के अनुसार 187 जनजातीय जिले (2001) देश के वन आवरण का लगभग 59.8 प्रतिशत हैं जबकि वे इसके कुल भौगोलिक क्षेत्र का केवल 33.6 प्रतिशत हैं, 10 प्रतिशत से कम नहीं — जो जनजातीय जिलों में वन आवरण की अनुपातहीन रूप से उच्च सांद्रता को दर्शाता है। शेष तीन कथन सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "प्राकृतिक वनस्पति (भारत)",
+        "desc_hi": "भारत का भौतिक भूगोल (NCERT कक्षा XI भाग 2 'भारत: भौतिक पर्यावरण', अध्याय 5 'प्राकृतिक वनस्पति' से): भारतीय वनों का वर्गीकरण (उष्णकटिबंधीय सदाबहार/अर्ध-सदाबहार, उष्णकटिबंधीय पर्णपाती, उष्णकटिबंधीय कंटीले, पर्वतीय, तटीय और दलदली); आर्द्रभूमियाँ, मैंग्रोव और रामसर अभिसमय; वन क्षेत्र बनाम वन आवरण; भारत की वन संरक्षण नीति (1952/1988) और सामाजिक वानिकी (नगरीय, ग्रामीण/कृषि/सामुदायिक, कृषक); वन्यजीव संरक्षण, वन्यजीव अधिनियम (1972/1991), प्रोजेक्ट टाइगर और प्रोजेक्ट एलीफेंट; तथा भारत के जैवमंडल आरक्षित क्षेत्र (नीलगिरि, नंदा देवी, सुंदरबन, मन्नार की खाड़ी और अन्य)। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक भारत की विशिष्ट वनस्पति और संरक्षण व्यवस्था को इतनी गहराई से नहीं समझाती।"
       },
       {
         "id": "soils_india",
@@ -80598,7 +80859,9 @@
               "e_hi": "तीनों कथन सही हैं, जो एनसीईआरटी द्वारा ढाल पर आधारित खेती के प्रतिबंधों, पश्चिमी राजस्थान में CAZRI के बालू-टीला स्थिरीकरण प्रयोगों तथा मृदा अपरदन नियंत्रण के सूचीबद्ध उपचारात्मक उपायों की चर्चा से मेल खाते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "मृदा (भारत)",
+        "desc_hi": "भारत का भौतिक भूगोल (NCERT कक्षा XI भाग 2 'भारत: भौतिक पर्यावरण', अध्याय 6 'मृदा' से): मृदा परिच्छेदिका (संस्तर A, B, C) और मृदा निर्माण के कारक; भारतीय मृदा वर्गीकरण का इतिहास (उर्वरा/ऊसर, 16वीं सदी का बनावट-आधारित, आधुनिक ICAR/USDA वर्गिकी); भारत की आठ प्रमुख मृदा प्रकार (जलोढ़, काली/रेगुर, लाल और पीली, लैटेराइट, शुष्क, लवणीय/ऊसर, पीटमय, वन) उनकी उत्पत्ति, रासायनिक गुणों और वितरण सहित; मृदा अवनयन और अपरदन (परतदार, अवनालिका, उत्खात भूमि स्थलाकृति); तथा मृदा संरक्षण के उपाय (समोच्च रेखीय बाँध/सोपानीकरण, CAZRI का बालू के टीलों पर कार्य, अवनालिका नियंत्रण)। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक भारत की विशिष्ट मृदा वर्गिकी को इतनी गहराई से नहीं समझाती।"
       },
       {
         "id": "natural_hazards_and_disasters",
@@ -80854,7 +81117,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — एनसीईआरटी स्पष्ट रूप से कहता है कि भारत के लिए आपदा शमन उपायों का विशेष महत्त्व इसीलिए है कि इसका लगभग दो-तिहाई भौगोलिक क्षेत्र और उतने ही अनुपात की जनसंख्या आपदाओं के प्रति संवेदनशील है, जो आपदा प्रबंधन विधेयक, 2005 और राष्ट्रीय आपदा प्रबंधन संस्थान जैसे कदमों को सीधे उचित ठहराता है।"
             }
           ]
-        }
+        },
+        "title_hi": "प्राकृतिक संकट और आपदाएँ",
+        "desc_hi": "भारत का भौतिक भूगोल (NCERT कक्षा XI भाग 2 'भारत: भौतिक पर्यावरण', अध्याय 7 'प्राकृतिक संकट तथा आपदाएँ' से): प्राकृतिक संकट और आपदा में अंतर; योकोहामा रणनीति और IDNDR; प्राकृतिक आपदाओं का वर्गीकरण (वायुमंडलीय, स्थलीय, जलीय, जैविक); भारत में भूकंप (क्षेत्र, कारण, शमन); सुनामी (क्रियाविधि, 2004 की हिंद महासागर सुनामी); उष्णकटिबंधीय चक्रवात (संरचना, बंगाल की खाड़ी/अरब सागर के प्रतिरूप); बाढ़ और राष्ट्रीय बाढ़ आयोग; सूखे के प्रकार और भारत के सूखा-प्रवण क्षेत्र; भूस्खलन संवेदनशीलता क्षेत्र; तथा त्रि-चरणीय आपदा प्रबंधन ढाँचा और आपदा प्रबंधन विधेयक, 2005। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक भारत-विशिष्ट प्राकृतिक संकट वर्गीकरण और आपदा प्रबंधन नीति को नहीं समझाती।"
       },
       {
         "id": "migration",
@@ -81091,7 +81356,9 @@
               "e_hi": "कथन 3 गलत है और NCERT के वास्तविक तर्क को उलट देता है — पाठ स्पष्ट रूप से कहता है कि भारतीय डायस्पोरा जिन देशों में बसा है, वहाँ के 'विकास में महत्वपूर्ण भूमिका निभा रहा है', न कि आर्थिक रूप से अलग-थलग बना हुआ है। कथन 1 और 2 सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "प्रवास",
+        "desc_hi": "भारत का मानव/आर्थिक भूगोल (NCERT कक्षा XII भाग 2 'भारत: लोग और अर्थव्यवस्था', अध्याय 2 'प्रवास: प्रकार, कारण और परिणाम' से): भारतीय उत्प्रवास की ऐतिहासिक लहरें (गिरमिटिया मजदूर, पेशेवर/कुशल प्रवासी समुदाय); 1881 से भारत की जनगणना में प्रवास संबंधी प्रश्नों का विकास; प्रवास धाराएँ (ग्रा-ग्रा, ग्रा-न, न-न, न-ग्रा) और भारत में अंतरराष्ट्रीय आप्रवास; शुद्ध अंतः/बहिः प्रवास में स्थानिक भिन्नता; प्रतिकर्ष और अपकर्ष कारक; तथा प्रवास के आर्थिक, जनांकिकीय, सामाजिक और पर्यावरणीय परिणाम, जिनमें विप्रेषण और 'प्रतिभा पलायन' शामिल हैं। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक भारत-विशिष्ट प्रवास आँकड़ों और नीति को इतनी गहराई से नहीं समझाती।"
       },
       {
         "id": "human_development",
@@ -81328,7 +81595,9 @@
               "e_hi": "यह कथन गलत है — NCERT तीन घटती क्षमताओं को सामाजिक (विस्थापन/कमज़ोर सामाजिक संबंधों के कारण), पर्यावरणीय (प्रदूषण के कारण) और व्यक्तिगत (रोग/दुर्घटनाओं के कारण) के रूप में चिह्नित करती है — कठोर कर संरचना उन तीन श्रेणियों में से नहीं है जिनका NCERT वर्णन करती है। शेष तीन कथन सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "मानव विकास",
+        "desc_hi": "भारत का मानव/आर्थिक भूगोल (NCERT कक्षा XII भाग 2 'भारत: लोग और अर्थव्यवस्था', अध्याय 3 'मानव विकास' से): पश्चिमी/यूरोप-केंद्रित विकास से भिन्न अवधारणा के रूप में मानव विकास का उदय (1990 से UNDP मानव विकास रिपोर्टें); भारत की HDI रैंक और मान, तथा उसके बारे में पद्धतिगत आपत्तियाँ; आर्थिक उपलब्धि (प्रति व्यक्ति आय, निर्धनता), स्वस्थ जीवन (मृत्यु दर, जीवन प्रत्याशा, बाल लिंगानुपात) और सामाजिक सशक्तीकरण (साक्षरता) के संकेतक; भारत में राज्यवार HDI रैंकिंग; तथा जनसंख्या-संसाधन-विकास की बहस, जिसमें नव-माल्थसवादी विचार, गांधी का मितव्ययिता और न्यासिता का दर्शन, और संबंधित वैश्विक रिपोर्टें (लिमिट्स टू ग्रोथ, स्मॉल इज़ ब्यूटीफुल, आवर कॉमन फ्यूचर, एजेंडा-21) शामिल हैं। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक मानव विकास सूचकांकों और भारत-विशिष्ट सामाजिक-आर्थिक विषमता को इतनी गहराई से नहीं समझाती।"
       },
       {
         "id": "water_resources",
@@ -81565,7 +81834,9 @@
               "e_hi": "दोनों सत्य हैं और R, A की व्याख्या करता है — NCERT सिंचाई-केंद्रित बहुउद्देशीय नदी घाटी परियोजनाओं को दी गई उच्च प्राथमिकता को भारत की कृषि-प्रधान अर्थव्यवस्था और सिंचाई-प्रधान जल माँग से स्पष्ट रूप से जोड़ती है, जो वर्षा की स्थानिक-कालिक परिवर्तनशीलता और शुष्क ऋतुओं में सुनिश्चित जल की आवश्यकता से प्रेरित है।"
             }
           ]
-        }
+        },
+        "title_hi": "जल संसाधन",
+        "desc_hi": "भारत का मानव/आर्थिक भूगोल (NCERT कक्षा XII भाग 2 'भारत: लोग और अर्थव्यवस्था', अध्याय 6 'जल संसाधन' से): भारत के धरातलीय जल और भूमिगत जल की उपलब्धता; बेसिन-वार भूमिगत जल क्षमता और उपयोग; क्षेत्रकवार जल माँग (कृषि, उद्योग, घरेलू); हरित क्रांति की सिंचाई पर निर्भरता और भूमिगत जल का क्षय/प्रदूषण; जल की गुणवत्ता में गिरावट और गंगा/यमुना का प्रदूषण; जल संरक्षण और प्रबंधन की रणनीतियाँ (पुनर्चक्रण/पुनःउपयोग, जलमंडल (जलसंभर) प्रबंधन, वर्षा जल संग्रहण), जिनमें केस स्टडी (रालेगण सिद्धि, हरियाली, नीरू-मीरू, अरवरी पानी संसद) शामिल हैं; तथा राष्ट्रीय जल नीति 2002। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक भारत-विशिष्ट जल संसाधन आँकड़ों और प्रबंधन नीति को नहीं समझाती।"
       },
       {
         "id": "planning_and_sustainable_development",
@@ -81783,7 +82054,9 @@
               "e_hi": "यह NCERT के उपायों में शामिल नहीं है — पाठ स्पष्ट रूप से CAD कार्यक्रमों के अंतर्गत वारबंदी प्रणाली (एक निकास के कमान क्षेत्र में नहर के जल का समान वितरण) को सुदृढ़ करने की सिफारिश करता है ताकि वहन-हानि कम हो, न कि उसे त्यागकर अनियमित वितरण अपनाने की। शेष तीन NCERT द्वारा सूचीबद्ध वास्तविक उपाय हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "योजना और सतत विकास",
+        "desc_hi": "भारत का मानव/आर्थिक भूगोल (NCERT कक्षा XII भाग 2 'भारत: लोग और अर्थव्यवस्था', अध्याय 9 'भारतीय संदर्भ में नियोजन और सतत विकास' से): भारत की पंचवर्षीय योजनाओं का इतिहास; क्षेत्रकीय बनाम प्रादेशिक नियोजन; लक्षित क्षेत्र/लक्षित समूह कार्यक्रम (पर्वतीय क्षेत्र विकास, सूखा संभावी क्षेत्र कार्यक्रम) और भरमौर ITDP का केस स्टडी; द्वितीय विश्व युद्ध के बाद के आर्थिक विकास से 1980 के दशक के सामाजिक कल्याण तक 'विकास' की बदलती अवधारणा; 'सतत विकास' का उदय और ब्रंटलैंड रिपोर्ट; तथा सतत विकास के उपायों पर इंदिरा गांधी नहर कमान क्षेत्र का केस स्टडी। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक भारत-विशिष्ट नियोजन इतिहास और सतत विकास के केस स्टडी को नहीं समझाती।"
       },
       {
         "id": "international_trade",
@@ -82020,7 +82293,9 @@
               "e_hi": "तीनों कथन सही हैं, जो भारत के बाह्य व्यापार के मूल्य में वृद्धि के NCERT के आँकड़ों और विश्व व्यापार मात्रा में भारत के अब भी छोटे हिस्से के बावजूद इस तीव्र वृद्धि के कारणों की उसकी व्याख्या से मेल खाते हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "अंतरराष्ट्रीय व्यापार",
+        "desc_hi": "भारत का मानव/आर्थिक भूगोल (NCERT कक्षा XII भाग 2 'भारत: लोग और अर्थव्यवस्था', अध्याय 11 'अंतरराष्ट्रीय व्यापार' से): भारत के विदेशी व्यापार की बदलती मात्रा, संरचना और दिशा; निर्यात वस्तुओं की बदलती संरचना (कृषि, विनिर्मित वस्तुएँ, पेट्रोलियम) और आयात की संरचना (खाद्यान्न से पेट्रोलियम/पूँजीगत वस्तुओं तक); भारत के प्रमुख व्यापारिक साझेदार और प्रादेशिक व्यापार की दिशा; व्यापार के प्रवेशद्वार के रूप में समुद्री पत्तन (प्रमुख/लघु पत्तन, पृष्ठप्रदेश, और कांडला, मुंबई, JNPT, मार्मागाओ, न्यू मंगलौर, कोच्चि, कोलकाता, हल्दिया, पारादीप, विशाखापत्तनम, चेन्नई, एन्नोर, तूतीकोरिन के परिचय); तथा व्यापार में वायु परिवहन की भूमिका। यह एक स्वतंत्र, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक भारत-विशिष्ट व्यापार आँकड़ों और पत्तन परिचय को नहीं समझाती।"
       },
       {
         "id": "geographical_perspective_selected_issues",
@@ -82238,10 +82513,13 @@
               "e_hi": "यह कथन गलत है और वास्तविक वर्णन को उलट देता है — NCERT स्पष्ट रूप से झाबुआ को देश के पाँच सबसे पिछड़े जिलों में से एक बताती है, जहाँ जनजातीय संकेंद्रण उच्च और संसाधन अवनयन गंभीर है; यह आर्थिक रूप से समृद्ध और न्यूनतम जनजातीय जनसंख्या वाला जिला नहीं है। शेष तीन कथन सही हैं।"
             }
           ]
-        }
+        },
+        "title_hi": "चयनित मुद्दों पर भौगोलिक परिप्रेक्ष्य",
+        "desc_hi": "भारत का मानव/आर्थिक भूगोल (NCERT कक्षा XII भाग 2 'भारत: लोग और अर्थव्यवस्था', अध्याय 12 'चयनित मुद्दे और समस्याएँ: भौगोलिक परिप्रेक्ष्य' से): पर्यावरण प्रदूषण के चार प्रकार (वायु, जल, भूमि, ध्वनि) और उनके स्रोत; गंगा और यमुना नदियों का प्रदूषण; नगरीय ठोस अपशिष्ट निपटान; ग्रामीण-नगरीय प्रवास का केस स्टडी; मलिन बस्तियों की समस्या, जिसमें धारावी का केस स्टडी शामिल है; तथा भूमि अवनयन, बंजर भूमि का वर्गीकरण (NRSA) और झाबुआ जलसंभर प्रबंधन का केस स्टडी। यह एक स्वतंत्र, समापन करने वाला, केवल NCERT पर आधारित अध्याय है, क्योंकि गोह चेंग लियोंग की विश्व भूगोल पाठ्यपुस्तक इन भारत-विशिष्ट समसामयिक भौगोलिक मुद्दों को नहीं समझाती।"
       }
     ],
-    "pending": []
+    "pending": [],
+    "title_hi": "भूगोल"
   },
   "history_upsc": {
     "title": "Modern History (UPSC)",
@@ -82597,7 +82875,9 @@
               "e_hi": "निजी अभिलेखागार में राजनीतिक कागज़ात (राष्ट्रवादी नेताओं के अभिलेख और नेहरू स्मारक संग्रहालय एवं पुस्तकालय, नई दिल्ली में रखे INC के कागज़ात) तथा आर्थिक सामग्री (बैंक/व्यावसायिक प्रतिष्ठान/वाणिज्य मंडल के अभिलेखागार) दोनों शामिल हैं — वे भारत के भीतर उपलब्ध हैं, केवल विदेश में नहीं, और 1947 के बाद उन्हें व्यवस्थित रूप से नष्ट नहीं किया गया।"
             }
           ]
-        }
+        },
+        "title_hi": "आधुनिक भारत के इतिहास के स्रोत",
+        "desc_hi": "अभिलेखीय सामग्री, प्रकाशित/निजी अभिलेखागार, विदेशी संग्रहालय व अभिलेखागार, समाचार पत्र, जीवनियाँ, सृजनात्मक साहित्य और चित्रकला स्रोत के रूप में"
       },
       {
         "id": "hist_upsc_approaches",
@@ -82893,7 +83173,9 @@
               "e_hi": "उपाश्रयी धारा का आरंभ 1980 के दशक के आरंभ में रणजीत गुहा के संपादन में हुआ — यह 1940 के मार्क्सवादी इतिहास-लेखन के आरंभ-बिंदु (दत्त की इंडिया टुडे), 1885 में कांग्रेस की स्थापना, या 1970 के दशक में महिला आंदोलन के उद्भव (जिससे इसके बजाय नारीवादी इतिहास-लेखन उत्पन्न हुआ) से भिन्न है।"
             }
           ]
-        }
+        },
+        "title_hi": "आधुनिक भारत के इतिहास लेखन के प्रमुख दृष्टिकोण",
+        "desc_hi": "औपनिवेशिक, राष्ट्रवादी, मार्क्सवादी, सबाल्टर्न, साम्प्रदायिक, कैम्ब्रिज, उदारवादी/नव-उदारवादी और नारीवादी इतिहास-लेखन"
       },
       {
         "id": "hist_upsc_advent_europeans",
@@ -83324,7 +83606,9 @@
               "e_hi": "डुप्ले ने सार्वजनिक व्यय घटाया और (परिषद के विरोध के बावजूद) बजट को संतुलित किया, जबकि किलेबंदी के मामले में उसने कंपनी के निदेशकों के खर्च-कटौती के निर्देशों की स्पष्ट रूप से अवज्ञा की और अपनी निजी संपत्ति से पांडिचेरी की सुरक्षा को सुदृढ़ किया, साथ ही उसे दक्षिण भारत की एक वाणिज्यिक मंडी के रूप में विकसित किया — यह बस्ती को त्यागने या पूर्णतः सैन्यीकृत करने के ठीक विपरीत था।"
             }
           ]
-        }
+        },
+        "title_hi": "भारत में यूरोपीयों का आगमन",
+        "desc_hi": "पुर्तगाली, डच, अंग्रेज़ और फ्रांसीसी व्यापारिक कंपनियाँ; कर्नाटक युद्ध और डूप्ले"
       },
       {
         "id": "hist_upsc_eve_of_conquest",
@@ -83658,7 +83942,9 @@
               "e_hi": "हैदर अली, जिसने मैसूर (जो नाममात्र के लिए अब भी वाडियार वंश के अधीन था) को अपने प्रभावी नियंत्रण में ले लिया, अंग्रेजों के साथ निरंतर युद्ध में संलग्न रहा — इस संघर्ष को उसके बाद उसके पुत्र टीपू सुल्तान ने आगे बढ़ाया; मार्तंड वर्मा त्रावणकोर से संबंधित हैं, और चंदा साहिब कर्नाटक का दावेदार था जिसका मैसूर से कोई संबंध नहीं था।"
             }
           ]
-        }
+        },
+        "title_hi": "ब्रिटिश विजय की पूर्व-संध्या पर भारत",
+        "desc_hi": "मुगल साम्राज्य का पतन, नादिर शाह और अब्दाली के आक्रमण, क्षेत्रीय राज्यों का उदय"
       },
       {
         "id": "hist_upsc_expansion_british_power",
@@ -84089,7 +84375,9 @@
               "e_hi": "डलहौजी ने अपने 1848-56 के कार्यकाल में आठ राज्यों का विलय किया, जिससे ब्रिटिश भारत में लगभग ढाई लाख वर्ग मील क्षेत्र जुड़ा — एक प्रक्रिया जिसे पाठ में 1757 की प्लासी की विजय से आरंभ हुई 'भारत में ब्रिटिश शक्ति के विस्तार की प्रक्रिया को लगभग पूर्ण कर देने वाली' बताया गया है।"
             }
           ]
-        }
+        },
+        "title_hi": "ब्रिटिश सत्ता का विस्तार और सुदृढ़ीकरण",
+        "desc_hi": "ब्रिटिश सफलता के कारण, प्लासी और बक्सर के युद्ध, आंग्ल-मैसूर युद्ध, रिंग-फेंस नीति, सहायक संधि, हड़प नीति (व्यपगत का सिद्धांत)"
       },
       {
         "id": "hist_upsc_peoples_resistance",
@@ -84693,7 +84981,9 @@
               "e_hi": "अध्याय द्वारा कमजोरियों के मूल्यांकन के अनुसार, ये विद्रोह स्थानीयकृत थे, स्थानीय शिकायतों से प्रेरित थे, अर्द्ध-सामंती और पारंपरिक नेतृत्व के अधीन थे और सैन्य दृष्टि से कमजोर थे, जिससे वे ब्रिटिश शासन को निर्णायक, समन्वित चुनौती नहीं दे सके।"
             }
           ]
-        }
+        },
+        "title_hi": "1857 से पूर्व अंग्रेज़ों के विरुद्ध जन-प्रतिरोध",
+        "desc_hi": "1857 से पहले के नागरिक विद्रोह, जनजातीय विद्रोह (मुख्य भूमि और उत्तर-पूर्व) और सिपाही विद्रोह"
       },
       {
         "id": "hist_upsc_revolt_1857",
@@ -85489,7 +85779,9 @@
               "e_hi": "यद्यपि यह संगठित राष्ट्रीय विद्रोह नहीं था, फिर भी 1857 ने सामूहिक राजनीतिक चेतना के आरंभिक बीज बोए और प्रतिरोध की स्थानीय परंपराएँ स्थापित कीं, जिन्होंने परवर्ती स्वतंत्रता संघर्ष को प्रभावित किया, जबकि कांग्रेस की स्थापना दशकों बाद 1885 में ही हुई।"
             }
           ]
-        }
+        },
+        "title_hi": "1857 का विद्रोह",
+        "desc_hi": "1857 के विद्रोह के कारण, प्रसार, प्रमुख केंद्र और नेता, दमन, इतिहास-लेखन संबंधी बहस और परिणाम"
       },
       {
         "id": "hist_upsc_socio_religious_general",
@@ -86150,7 +86442,9 @@
               "e_hi": "स्वतंत्र भारत का संविधान अस्पृश्यता का उन्मूलन करता है, इस पर आधारित प्रतिबंधों (जैसे, कुओं, तालाबों, मंदिरों पर) को निषिद्ध करता है, और न्यायपूर्ण सामाजिक व्यवस्था सुनिश्चित करने संबंधी एक नीति-निदेशक तत्व भी शामिल करता है।"
             }
           ]
-        }
+        },
+        "title_hi": "सामाजिक-धार्मिक सुधार आंदोलन: सामान्य विशेषताएँ",
+        "desc_hi": "कारण, सामाजिक/वैचारिक आधार, महिला सुधार, विधायी उपाय और जाति-आधारित शोषण के विरुद्ध संघर्ष"
       },
       {
         "id": "hist_upsc_socio_cultural_survey",
@@ -87157,7 +87451,9 @@
               "e_hi": "विभिन्न समुदायों द्वारा इतिहास पर इस चयनात्मक बल को एक ऐसा कारक बताया गया है जिसने दो पृथक जनों की भावना को पुष्ट किया और राष्ट्रीय चेतना के साथ-साथ सांप्रदायिक चेतना के विकास में योगदान दिया।"
             }
           ]
-        }
+        },
+        "title_hi": "सामाजिक-सांस्कृतिक सुधार आंदोलनों का सामान्य सर्वेक्षण",
+        "desc_hi": "हिंदुओं, मुसलमानों, पारसियों और सिखों में सुधार आंदोलन, प्रमुख नेता और संगठन, तथा सुधार आंदोलनों का महत्व"
       },
       {
         "id": "hist_upsc_beginning_nationalism",
@@ -87683,7 +87979,9 @@
               "e_hi": "1877 तक भारत में लगभग 169 देशी भाषा के समाचार पत्र प्रकाशित हो रहे थे, जिनका कुल प्रसार लगभग 1,00,000 था; यह प्रतिबंधों के बावजूद राष्ट्रवादी विचारों के प्रसार में प्रेस की बढ़ती पहुँच को दर्शाता है।"
             }
           ]
-        }
+        },
+        "title_hi": "आधुनिक राष्ट्रवाद का आरंभ",
+        "desc_hi": "भारतीय राष्ट्रवाद के उदय के कारक और भारतीय राष्ट्रीय कांग्रेस से पूर्व की राजनीतिक संस्थाएँ"
       },
       {
         "id": "hist_upsc_inc_foundation_moderate_phase",
@@ -88228,7 +88526,9 @@
               "e_hi": "उदारवादियों को राजनीतिक भागीदारी के लिए जनसाधारण की तत्परता पर संदेह था और वे मानते थे कि राजनीतिक लामबंदी से पहले सामाजिक एकता आवश्यक है — इस दृष्टिकोण को बाद के राष्ट्रवादियों ने अस्वीकार कर दिया, यह तर्क देते हुए कि भागीदारी स्वयं एकता का निर्माण करती है।"
             }
           ]
-        }
+        },
+        "title_hi": "भारतीय राष्ट्रीय कांग्रेस: स्थापना और उदारवादी चरण",
+        "desc_hi": "कांग्रेस की स्थापना, उसकी उत्पत्ति के सिद्धांत, उदारवादी नेता और उनकी पद्धतियाँ, साम्राज्यवाद की आर्थिक आलोचना, संवैधानिक सुधार और प्रारंभिक राष्ट्रवाद का मूल्यांकन"
       },
       {
         "id": "hist_upsc_militant_nationalism",
@@ -89024,7 +89324,9 @@
               "e_hi": "नेहरू ने पृथक निर्वाचक मंडलों की आलोचना एक बढ़ते 'नासूर' के रूप में की, जिसने समुदायों को राजनीतिक रूप से अलग-थलग किया और सदियों में विकसित हुई व्यापक एकीकरण प्रक्रिया को दूषित किया।"
             }
           ]
-        }
+        },
+        "title_hi": "उग्र राष्ट्रवाद का युग (1905-1909)",
+        "desc_hi": "उग्र राष्ट्रवाद के कारण, बंगाल विभाजन, स्वदेशी और बहिष्कार आंदोलन, उदारवादी-उग्रवादी मतभेद, सूरत विभाजन, सरकारी दमन और मॉर्ले-मिंटो सुधार"
       },
       {
         "id": "hist_upsc_revolutionary_activities_1",
@@ -89704,7 +90006,9 @@
               "e_hi": "मॉन्टेग्यू के 1917 के वक्तव्य के बाद सुलह का वातावरण, बंदियों की रिहाई, और गांधी का अहिंसक असहयोग के साथ उदय - इन सबने मिलकर प्रथम विश्व युद्ध के बाद क्रांतिकारी गतिविधि को अस्थायी रूप से घटा दिया।"
             }
           ]
-        }
+        },
+        "title_hi": "क्रांतिकारी गतिविधियों का प्रथम चरण (1907-1917)",
+        "desc_hi": "बंगाल, महाराष्ट्र, पंजाब और विदेशों में क्रांतिकारी गतिविधियाँ (इंडिया हाउस, ग़दर पार्टी, बर्लिन समिति), कोमागाटा मारू प्रकरण और उनका पतन"
       },
       {
         "id": "hist_upsc_wwi_nationalist_response",
@@ -90268,7 +90572,9 @@
               "e_hi": "राष्ट्रवादियों ने आपत्ति की कि मॉन्टेग्यू की घोषणा में कोई निश्चित समय-सीमा नहीं थी और सुधार की गति तथा स्वरूप को भारतीय प्रतिनिधियों के बजाय पूरी तरह ब्रिटिश विवेक पर छोड़ दिया गया था।"
             }
           ]
-        }
+        },
+        "title_hi": "प्रथम विश्व युद्ध और राष्ट्रवादी प्रतिक्रिया",
+        "desc_hi": "प्रथम विश्व युद्ध पर राष्ट्रवादी प्रतिक्रियाएँ, होमरूल लीग आंदोलन (तिलक और एनी बेसेंट), लखनऊ अधिवेशन और कांग्रेस-लीग समझौता, तथा मॉन्टेग्यू की अगस्त 1917 की घोषणा"
       },
       {
         "id": "hist_upsc_emergence_gandhi",
@@ -91216,7 +91522,9 @@
               "e_hi": "स्वर्ण मंदिर के पुजारियों द्वारा डायर को सम्मानित किए जाने के विवादास्पद कृत्य ने गुरुद्वारा प्रबंधन में सुधार की माँगों को बल दिया, जिससे गुरुद्वारा सुधार (अकाली) आंदोलन को योगदान मिला।"
             }
           ]
-        }
+        },
+        "title_hi": "गांधी का उदय",
+        "desc_hi": "प्रथम विश्व युद्ध के बाद राष्ट्रवादी पुनरुत्थान, मॉन्टेग्यू-चेम्सफोर्ड सुधार और भारत शासन अधिनियम 1919, गांधी का दक्षिण अफ्रीका का जीवन और सत्याग्रह की तकनीक, चंपारण/अहमदाबाद/खेड़ा, रौलट एक्ट और जलियाँवाला बाग हत्याकांड"
       },
       {
         "id": "hist_upsc_non_cooperation_khilafat",
@@ -91896,7 +92204,9 @@
               "e_hi": "आंदोलन का मुख्य महत्व भारतीय समाज के विशाल वर्गों को लामबंद करने और ब्रिटिश अजेयता के मिथक को और क्षीण करने में निहित था, जो उस पूर्ववर्ती आर्थिक आलोचना पर आधारित था जिसने परोपकारी औपनिवेशिक शासन के मिथक को पहले ही चुनौती दी थी।"
             }
           ]
-        }
+        },
+        "title_hi": "असहयोग आंदोलन और खिलाफत आंदोलन",
+        "desc_hi": "खिलाफत का मुद्दा, कांग्रेस-खिलाफत गठबंधन, असहयोग कार्यक्रम, उसका प्रसार और सामाजिक भागीदारी, सरकारी दमन, चौरी-चौरा कांड और आंदोलन का मूल्यांकन"
       },
       {
         "id": "hist_upsc_swarajists_socialism_revolutionary",
@@ -92806,7 +93116,9 @@
               "e_hi": "साम्राज्यवाद की नेहरू की सार्वजनिक निंदा और क्रांतिकारी वीरता की प्रशंसा के कारण 1933 में उन्हें राजद्रोह के लिए दोषी ठहराया गया, जो क्रांतिकारी गतिविधि पर सहानुभूतिपूर्ण टिप्पणी के प्रति सरकार की निरंतर संवेदनशीलता को दर्शाता है।"
             }
           ]
-        }
+        },
+        "title_hi": "स्वराजवादियों का उदय, समाजवादी विचार, क्रांतिकारी गतिविधियाँ और अन्य नई शक्तियाँ",
+        "desc_hi": "स्वराजवादी बनाम अपरिवर्तनवादी, समाजवादी/साम्यवादी विचारों का उदय, श्रमिक संघवाद और जाति आंदोलन, तथा क्रांतिकारी गतिविधियों का दूसरा चरण (पंजाब-उत्तर प्रदेश-बिहार में HRA/HSRA और बंगाल में सूर्य सेन का चटगाँव समूह)"
       },
       {
         "id": "hist_upsc_simon_commission_nehru_report",
@@ -93467,7 +93779,9 @@
               "e_hi": "साइमन कमीशन की पूर्णतः श्वेत संरचना ने उग्र राष्ट्रवादी भावना (पूर्ण स्वतंत्रता की माँग) और रचनात्मक संवैधानिक प्रयासों (जिसकी परिणति नेहरू रिपोर्ट में हुई) दोनों को उत्साहित किया, यद्यपि सांप्रदायिक विभाजन बना रहा और अंततः एकता को क्षति पहुँचाता रहा।"
             }
           ]
-        }
+        },
+        "title_hi": "साइमन कमीशन और नेहरू रिपोर्ट",
+        "desc_hi": "साइमन कमीशन, अंबेडकर के ज्ञापन सहित भारतीय प्रतिक्रियाएँ, सरकारी दमन, नेहरू रिपोर्ट की सिफारिशें, सांप्रदायिक प्रतिक्रियाएँ, दिल्ली प्रस्ताव और जिन्ना के चौदह सूत्र"
       },
       {
         "id": "hist_upsc_civil_disobedience_rtc",
@@ -94493,7 +94807,9 @@
               "e_hi": "न्यायमूर्ति कृष्ण अय्यर का आकलन दोनों नेताओं के बीच के सूक्ष्म संबंध को दर्शाता है — अन्याय के प्रति साझा नैतिक चिंताएँ, साथ ही वास्तविक किंतु संभवतः बढ़ा-चढ़ाकर बताए गए वैचारिक मतभेद।"
             }
           ]
-        }
+        },
+        "title_hi": "सविनय अवज्ञा आंदोलन और गोलमेज सम्मेलन",
+        "desc_hi": "लाहौर कांग्रेस और पूर्ण स्वराज, दांडी मार्च और नमक सत्याग्रह, देशभर में इसका प्रसार, गांधी-इरविन समझौता, तीनों गोलमेज सम्मेलन, सांप्रदायिक पंचाट और पूना समझौता, तथा गांधी-अंबेडकर वैचारिक तुलना"
       },
       {
         "id": "hist_upsc_debates_future_strategy",
@@ -95192,7 +95508,9 @@
               "e_hi": "अंततः पद-स्वीकृति का समर्थन करने के बावजूद, गांधीजी ने उल्लेखनीय रूप से प्रचार से परहेज़ किया और 1937 के प्रांतीय चुनावों के दौरान किसी भी चुनावी सभा में भाग नहीं लिया।"
             }
           ]
-        }
+        },
+        "title_hi": "सविनय अवज्ञा आंदोलन के बाद भावी रणनीति पर बहस",
+        "desc_hi": "प्रथम चरण की रणनीति पर बहस (रचनात्मक कार्य बनाम परिषद-प्रवेश बनाम जन-संघर्ष), भारत शासन अधिनियम 1935, और पद-स्वीकृति पर दूसरे चरण की बहस जो 1937 के प्रांतीय चुनावों तक पहुँची"
       },
       {
         "id": "hist_upsc_congress_rule_provinces",
@@ -95507,7 +95825,9 @@
               "e_hi": "इस अवधि ने औपनिवेशिक बाधाओं के अंतर्गत शासन की संभावनाओं और सीमाओं दोनों को प्रदर्शित किया — इसने वास्तविक परिवर्तन के लिए स्वशासन की आवश्यकता को प्रमाणित किया, साथ ही एक सीमित संवैधानिक ढांचे के भीतर विविध सामाजिक समूहों की उच्च अपेक्षाओं को पूरा करने की व्यावहारिक चुनौतियों को भी उजागर किया।"
             }
           ]
-        }
+        },
+        "title_hi": "प्रांतों में कांग्रेस शासन",
+        "desc_hi": "कांग्रेस मंत्रिमंडल (1937-39), पद-ग्रहण पर गांधी की सलाह, नागरिक स्वतंत्रताएँ और कृषि सुधार, श्रम नीति, सामाजिक कल्याण के उपाय और पीरपुर समिति के आरोप"
       },
       {
         "id": "hist_upsc_nationalist_response_wwii",
@@ -96379,7 +96699,9 @@
               "e_hi": "सही क्रम: लाहौर/पाकिस्तान प्रस्ताव (मार्च 1940) → अगस्त प्रस्ताव (अगस्त 1940) → व्यक्तिगत सत्याग्रह का आरंभ (अक्टूबर 1940) → क्रिप्स मिशन (मार्च 1942)।"
             }
           ]
-        }
+        },
+        "title_hi": "द्वितीय विश्व युद्ध के संदर्भ में राष्ट्रवादी प्रतिक्रिया",
+        "desc_hi": "बोस की अध्यक्षता को लेकर कांग्रेस का संकट (हरिपुरा, त्रिपुरी), गांधी-बोस वैचारिक मतभेद, कांग्रेस मंत्रिमंडलों का त्यागपत्र, वर्धा कार्यसमिति की बहसें, लाहौर/पाकिस्तान प्रस्ताव, अगस्त प्रस्ताव, व्यक्तिगत सत्याग्रह और क्रिप्स मिशन"
       },
       {
         "id": "hist_upsc_quit_india_pakistan_ina",
@@ -97289,7 +97611,9 @@
               "e_hi": "मित्र राष्ट्रों द्वारा क्षेत्र पुनः हस्तगत किए जाने और जापानियों की सामान्य वापसी के बाद INA पीछे हट गई और अंततः 15 अगस्त 1945 को जापान के साथ आत्मसमर्पण कर दिया; INA के युद्धबंदियों को बाद में कोर्ट मार्शल के लिए भारत लाया गया, जिससे उनके बचाव में एक बड़ा राष्ट्रवादी आंदोलन उठ खड़ा हुआ।"
             }
           ]
-        }
+        },
+        "title_hi": "भारत छोड़ो आंदोलन, पाकिस्तान की माँग और आज़ाद हिंद फौज (INA)",
+        "desc_hi": "भारत छोड़ो आंदोलन (1942), समानांतर सरकारें, गांधी का 1943 का उपवास, बंगाल का अकाल, राजाजी फॉर्मूला (CR फॉर्मूला), देसाई-लियाकत समझौता, वेवेल योजना/शिमला सम्मेलन, तथा सुभाष बोस और आज़ाद हिंद फौज का उदय"
       },
       {
         "id": "hist_upsc_post_war_national_scenario",
@@ -98353,7 +98677,9 @@
               "e_hi": "युद्धकालीन वार्ताओं के दौरान ब्रिटिश सरकार ने लीग को राजनीतिक समाधानों पर वस्तुतः वीटो दे दिया, जिसका उसने पृथक पाकिस्तान के लिए दबाव बनाने में निरंतर उपयोग किया, जो अंततः 1947 में प्राप्त हुआ।"
             }
           ]
-        }
+        },
+        "title_hi": "युद्धोत्तर राष्ट्रीय परिदृश्य",
+        "desc_hi": "INA आंदोलन और 1945-46 के जन-उभार (नौसैनिक विद्रोह), युद्धोत्तर चुनाव, कैबिनेट मिशन योजना, प्रत्यक्ष कार्रवाई दिवस, अंतरिम सरकार, तथा भारत में सांप्रदायिकता और द्वि-राष्ट्र सिद्धांत का जन्म और विकास"
       },
       {
         "id": "hist_upsc_independence_partition",
@@ -99090,7 +99416,9 @@
               "e_hi": "माउंटबेटन योजना ने हैदराबाद के पाकिस्तान में विलय को खारिज कर दिया, और माउंटबेटन ने कांग्रेस की उस स्थिति का समर्थन किया कि भौगोलिक रूप से भारत के भीतर स्थित होने के कारण हैदराबाद पाकिस्तान में शामिल नहीं हो सकता।"
             }
           ]
-        }
+        },
+        "title_hi": "विभाजन के साथ स्वतंत्रता",
+        "desc_hi": "एटली का फरवरी 1947 का वक्तव्य, वायसराय के रूप में माउंटबेटन, बाल्कन योजना, 3 जून की माउंटबेटन योजना, भारतीय स्वतंत्रता अधिनियम 1947, रेडक्लिफ सीमा पंचाट, पटेल के नेतृत्व में रियासतों का एकीकरण, तथा विभाजन अपरिहार्य क्यों बना, इस पर इतिहास-लेखन संबंधी बहस"
       },
       {
         "id": "hist_upsc_constitutional_admin_judicial",
@@ -100249,9 +100577,12 @@
               "e_hi": "यद्यपि 1935 के अधिनियम के अंतर्गत प्रांतीय स्वायत्तता ने लोकप्रिय मंत्रालयों को विभागीय वित्त पर अधिक नियंत्रण दिया (जिससे स्थानीय निकायों को लाभ हुआ), साथ ही व्यापारों, पेशों और नगरपालिका संपत्ति पर स्थानीय निकायों की कराधान शक्तियों पर नए प्रतिबंध भी लगाए गए।"
             }
           ]
-        }
+        },
+        "title_hi": "संवैधानिक, प्रशासनिक और न्यायिक विकास",
+        "desc_hi": "1773 के रेगुलेटिंग एक्ट से भारत शासन अधिनियम 1935 तक के संवैधानिक अधिनियम, ब्रिटिश शासन में सिविल सेवा, पुलिस, भारतीय सेना, न्यायपालिका और स्थानीय स्वशासन का विकास"
       }
     ],
-    "pending": []
+    "pending": [],
+    "title_hi": "आधुनिक इतिहास (UPSC)"
   }
 }
