@@ -132744,5 +132744,1566 @@
     ],
     "pending": [],
     "title_hi": "आधुनिक इतिहास (UPSC)"
+  },
+  "ancient_medieval": {
+    "title": "Ancient & Medieval History (UPSC)",
+    "title_hi": "प्राचीन एवं मध्यकालीन इतिहास (UPSC)",
+    "pending": [],
+    "chapters": [
+      {
+        "id": "am_ancient_india",
+        "title": "Ancient India",
+        "desc": "Geography and resources, Stone Age, Chalcolithic cultures, Harappan civilisation, Rig Vedic and Later Vedic periods",
+        "questions": {
+          "test1": [
+            {
+              "q": "Consider the following statements about the geography of ancient India:\n1. Kalinga lay between the Mahanadi in the north and the Godavari in the south.\n2. The Malwa region served as the hinterland of the Gujarat ports.\n3. The Andhra region lay between the Krishna in the north and the Kaveri in the south.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "1 and 2 only"
+              ],
+              "a": 3,
+              "e": "Statements 1 and 2 are correct: Kalinga lay between the Mahanadi and Godavari, and Malwa served as the hinterland of the Gujarat ports. <b>Statement 3 is wrong</b>: Andhra lay between the Godavari (north) and the Krishna (south).",
+              "q_hi": "प्राचीन भारत के भूगोल के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कलिंग उत्तर में महानदी और दक्षिण में गोदावरी के बीच स्थित था।\n2. मालवा क्षेत्र गुजरात के बंदरगाहों का पृष्ठप्रदेश (हिंटरलैंड) था।\n3. आंध्र क्षेत्र उत्तर में कृष्णा और दक्षिण में कावेरी के बीच स्थित था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं: कलिंग महानदी और गोदावरी के बीच स्थित था तथा मालवा गुजरात के बंदरगाहों का पृष्ठप्रदेश था। <b>कथन 3 गलत है</b>: आंध्र क्षेत्र गोदावरी (उत्तर) और कृष्णा (दक्षिण) के बीच स्थित था।"
+            },
+            {
+              "q": "Consider the following statements about natural resources in ancient India:\n1. Copper was the first metal to be used.\n2. The Khetri copper mines of Madhya Pradesh helped develop settlements during the Chalcolithic period.\n3. India lacked tin reserves, which is why the Bronze Age was less known in India.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "All three",
+                "Only two",
+                "None"
+              ],
+              "a": 2,
+              "e": "Statements 1 and 3 are correct: copper was the first metal used, and India lacked tin (imported from Burma and the Malay Peninsula), so the Bronze Age was less known. <b>Statement 2 is wrong</b>: the Khetri copper mines are in Rajasthan, not Madhya Pradesh.",
+              "q_hi": "प्राचीन भारत के प्राकृतिक संसाधनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. तांबा सर्वप्रथम प्रयुक्त होने वाली धातु थी।\n2. मध्य प्रदेश की खेतड़ी तांबा खानों ने ताम्रपाषाण काल में बस्तियों के विकास में सहायता की।\n3. भारत में टिन के भंडारों का अभाव था, इसी कारण भारत में कांस्य युग कम प्रचलित रहा।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "सभी तीन",
+                "केवल दो",
+                "कोई नहीं"
+              ],
+              "e_hi": "कथन 1 और 3 सही हैं: तांबा सर्वप्रथम प्रयुक्त धातु थी तथा भारत में टिन का अभाव था (टिन बर्मा और मलय प्रायद्वीप से आयात होता था), इसलिए कांस्य युग कम प्रचलित रहा। <b>कथन 2 गलत है</b>: खेतड़ी की तांबा खानें राजस्थान में हैं, मध्य प्रदेश में नहीं।"
+            },
+            {
+              "q": "Match List-I with List-II:\nList-I (Resource/Feature)\nA. Gold\nB. Copper (Khetri mines)\nC. Lead (used for Satavahana coins)\nD. Tin imports for South Indian bronze\nList-II (Region)\n1. Rajasthan\n2. Karnataka\n3. Andhra\n4. Burma and Malay Peninsula\nWhich one of the following is correct?",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-1, C-2, D-4",
+                "A-2, B-1, C-3, D-4"
+              ],
+              "a": 3,
+              "e": "Gold came from the Kolar fields (Karnataka), copper from Khetri (Rajasthan), lead from Andhra (Satavahana lead coins), and tin was imported from Burma and the Malay Peninsula.",
+              "q_hi": "सूची-I का सूची-II से मिलान कीजिए:\nसूची-I (संसाधन/विशेषता)\nA. स्वर्ण\nB. तांबा (खेतड़ी खानें)\nC. सीसा (सातवाहन सिक्कों के लिए प्रयुक्त)\nD. दक्षिण भारतीय कांस्य के लिए टिन का आयात\nसूची-II (क्षेत्र)\n1. राजस्थान\n2. कर्नाटक\n3. आंध्र\n4. बर्मा और मलय प्रायद्वीप\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-1, C-2, D-4",
+                "A-2, B-1, C-3, D-4"
+              ],
+              "e_hi": "स्वर्ण कोलार क्षेत्र (कर्नाटक) से, तांबा खेतड़ी (राजस्थान) से, सीसा आंध्र से (सातवाहन सीसे के सिक्के) प्राप्त होता था, और टिन बर्मा तथा मलय प्रायद्वीप से आयात किया जाता था।"
+            },
+            {
+              "q": "Consider the following statements about the Palaeolithic Age in India:\n1. The modern human (Homo sapiens) first appeared during the Upper Palaeolithic phase.\n2. Palaeolithic sites are found in most parts of India except the alluvial plains of the Indus and the Ganga.\n3. The Belan valley in Mirzapur shows only the Palaeolithic phase and no later Stone Age sequence.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "3 only",
+                "1 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 0,
+              "e": "Statements 1 and 2 are correct: Homo sapiens appeared in the Upper Palaeolithic, and Palaeolithic sites occur everywhere except the alluvial plains of the Indus and Ganga. <b>Statement 3 is wrong</b>: the Belan valley shows Palaeolithic, Mesolithic and Neolithic sequences.",
+              "q_hi": "भारत में पुरापाषाण युग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. आधुनिक मानव (होमो सेपियंस) का आविर्भाव सर्वप्रथम उच्च पुरापाषाण चरण में हुआ।\n2. पुरापाषाण स्थल सिंधु और गंगा के जलोढ़ मैदानों को छोड़कर भारत के अधिकांश भागों में पाए जाते हैं।\n3. मिर्जापुर की बेलन घाटी में केवल पुरापाषाण चरण मिलता है और परवर्ती पाषाण युगों का कोई क्रम नहीं मिलता।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 3",
+                "केवल 1 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं: होमो सेपियंस उच्च पुरापाषाण काल में प्रकट हुआ तथा पुरापाषाण स्थल सिंधु और गंगा के जलोढ़ मैदानों को छोड़कर सर्वत्र मिलते हैं। <b>कथन 3 गलत है</b>: बेलन घाटी में पुरापाषाण, मध्यपाषाण और नवपाषाण का क्रम मिलता है।"
+            },
+            {
+              "q": "The characteristic tools of the Mesolithic (Late Stone Age) culture in India were",
+              "o": [
+                "Hand axes and cleavers",
+                "Polished stone celts",
+                "Microliths",
+                "Punch-marked coins"
+              ],
+              "a": 2,
+              "e": "Mesolithic tools were microliths, found in Central India, Chotanagpur and south of the Krishna. Hand axes and cleavers are Lower Palaeolithic; polished tools are Neolithic.",
+              "q_hi": "भारत में मध्यपाषाण (उत्तर पाषाण) संस्कृति के विशिष्ट उपकरण थे",
+              "o_hi": [
+                "हस्त-कुठार और विदारणी (क्लीवर)",
+                "पॉलिशदार पत्थर की कुल्हाड़ियाँ (सेल्ट)",
+                "सूक्ष्मपाषाण उपकरण (माइक्रोलिथ)",
+                "आहत (पंचमार्क) सिक्के"
+              ],
+              "e_hi": "मध्यपाषाण उपकरण सूक्ष्मपाषाण (माइक्रोलिथ) थे, जो मध्य भारत, छोटानागपुर और कृष्णा नदी के दक्षिण में मिले हैं। हस्त-कुठार और विदारणी निम्न पुरापाषाण के हैं; पॉलिशदार उपकरण नवपाषाण के हैं।"
+            },
+            {
+              "q": "Burial pits in which domestic dogs were buried along with their masters, unique among Neolithic sites in India, have been found at",
+              "o": [
+                "Burzahom",
+                "Piklihal",
+                "Maski",
+                "Brahmagiri"
+              ],
+              "a": 0,
+              "e": "Burzahom in the Kashmir valley is the only Neolithic site in India with dogs buried with their masters. Piklihal is a south Indian Neolithic site known for cow-dung ash mounds.",
+              "q_hi": "वे दफ़न गड्ढे, जिनमें पालतू कुत्तों को उनके स्वामियों के साथ दफ़नाया गया था और जो भारत के नवपाषाण स्थलों में अद्वितीय हैं, कहाँ पाए गए हैं?",
+              "o_hi": [
+                "बुर्जहोम",
+                "पिकलीहल",
+                "मस्की",
+                "ब्रह्मगिरि"
+              ],
+              "e_hi": "कश्मीर घाटी का बुर्जहोम भारत का एकमात्र नवपाषाण स्थल है जहाँ कुत्तों को उनके स्वामियों के साथ दफ़नाया गया है। पिकलीहल दक्षिण भारत का नवपाषाण स्थल है, जो गोबर की राख के टीलों के लिए प्रसिद्ध है।"
+            },
+            {
+              "q": "Consider the following statements about the Neolithic Age in India:\n1. The Neolithic dwellers of Burzahom lived in houses built above the ground using mud and reed, and used no pits.\n2. Neolithic settlements south of the Godavari were usually located in alluvial river plains.\n3. Neolithic tools were characteristically polished.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "2 and 3 only",
+                "3 only",
+                "None of the statements given above"
+              ],
+              "a": 2,
+              "e": "Only statement 3 is correct: Neolithic tools were characteristically polished. <b>Statement 1 is wrong</b>: Burzahom people lived in pits and used coarse grey pottery. <b>Statement 2 is wrong</b>: South Godavari Neolithic sites were usually on granite hills.",
+              "q_hi": "भारत में नवपाषाण युग के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. बुर्जहोम के नवपाषाणकालीन निवासी मिट्टी और सरकंडे से बने भूमि के ऊपर के घरों में रहते थे और गड्ढों का उपयोग नहीं करते थे।\n2. गोदावरी के दक्षिण की नवपाषाणकालीन बस्तियाँ प्रायः नदियों के जलोढ़ मैदानों में स्थित थीं।\n3. नवपाषाणकालीन उपकरण विशिष्ट रूप से पॉलिशदार होते थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "केवल 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 3 सही है: नवपाषाणकालीन उपकरण विशिष्ट रूप से पॉलिशदार थे। <b>कथन 1 गलत है</b>: बुर्जहोम के लोग गड्ढों में रहते थे और मोटे धूसर मृद्भांड प्रयोग करते थे। <b>कथन 2 गलत है</b>: गोदावरी के दक्षिण के नवपाषाण स्थल प्रायः ग्रेनाइट की पहाड़ियों पर थे।"
+            },
+            {
+              "q": "Match List-I with List-II:\nList-I (Chalcolithic site)\nA. Navdatoli\nB. Jorwe\nC. Ahar\nD. Maski\nList-II (Region/System)\n1. Narmada system\n2. Godavari-Pravara system\n3. Rajputana-Saurashtra\n4. Karnataka\nWhich one of the following is correct?",
+              "o": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-3, B-2, C-1, D-4"
+              ],
+              "a": 1,
+              "e": "Navdatoli is on the Narmada, Jorwe in the Godavari-Pravara region, Ahar in Rajputana, and Maski in Karnataka.",
+              "q_hi": "सूची-I का सूची-II से मिलान कीजिए:\nसूची-I (ताम्रपाषाणकालीन स्थल)\nA. नवदाटोली\nB. जोरवे\nC. अहार\nD. मस्की\nसूची-II (क्षेत्र/प्रणाली)\n1. नर्मदा प्रणाली\n2. गोदावरी-प्रवरा प्रणाली\n3. राजपूताना-सौराष्ट्र\n4. कर्नाटक\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-3, B-2, C-1, D-4"
+              ],
+              "e_hi": "नवदाटोली नर्मदा पर, जोरवे गोदावरी-प्रवरा क्षेत्र में, अहार राजपूताना में तथा मस्की कर्नाटक में स्थित है।"
+            },
+            {
+              "q": "Which one of the following is a Chalcolithic site of the Godavari-Pravara system?",
+              "o": [
+                "Nevasa",
+                "Navdatoli",
+                "Nagda",
+                "Maski"
+              ],
+              "a": 0,
+              "e": "Nevasa (with Jorwe, Nasik, Kopargaon, Daimabad) lies in the Godavari-Pravara system. Navdatoli is on the Narmada, Nagda in the Chambal system, Maski in Karnataka.",
+              "q_hi": "निम्नलिखित में से कौन-सा एक गोदावरी-प्रवरा प्रणाली का ताम्रपाषाणकालीन स्थल है?",
+              "o_hi": [
+                "नेवासा",
+                "नवदाटोली",
+                "नगदा",
+                "मस्की"
+              ],
+              "e_hi": "नेवासा (जोरवे, नासिक, कोपरगाँव, दैमाबाद के साथ) गोदावरी-प्रवरा प्रणाली में स्थित है। नवदाटोली नर्मदा पर, नगदा चंबल प्रणाली में तथा मस्की कर्नाटक में है।"
+            },
+            {
+              "q": "Consider the following statements about the influence of geography on early Indian settlement:\n1. Rainfall decreases from about 250 cm in the Indus region to about 25 cm in the Brahmaputra plains.\n2. The vegetation of the Indus and western Gangetic region could be cleared with stone and copper implements.\n3. The Lower and Middle Gangetic plains mainly produced wheat and barley.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 only",
+                "1 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 1,
+              "e": "Only statement 2 is correct: the sparse vegetation of the Indus and western Gangetic region could be cleared with stone and copper tools. <b>Statement 1 is wrong</b>: rainfall increases from about 25 cm at the Indus to about 250 cm in the Brahmaputra plains. <b>Statement 3 is wrong</b>: wheat and barley were grown in the Indus and western Gangetic plains, while the Lower and Middle Gangetic plains grew rice.",
+              "q_hi": "प्रारंभिक भारतीय बसावट पर भूगोल के प्रभाव के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वर्षा सिंधु क्षेत्र में लगभग 250 सेमी से घटकर ब्रह्मपुत्र के मैदानों में लगभग 25 सेमी रह जाती है।\n2. सिंधु और पश्चिमी गंगा क्षेत्र की वनस्पति को पत्थर और तांबे के औजारों से साफ़ किया जा सकता था।\n3. निम्न और मध्य गंगा के मैदानों में मुख्यतः गेहूँ और जौ का उत्पादन होता था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2",
+                "केवल 1 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "केवल कथन 2 सही है: सिंधु और पश्चिमी गंगा क्षेत्र की विरल वनस्पति पत्थर और तांबे के औजारों से साफ़ की जा सकती थी। <b>कथन 1 गलत है</b>: वर्षा सिंधु पर लगभग 25 सेमी से बढ़कर ब्रह्मपुत्र के मैदानों में लगभग 250 सेमी हो जाती है। <b>कथन 3 गलत है</b>: गेहूँ और जौ सिंधु तथा पश्चिमी गंगा के मैदानों में उगते थे, जबकि निम्न और मध्य गंगा के मैदानों में चावल उगता था।"
+            }
+          ],
+          "test2": [
+            {
+              "q": "Consider the following statements about Chalcolithic cultures in India:\n1. The Jorwe culture is named after a village on the Godavari river in Maharashtra.\n2. Chalcolithic people had developed the art of writing.\n3. In Maharashtra, the dead were generally buried in an east-west orientation.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "None of the statements given above"
+              ],
+              "a": 3,
+              "e": "<b>None of the statements is correct.</b> Statement 1 is wrong: Jorwe is a village on the Pravara river, not the Godavari. Statement 2 is wrong: Chalcolithic people did not know the art of writing. Statement 3 is wrong: in Maharashtra the dead were generally buried in a north-south direction (east-west was the practice in South India).",
+              "q_hi": "Chalcolithic (ताम्रपाषाणिक) संस्कृतियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. जोरवे संस्कृति का नाम महाराष्ट्र में गोदावरी नदी पर स्थित एक गाँव के नाम पर पड़ा है।\n2. ताम्रपाषाणिक लोगों ने लेखन कला का विकास कर लिया था।\n3. महाराष्ट्र में मृतकों को प्रायः पूर्व-पश्चिम दिशा में दफनाया जाता था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "<b>कोई भी कथन सही नहीं है।</b> कथन 1 गलत है: जोरवे प्रवरा (Pravara) नदी पर स्थित गाँव है, गोदावरी पर नहीं। कथन 2 गलत है: ताम्रपाषाणिक लोग लेखन कला से परिचित नहीं थे। कथन 3 गलत है: महाराष्ट्र में मृतकों को प्रायः उत्तर-दक्षिण दिशा में दफनाया जाता था (पूर्व-पश्चिम दिशा दक्षिण भारत में प्रचलित थी)।"
+            },
+            {
+              "q": "Match the Chalcolithic sites in List-I with the regions/features in List-II:\nList-I\nA. Gilund\nB. Kayatha\nC. Inamgaon\nD. Navdatoli\nList-II\n1. Banks of the Narmada\n2. South-eastern Rajasthan\n3. Western Maharashtra\n4. Western Madhya Pradesh\nWhich one of the following is correct?",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-2, B-3, C-4, D-1",
+                "A-2, B-4, C-3, D-1"
+              ],
+              "a": 3,
+              "e": "Gilund is in south-eastern Rajasthan, Kayatha in western Madhya Pradesh (Malwa), Inamgaon in western Maharashtra, and Navdatoli on the Narmada, where nearly all Chalcolithic crops were found.",
+              "q_hi": "सूची-I में दिए गए ताम्रपाषाणिक स्थलों का सूची-II में दिए गए क्षेत्रों/विशेषताओं से मिलान कीजिए:\nसूची-I\nA. गिलुंड\nB. कायथा\nC. इनामगाँव\nD. नवदाटोली\nसूची-II\n1. नर्मदा के तट\n2. दक्षिण-पूर्वी राजस्थान\n3. पश्चिमी महाराष्ट्र\n4. पश्चिमी मध्य प्रदेश\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-2, B-3, C-4, D-1",
+                "A-2, B-4, C-3, D-1"
+              ],
+              "e_hi": "गिलुंड दक्षिण-पूर्वी राजस्थान में, कायथा पश्चिमी मध्य प्रदेश (मालवा) में, इनामगाँव पश्चिमी महाराष्ट्र में तथा नवदाटोली नर्मदा के तट पर स्थित है, जहाँ लगभग सभी ताम्रपाषाणिक फसलें मिली हैं।"
+            },
+            {
+              "q": "Consider the following statements about Chalcolithic settlements:\n1. Houses were mostly of burnt bricks, and mud bricks were seldom used.\n2. Iron was the first metal used by humans in the period following the Neolithic.\n3. Chalcolithic cultures flourished mainly in the alluvial plains and thickly forested areas.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "None",
+                "Only two",
+                "All three"
+              ],
+              "a": 1,
+              "e": "<b>None of the statements is correct.</b> Statement 1 is wrong: houses were mostly of mud bricks and burnt bricks were seldom used. Statement 2 is wrong: copper, not iron, was the first metal used after the Neolithic. Statement 3 is wrong: except for alluvial plains and thickly forested areas, Chalcolithic cultures were found all over the country.",
+              "q_hi": "ताम्रपाषाणिक बस्तियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मकान अधिकतर पकी ईंटों के बने होते थे, और कच्ची ईंटों का प्रयोग बहुत कम होता था।\n2. नवपाषाण काल के बाद के काल में मनुष्य द्वारा प्रयुक्त पहली धातु लोहा थी।\n3. ताम्रपाषाणिक संस्कृतियाँ मुख्यतः जलोढ़ मैदानों और घने वनाच्छादित क्षेत्रों में विकसित हुईं।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "कोई नहीं",
+                "केवल दो",
+                "सभी तीन"
+              ],
+              "e_hi": "<b>कोई भी कथन सही नहीं है।</b> कथन 1 गलत है: मकान अधिकतर कच्ची (मिट्टी की) ईंटों के बने होते थे और पकी ईंटों का प्रयोग बहुत कम होता था। कथन 2 गलत है: नवपाषाण काल के बाद प्रयुक्त पहली धातु लोहा नहीं, ताँबा थी। कथन 3 गलत है: जलोढ़ मैदानों और घने वनों को छोड़कर ताम्रपाषाणिक संस्कृतियाँ देश के लगभग सभी भागों में पाई गईं।"
+            },
+            {
+              "q": "Which one of the following Harappan sites is located at the head of the Gulf of Cambay?",
+              "o": [
+                "Dholavira",
+                "Rangpur",
+                "Lothal",
+                "Banawali"
+              ],
+              "a": 2,
+              "e": "<b>Lothal</b> in Gujarat lies at the head of the Gulf of Cambay. Banawali is in Haryana, and Rangpur is a Later Harappan site in Kathiawar.",
+              "q_hi": "निम्नलिखित में से कौन-सा एक हड़प्पाई स्थल खंभात की खाड़ी (Gulf of Cambay) के शीर्ष पर स्थित है?",
+              "o_hi": [
+                "धोलावीरा",
+                "रंगपुर",
+                "लोथल",
+                "बनावली"
+              ],
+              "e_hi": "<b>लोथल</b> (गुजरात) खंभात की खाड़ी के शीर्ष पर स्थित है। बनावली हरियाणा में है और रंगपुर काठियावाड़ का एक परवर्ती हड़प्पाई स्थल है।"
+            },
+            {
+              "q": "Consider the following statements about the Harappan town planning and structures:\n1. The Great Bath at Mohenjo-daro was built of sun-dried bricks.\n2. Mohenjo-daro had six granaries arranged in two rows.\n3. The granary was the largest building at Mohenjo-daro.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "All three",
+                "Only one",
+                "None"
+              ],
+              "a": 2,
+              "e": "Only statement 3 is correct. Statement 1 is wrong: the Great Bath on the citadel was built of burnt bricks. Statement 2 is wrong: it was Harappa that had six granaries; Mohenjo-daro had one large granary. Statement 3 is correct: the granary was Mohenjo-daro's largest building.",
+              "q_hi": "हड़प्पाई नगर-नियोजन और संरचनाओं के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मोहनजोदड़ो का विशाल स्नानागार कच्ची (धूप में सुखाई गई) ईंटों से बना था।\n2. मोहनजोदड़ो में दो पंक्तियों में बने छह अन्नागार थे।\n3. मोहनजोदड़ो में अन्नागार सबसे बड़ी इमारत थी।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "सभी तीन",
+                "केवल एक",
+                "कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 3 सही है। कथन 1 गलत है: दुर्ग पर स्थित विशाल स्नानागार पकी ईंटों से बना था। कथन 2 गलत है: छह अन्नागार हड़प्पा में थे; मोहनजोदड़ो में एक विशाल अन्नागार था। कथन 3 सही है: अन्नागार मोहनजोदड़ो की सबसे बड़ी इमारत थी।"
+            },
+            {
+              "q": "Consider the following statements about agriculture in the Harappan civilisation:\n1. Furrows at Kalibangan indicate ploughing.\n2. Canal irrigation was extensively practised.\n3. Harappans used iron ploughshares for ploughing.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "3 only",
+                "1 and 2 only",
+                "1, 2 and 3"
+              ],
+              "a": 0,
+              "e": "Only statement 1 is correct. Statement 2 is wrong: canal irrigation seems to have been absent, although dams were used to store water. Statement 3 is wrong: the Harappans did not know iron; the Harappan civilisation was a Bronze Age culture.",
+              "q_hi": "हड़प्पा सभ्यता में कृषि के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कालीबंगन में मिले हल-रेखा (कूँड़) जुताई का संकेत देते हैं।\n2. नहर द्वारा सिंचाई का व्यापक प्रचलन था।\n3. हड़प्पावासी जुताई के लिए लोहे के फाल का प्रयोग करते थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 3",
+                "केवल 1 और 2",
+                "1, 2 और 3"
+              ],
+              "e_hi": "केवल कथन 1 सही है। कथन 2 गलत है: नहर सिंचाई प्रायः अनुपस्थित प्रतीत होती है, यद्यपि जल-संचयन के लिए बाँधों का प्रयोग होता था। कथन 3 गलत है: हड़प्पावासी लोहे से परिचित नहीं थे; यह कांस्य युगीन संस्कृति थी।"
+            },
+            {
+              "q": "Match the Harappan sites in List-I with the features in List-II:\nList-I\nA. Banawali\nB. Surkotada\nC. Rangpur\nD. Chanhudaro\nList-II\n1. Horse remains dated to about 2000 B.C.\n2. Good quality barley\n3. Later Harappan site in Kathiawar\n4. Located south of Mohenjo-daro\nWhich one of the following is correct?",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-1, C-2, D-4"
+              ],
+              "a": 1,
+              "e": "Banawali yielded good quality barley, Surkotada horse remains (c. 2000 B.C.), Rangpur is a Later Harappan site in Kathiawar, and Chanhudaro lies south of Mohenjo-daro.",
+              "q_hi": "सूची-I में दिए गए हड़प्पाई स्थलों का सूची-II में दी गई विशेषताओं से मिलान कीजिए:\nसूची-I\nA. बनावली\nB. सुरकोटदा\nC. रंगपुर\nD. चन्हुदड़ो\nसूची-II\n1. लगभग 2000 ई.पू. के अश्व अवशेष\n2. उच्च गुणवत्ता का जौ\n3. काठियावाड़ में परवर्ती हड़प्पाई स्थल\n4. मोहनजोदड़ो के दक्षिण में स्थित\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-1, C-2, D-4"
+              ],
+              "e_hi": "बनावली से उच्च गुणवत्ता का जौ मिला, सुरकोटदा से अश्व अवशेष (लगभग 2000 ई.पू.) मिले, रंगपुर काठियावाड़ का परवर्ती हड़प्पाई स्थल है तथा चन्हुदड़ो मोहनजोदड़ो के दक्षिण में स्थित है।"
+            },
+            {
+              "q": "The copper used by the Harappans to make bronze came mainly from which one of the following?",
+              "o": [
+                "Khetri mines of Rajasthan",
+                "Kolar mines of Karnataka",
+                "Hazaribagh in Bihar",
+                "Balaghat in Madhya Pradesh"
+              ],
+              "a": 0,
+              "e": "Copper came from the <b>Khetri mines of Rajasthan</b>. Tin was imported initially from Afghanistan and later found at Hazaribagh.",
+              "q_hi": "हड़प्पावासियों द्वारा काँसा बनाने के लिए प्रयुक्त ताँबा मुख्यतः निम्नलिखित में से कहाँ से आता था?",
+              "o_hi": [
+                "राजस्थान की खेतड़ी खानें",
+                "कर्नाटक की कोलार खानें",
+                "बिहार में हजारीबाग",
+                "मध्य प्रदेश में बालाघाट"
+              ],
+              "e_hi": "ताँबा <b>राजस्थान की खेतड़ी खानों</b> से आता था। टिन आरंभ में अफगानिस्तान से आयात किया जाता था और बाद में हजारीबाग में मिला।"
+            },
+            {
+              "q": "Consider the following statements comparing the Harappan civilisation with its contemporaries:\n1. Dried bricks were widely used in Harappa, whereas contemporary Egypt used mainly burnt bricks.\n2. The Harappan civilisation was bigger in area than Egypt and Mesopotamia.\n3. Harappans were poor in stone art compared with Egypt and Mesopotamia.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "2 and 3 only",
+                "3 only",
+                "1, 2 and 3"
+              ],
+              "a": 1,
+              "e": "Statements 2 and 3 are correct. Statement 1 is wrong: it is the reverse, as burnt bricks were widely used in Harappa, whereas contemporary Egypt used mainly dried bricks. The Harappan civilisation was bigger than both Egypt and Mesopotamia, and Harappans were poor in stone art.",
+              "q_hi": "हड़प्पा सभ्यता की उसकी समकालीन सभ्यताओं से तुलना करने वाले निम्नलिखित कथनों पर विचार कीजिए:\n1. हड़प्पा में धूप में सुखाई गई ईंटों का व्यापक प्रयोग होता था, जबकि समकालीन मिस्र में मुख्यतः पकी ईंटों का प्रयोग होता था।\n2. हड़प्पा सभ्यता का क्षेत्रफल मिस्र और मेसोपोटामिया दोनों से अधिक था।\n3. मिस्र और मेसोपोटामिया की तुलना में हड़प्पावासी पाषाण-कला में पिछड़े हुए थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "केवल 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 2 और 3 सही हैं। कथन 1 गलत है: स्थिति इसके विपरीत थी, हड़प्पा में पकी ईंटों का व्यापक प्रयोग होता था, जबकि समकालीन मिस्र में मुख्यतः धूप में सुखाई ईंटें प्रयुक्त होती थीं। हड़प्पा सभ्यता मिस्र और मेसोपोटामिया दोनों से बड़ी थी तथा हड़प्पावासी पाषाण-कला में कमज़ोर थे।"
+            },
+            {
+              "q": "Rangpur and Rojdi, located in the Kathiawar peninsula of Gujarat, are associated with which one of the following?",
+              "o": [
+                "Early Harappan phase",
+                "Mature phase coastal cities with citadels",
+                "Later Harappan phase",
+                "Jorwe Chalcolithic culture"
+              ],
+              "a": 2,
+              "e": "Rangpur and Rojdi are <b>Later Harappan</b> sites. Coastal sites with citadels, such as Sutkagendor, belong to the mature phase.",
+              "q_hi": "गुजरात के काठियावाड़ प्रायद्वीप में स्थित रंगपुर और रोजदी निम्नलिखित में से किससे संबद्ध हैं?",
+              "o_hi": [
+                "प्रारंभिक हड़प्पा चरण",
+                "दुर्गों सहित परिपक्व चरण के तटीय नगर",
+                "परवर्ती हड़प्पा चरण",
+                "जोरवे ताम्रपाषाणिक संस्कृति"
+              ],
+              "e_hi": "रंगपुर और रोजदी <b>परवर्ती हड़प्पाई</b> स्थल हैं। दुर्ग सहित तटीय नगर, जैसे सुतकागेंडोर, परिपक्व चरण से संबद्ध हैं।"
+            }
+          ],
+          "test3": [
+            {
+              "q": "Consider the following statements about the Harappan Civilisation:\n1. Unlike Egypt and Mesopotamia, no temples have been identified at Harappan sites.\n2. Mesopotamians referred to the Indus region as Meluha.\n3. Fire altars at sites such as Lothal point to ritual practices.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "3 only"
+              ],
+              "a": 2,
+              "e": "All three statements are correct: no temples have been found at Harappan sites (only religious structures like the Great Bath), Mesopotamian texts call the Indus region <b>Meluha</b>, and fire altars at Lothal indicate ritual practice.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (हड़प्पा सभ्यता के संबंध में):\n1. मिस्र और मेसोपोटामिया के विपरीत, हड़प्पा स्थलों से मंदिरों की पहचान नहीं हुई है।\n2. मेसोपोटामियावासी सिंधु क्षेत्र को मेलुहा कहते थे।\n3. लोथल जैसे स्थलों से प्राप्त अग्नि-वेदियाँ अनुष्ठानिक प्रथाओं की ओर संकेत करती हैं।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "केवल 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं: हड़प्पा स्थलों से मंदिर नहीं मिले हैं (केवल विशाल स्नानागार जैसी धार्मिक संरचनाएँ मिली हैं), मेसोपोटामियाई स्रोत सिंधु क्षेत्र को <b>मेलुहा</b> कहते हैं, तथा लोथल की अग्नि-वेदियाँ अनुष्ठानिक प्रथा की सूचक हैं।"
+            },
+            {
+              "q": "Consider the following statements about the Rig Vedic polity:\n1. The kingship was a hereditary post and the king was the protector of the tribe.\n2. Jana, or tribe, was the commonly used term for the political unit, while Janapada is not used in the Rig Veda.\n3. The Sabha and Samiti were important tribal assemblies that advised the king.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1, 2 and 3",
+                "1 and 3 only",
+                "2 only",
+                "1 and 2 only"
+              ],
+              "a": 0,
+              "e": "All three are correct: kingship was hereditary and the king protected the tribe; <b>Jana</b> is mentioned about 275 times in the Rig Veda whereas Janapada is not used; Sabha and Samiti were key assemblies.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (ऋग्वैदिक राजव्यवस्था के संबंध में):\n1. राजपद वंशानुगत था और राजा जन (कबीले) का रक्षक होता था।\n2. राजनीतिक इकाई के लिए सामान्यतः जन (कबीला) शब्द प्रयुक्त होता था, जबकि ऋग्वेद में जनपद शब्द का प्रयोग नहीं मिलता।\n3. सभा और समिति महत्वपूर्ण जनजातीय सभाएँ थीं जो राजा को परामर्श देती थीं।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 1 और 3",
+                "केवल 2",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "तीनों कथन सही हैं: राजपद वंशानुगत था और राजा कबीले की रक्षा करता था; ऋग्वेद में <b>जन</b> शब्द लगभग 275 बार आया है जबकि जनपद का प्रयोग नहीं हुआ है; सभा और समिति प्रमुख सभाएँ थीं।"
+            },
+            {
+              "q": "Match List-I (Rig Vedic deity) with List-II (Attribute) and select the correct answer:\nList-I: A. Indra  B. Agni  C. Varuna  D. Maruts\nList-II: 1. Intermediary between people and gods  2. Upholder of the natural order  3. Personification of storms  4. Purandara, the breaker of forts\nWhich one of the following is correct?",
+              "o": [
+                "A-4, B-1, C-2, D-3",
+                "A-1, B-4, C-2, D-3",
+                "A-4, B-2, C-1, D-3",
+                "A-3, B-1, C-2, D-4"
+              ],
+              "a": 0,
+              "e": "Indra is Purandara (breaker of forts), Agni is the intermediary between people and gods, Varuna upholds the natural order (rita), and the Maruts personify storms.",
+              "q_hi": "सूची-I (ऋग्वैदिक देवता) का सूची-II (विशेषता) से मिलान कीजिए और सही उत्तर चुनिए:\nसूची-I: A. इंद्र  B. अग्नि  C. वरुण  D. मरुत\nसूची-II: 1. लोगों और देवताओं के बीच मध्यस्थ  2. प्राकृतिक व्यवस्था के संरक्षक  3. आँधी-तूफान का मानवीकरण  4. पुरंदर, किलों को तोड़ने वाला\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-4, B-1, C-2, D-3",
+                "A-1, B-4, C-2, D-3",
+                "A-4, B-2, C-1, D-3",
+                "A-3, B-1, C-2, D-4"
+              ],
+              "e_hi": "इंद्र पुरंदर (किलों को तोड़ने वाले) हैं, अग्नि लोगों और देवताओं के बीच मध्यस्थ हैं, वरुण प्राकृतिक व्यवस्था (ऋत) के संरक्षक हैं तथा मरुत आँधी-तूफान के मानवीकरण हैं।"
+            },
+            {
+              "q": "The Battle of the Ten Kings, in which the Bharata chief Sudas defeated a confederacy of ten kings, was fought on the banks of which river?",
+              "o": [
+                "Vipasa (Beas)",
+                "Sarasvati",
+                "Kubha",
+                "Parushni (Ravi)"
+              ],
+              "a": 3,
+              "e": "The Rig Veda places the Battle of Ten Kings on the <b>Parushni</b>, identified with the Ravi; Sudas of the Bharatas, aided by the priest Vasishtha, won.",
+              "q_hi": "दशराज्ञ युद्ध, जिसमें भरत सरदार सुदास ने दस राजाओं के संघ को पराजित किया, किस नदी के तट पर लड़ा गया था?",
+              "o_hi": [
+                "विपासा (ब्यास)",
+                "सरस्वती",
+                "कुभा",
+                "परुष्णी (रावी)"
+              ],
+              "e_hi": "ऋग्वेद के अनुसार दशराज्ञ युद्ध <b>परुष्णी</b> नदी (जिसकी पहचान रावी से की जाती है) पर हुआ; पुरोहित वसिष्ठ की सहायता से भरतों के सुदास विजयी हुए।"
+            },
+            {
+              "q": "Consider the following statements about the Later Vedic Period (1000-600 BC):\n1. The Vidatha continued as the most important assembly, exactly as in the Rig Vedic period.\n2. Later Vedic texts mention iron, called Syama or Krishna Ayas.\n3. Women continued to attend the Sabha as freely as before.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "All three",
+                "None",
+                "Only one"
+              ],
+              "a": 3,
+              "e": "Only statement 2 is correct. Statement 1 is wrong: the Vidatha <b>practically disappeared</b> in the Later Vedic period. Statement 3 is wrong: women were no longer allowed in the Sabha, which came to be dominated by nobles and Brahmins.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (उत्तर वैदिक काल, 1000-600 ई.पू. के संबंध में):\n1. विदथ ऋग्वैदिक काल की भाँति ही सबसे महत्वपूर्ण सभा बनी रही।\n2. उत्तर वैदिक ग्रंथों में लोहे का उल्लेख मिलता है, जिसे श्याम या कृष्ण अयस कहा गया है।\n3. महिलाएँ पहले की तरह ही स्वतंत्र रूप से सभा में भाग लेती रहीं।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "सभी तीन",
+                "कोई नहीं",
+                "केवल एक"
+              ],
+              "e_hi": "केवल कथन 2 सही है। कथन 1 गलत है: उत्तर वैदिक काल में विदथ <b>लगभग समाप्त</b> हो गई। कथन 3 गलत है: महिलाओं को अब सभा में प्रवेश की अनुमति नहीं थी, और सभा पर कुलीनों व ब्राह्मणों का प्रभुत्व हो गया।"
+            },
+            {
+              "q": "The Chandogya and Kena Upanishads are embedded in which of the following Vedic Samhitas?",
+              "o": [
+                "Rig Veda Samhita",
+                "Sama Veda Samhita",
+                "Yajur Veda Samhita",
+                "Atharva Veda Samhita"
+              ],
+              "a": 1,
+              "e": "These two Upanishads are embedded in the <b>Sama Veda</b> Samhita, a collection of melodies and chants. The Atharva Veda is about charms and spells; the Yajur Veda about ritual formulae.",
+              "q_hi": "छांदोग्य और केन उपनिषद् निम्नलिखित में से किस वैदिक संहिता में समाविष्ट हैं?",
+              "o_hi": [
+                "ऋग्वेद संहिता",
+                "सामवेद संहिता",
+                "यजुर्वेद संहिता",
+                "अथर्ववेद संहिता"
+              ],
+              "e_hi": "ये दोनों उपनिषद् <b>सामवेद</b> संहिता में समाविष्ट हैं, जो गीतों और मंत्रों का संग्रह है। अथर्ववेद जादू-टोने व मंत्रों से तथा यजुर्वेद यज्ञीय सूत्रों से संबंधित है।"
+            },
+            {
+              "q": "Consider the following statements about Harappan culture:\n1. Weighing was mostly done in 16 and its multiples.\n2. Harappan seals typically carried long inscriptions.\n3. The Harappan script, whose full range was discovered by 1923, has been successfully deciphered.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "All three",
+                "Only one",
+                "None"
+              ],
+              "a": 2,
+              "e": "Only statement 1 is correct. Statement 2 is wrong: unlike Mesopotamia, Harappan writings were <b>short</b>, found mainly on seals. Statement 3 is wrong: the script is pictographic and still <b>undeciphered</b>.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (हड़प्पा संस्कृति के संबंध में):\n1. तौल अधिकांशतः 16 और उसके गुणजों में की जाती थी।\n2. हड़प्पाई मुहरों पर सामान्यतः लंबे अभिलेख होते थे।\n3. हड़प्पाई लिपि, जिसका पूरा स्वरूप 1923 तक ज्ञात हो चुका था, सफलतापूर्वक पढ़ी जा चुकी है।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "सभी तीन",
+                "केवल एक",
+                "कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 1 सही है। कथन 2 गलत है: मेसोपोटामिया के विपरीत हड़प्पाई लेख <b>छोटे</b> हैं और मुख्यतः मुहरों पर मिलते हैं। कथन 3 गलत है: यह लिपि चित्रात्मक है और अब भी <b>अपठित</b> है।"
+            },
+            {
+              "q": "Consider the following statements about Rig Vedic society and economy:\n1. Gifts to priests consisted mainly of cows and women slaves, not land.\n2. Trade and cities were a prominent feature of Rig Vedic life.\n3. The fourth varna, the Sudras, was well established from the earliest hymns.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "1 only",
+                "1 and 3 only",
+                "3 only"
+              ],
+              "a": 1,
+              "e": "Only statement 1 is correct. Statement 2 is wrong: the Rig Veda does not mention trade and cities; people lived in fortified mud settlements. Statement 3 is wrong: Sudras appeared only <b>towards the end</b> of the Rig Vedic period.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (ऋग्वैदिक समाज और अर्थव्यवस्था के संबंध में):\n1. पुरोहितों को दिए जाने वाले दान में मुख्यतः गायें और दासियाँ होती थीं, भूमि नहीं।\n2. व्यापार और नगर ऋग्वैदिक जीवन की प्रमुख विशेषता थे।\n3. चौथा वर्ण, शूद्र, प्राचीनतम सूक्तों से ही सुस्थापित था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 1",
+                "केवल 1 और 3",
+                "केवल 3"
+              ],
+              "e_hi": "केवल कथन 1 सही है। कथन 2 गलत है: ऋग्वेद में व्यापार और नगरों का उल्लेख नहीं है; लोग किलेबंद मिट्टी की बस्तियों में रहते थे। कथन 3 गलत है: शूद्र ऋग्वैदिक काल के <b>अंत की ओर</b> ही प्रकट हुए।"
+            },
+            {
+              "q": "Consider the following statements about the Later Vedic Period:\n1. Iron appears in the Rig Veda under the name Syama Ayas.\n2. The use of iron in the Later Vedic period was confined to Bengal and Assam.\n3. The Satapatha Brahmana forbids kings and queens from doing manual agricultural labour.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "None of the statements given above",
+                "1 and 2 only",
+                "3 only"
+              ],
+              "a": 1,
+              "e": "None is correct. Statement 1 is wrong: in the Rig Veda <b>Ayas</b> meant copper or bronze; iron (Syama or Krishna Ayas) appears in later texts. Statement 2 is wrong: iron was used in the Doab and Upper Ganga region (e.g., Atranjikhera). Statement 3 is wrong: the Satapatha Brahmana shows the king and queen were <b>not hesitant</b> to do manual agricultural labour in ploughing rituals.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (उत्तर वैदिक काल के संबंध में):\n1. ऋग्वेद में लोहे का उल्लेख श्याम अयस के नाम से मिलता है।\n2. उत्तर वैदिक काल में लोहे का प्रयोग केवल बंगाल और असम तक सीमित था।\n3. शतपथ ब्राह्मण राजा और रानी को हाथ से कृषि-कार्य करने से मना करता है।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "ऊपर दिए गए कथनों में से कोई नहीं",
+                "केवल 1 और 2",
+                "केवल 3"
+              ],
+              "e_hi": "कोई भी कथन सही नहीं है। कथन 1 गलत है: ऋग्वेद में <b>अयस</b> का अर्थ ताँबा या काँसा था; लोहा (श्याम या कृष्ण अयस) परवर्ती ग्रंथों में आता है। कथन 2 गलत है: लोहे का प्रयोग दोआब और ऊपरी गंगा क्षेत्र (जैसे अतरंजीखेड़ा) में हुआ। कथन 3 गलत है: शतपथ ब्राह्मण में हल-संबंधी अनुष्ठानों के वर्णन से स्पष्ट है कि राजा और रानी हाथ से कृषि-कार्य करने में <b>संकोच नहीं</b> करते थे।"
+            },
+            {
+              "q": "In the Later Vedic polity, tributes and taxes were deposited with which officer?",
+              "o": [
+                "Senani",
+                "Purohit",
+                "Sangrahitri",
+                "Gramani"
+              ],
+              "a": 2,
+              "e": "Collection of taxes and tributes became common in the Later Vedic period and these were deposited with the <b>Sangrahitri</b>. The Senani was the commander and the Purohit the chief priest.",
+              "q_hi": "उत्तर वैदिक राजव्यवस्था में कर और भेंट (उपहार) किस अधिकारी के पास जमा किए जाते थे?",
+              "o_hi": [
+                "सेनानी",
+                "पुरोहित",
+                "संग्रहीता",
+                "ग्रामणी"
+              ],
+              "e_hi": "उत्तर वैदिक काल में कर और भेंट का संग्रह सामान्य हो गया था और ये <b>संग्रहीता</b> के पास जमा किए जाते थे। सेनानी सेनापति तथा पुरोहित प्रमुख पुरोहित होता था।"
+            }
+          ]
+        },
+        "title_hi": "प्राचीन भारत",
+        "desc_hi": "भूगोल एवं संसाधन, पाषाण युग, ताम्रपाषाण संस्कृतियाँ, हड़प्पा सभ्यता, ऋग्वैदिक एवं उत्तर वैदिक काल"
+      },
+      {
+        "id": "am_mahajanapadas",
+        "title": "Mahajanapadas",
+        "desc": "Mahajanapadas and rise of Magadha, Alexander's invasion and the Mauryas, Indo-Greeks, Shakas, Kushanas, Satavahanas and the Sangam age",
+        "questions": {
+          "test1": [
+            {
+              "q": "Consider the following statements about the Mahajanapadas:\n1. Kasi derived its name from the rivers Varuna and Asi.\n2. Vatsa had its capital at Kausambi on the banks of the Yamuna.\n3. Avanti had its capitals at Ujjayini (north) and Mahishmati (south).\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "1 and 3 only"
+              ],
+              "a": 2,
+              "e": "All three statements are correct. Kasi lay between the Varuna and Asi; Vatsa's capital Kausambi was on the Yamuna; Avanti had Ujjayini and Mahishmati as capitals. (Sravasti was the capital of Kosala.)",
+              "q_hi": "महाजनपदों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. काशी ने अपना नाम वरुणा और असी नदियों से प्राप्त किया।\n2. वत्स की राजधानी यमुना के तट पर स्थित कौशांबी थी।\n3. अवंति की राजधानियाँ उज्जयिनी (उत्तर) और माहिष्मती (दक्षिण) थीं।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं। काशी वरुणा और असी के मध्य स्थित था; वत्स की राजधानी कौशांबी यमुना के तट पर थी; अवंति की राजधानियाँ उज्जयिनी और माहिष्मती थीं। (श्रावस्ती कोसल की राजधानी थी।)"
+            },
+            {
+              "q": "Match List-I (Mahajanapada) with List-II (Capital) and select the correct answer using the code given below:\nList-I: A. Gandhara  B. Asmaka (Assaka)  C. Vajji  D. Malla\nList-II: 1. Vaishali  2. Taxila  3. Kusinara  4. Pratisthana (Paithan)\nWhich one of the following is correct?",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-4, B-3, C-2, D-1",
+                "A-2, B-4, C-1, D-3"
+              ],
+              "a": 3,
+              "e": "Gandhara - Taxila; Asmaka (on the Godavari) - Pratisthana/Paithan; Vajji - Vaishali; Malla - Kusinara. Hence <b>A-2, B-4, C-1, D-3</b>.",
+              "q_hi": "सूची-I (महाजनपद) का सूची-II (राजधानी) से मिलान कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I: A. गांधार  B. अश्मक (अस्सक)  C. वज्जि  D. मल्ल\nसूची-II: 1. वैशाली  2. तक्षशिला  3. कुसीनारा  4. प्रतिष्ठान (पैठण)\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-4, B-3, C-2, D-1",
+                "A-2, B-4, C-1, D-3"
+              ],
+              "e_hi": "गांधार - तक्षशिला; अश्मक (गोदावरी तट पर) - प्रतिष्ठान/पैठण; वज्जि - वैशाली; मल्ल - कुसीनारा। अतः <b>A-2, B-4, C-1, D-3</b>।"
+            },
+            {
+              "q": "Consider the following statements:\n1. Asmaka was located on the banks of the Godavari.\n2. Vaishali was the capital of the Malla confederacy.\n3. Ujjayini was one of the capitals of Avanti.\nHow many of the above statements are correct?",
+              "o": [
+                "All three",
+                "None",
+                "Only one",
+                "Only two"
+              ],
+              "a": 3,
+              "e": "Statements 1 and 3 are correct. <b>Statement 2 is wrong</b>: Vaishali was the capital of the Vajji confederacy; the Mallas had Kusinara and Pava as their capitals. Asmaka lay on the Godavari (capital Pratisthana) and Ujjayini was a capital of Avanti.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. अश्मक गोदावरी के तट पर स्थित था।\n2. वैशाली मल्ल संघ की राजधानी थी।\n3. उज्जयिनी अवंति की राजधानियों में से एक थी।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "सभी तीन",
+                "कोई नहीं",
+                "केवल एक",
+                "केवल दो"
+              ],
+              "e_hi": "कथन 1 और 3 सही हैं। <b>कथन 2 गलत है</b>: वैशाली वज्जि संघ की राजधानी थी; मल्लों की राजधानियाँ कुसीनारा और पावा थीं। अश्मक गोदावरी तट पर स्थित था (राजधानी प्रतिष्ठान) और उज्जयिनी अवंति की एक राजधानी थी।"
+            },
+            {
+              "q": "The Magadha Empire emerged from a long struggle for supremacy during the 6th to 4th centuries BC among Magadha, Kosala, Vatsa and which other Mahajanapada?",
+              "o": [
+                "Kuru",
+                "Avanti",
+                "Gandhara",
+                "Matsya"
+              ],
+              "a": 1,
+              "e": "<b>Avanti</b> (capital Ujjayini) was the fourth contender; its long rivalry with Magadha ended when Sisunaga annexed it.",
+              "q_hi": "छठी से चौथी शताब्दी ईसा पूर्व के दौरान सर्वोच्चता के लिए लंबे संघर्ष से मगध साम्राज्य का उदय हुआ, जिसमें मगध, कोसल, वत्स और कौन-सा अन्य महाजनपद शामिल था?",
+              "o_hi": [
+                "कुरु",
+                "अवंति",
+                "गांधार",
+                "मत्स्य"
+              ],
+              "e_hi": "<b>अवंति</b> (राजधानी उज्जयिनी) चौथा प्रतिद्वंद्वी था; मगध के साथ उसकी लंबी प्रतिद्वंद्विता शिशुनाग द्वारा उसे अपने साम्राज्य में मिलाने पर समाप्त हुई।"
+            },
+            {
+              "q": "Consider the following statements about Bimbisara:\n1. He married Kosaladevi, the sister of Prasenjit of Kosala.\n2. His wife Khema was a princess of Madra in the Punjab.\n3. He sent his physician Jivaka to treat Chandapradyota Mahasena of Ujjain.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1, 2 and 3",
+                "1 and 2 only",
+                "3 only",
+                "1 and 3 only"
+              ],
+              "a": 0,
+              "e": "All three statements are correct. Kosaladevi, sister of Prasenjit, brought Kasi as dowry; Khema was a princess of Madra (Punjab); and Jivaka treated Chandapradyota of Avanti. His third wife Chellana was a Lichchhavi princess.",
+              "q_hi": "बिंबिसार के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. उसने कोसल के प्रसेनजित की बहन कोसलदेवी से विवाह किया।\n2. उसकी पत्नी खेमा पंजाब के मद्र की राजकुमारी थी।\n3. उसने अपने वैद्य जीवक को उज्जैन के चंडप्रद्योत महासेन के उपचार हेतु भेजा।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 1 और 2",
+                "केवल 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं। प्रसेनजित की बहन कोसलदेवी दहेज में काशी लाईं; खेमा मद्र (पंजाब) की राजकुमारी थी; और जीवक ने अवंति के चंडप्रद्योत का उपचार किया। उसकी तीसरी पत्नी चेल्लना लिच्छवि राजकुमारी थी।"
+            },
+            {
+              "q": "Which one of the following Magadhan rulers was instrumental in convening the First Buddhist Council at Rajagriha soon after the death of Buddha?",
+              "o": [
+                "Ajatashatru",
+                "Bimbisara",
+                "Udayin",
+                "Kalasoka"
+              ],
+              "a": 0,
+              "e": "<b>Ajatashatru</b>, son of Bimbisara and a contemporary of Mahavira and Buddha, patronised the First Buddhist Council at Rajagriha. The Second Council was held at Vaishali under Kalasoka.",
+              "q_hi": "निम्नलिखित मगध शासकों में से किसने बुद्ध की मृत्यु के शीघ्र बाद राजगृह में प्रथम बौद्ध संगीति आयोजित कराने में महत्त्वपूर्ण भूमिका निभाई?",
+              "o_hi": [
+                "अजातशत्रु",
+                "बिंबिसार",
+                "उदायिन",
+                "कालाशोक"
+              ],
+              "e_hi": "<b>अजातशत्रु</b>, जो बिंबिसार का पुत्र तथा महावीर और बुद्ध का समकालीन था, ने राजगृह में प्रथम बौद्ध संगीति को संरक्षण दिया। द्वितीय संगीति कालाशोक के काल में वैशाली में हुई।"
+            },
+            {
+              "q": "Consider the following statements:\n1. Sisunaga was the founder of the Haryanka dynasty.\n2. Ajatashatru was directly succeeded by Kalasoka.\n3. Kalasoka conducted the Second Buddhist Council at Vaishali.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "Only one",
+                "All three",
+                "None"
+              ],
+              "a": 1,
+              "e": "Only statement 3 is correct. <b>Statement 1 is wrong</b>: the Haryanka dynasty was founded by Bimbisara (Sisunaga founded the Sisunaga dynasty). <b>Statement 2 is wrong</b>: Ajatashatru was succeeded by Udayin. The Second Buddhist Council under Kalasoka was held at Vaishali.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. शिशुनाग हर्यंक वंश का संस्थापक था।\n2. अजातशत्रु का प्रत्यक्ष उत्तराधिकारी कालाशोक था।\n3. कालाशोक ने वैशाली में द्वितीय बौद्ध संगीति का आयोजन किया।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 3 सही है। <b>कथन 1 गलत है</b>: हर्यंक वंश की स्थापना बिंबिसार ने की थी (शिशुनाग ने शिशुनाग वंश की स्थापना की)। <b>कथन 2 गलत है</b>: अजातशत्रु का उत्तराधिकारी उदायिन था। कालाशोक के काल में द्वितीय बौद्ध संगीति वैशाली में हुई।"
+            },
+            {
+              "q": "Consider the following statements about the Nanda dynasty of Magadha:\n1. Mahapadma Nanda is called Sarvakshatrantaka, the destroyer of all Kshatriyas.\n2. Dhana Nanda is referred to as Agrammes or Xandrames in Greek texts.\n3. Dhana Nanda was the founder of the dynasty.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "3 only",
+                "1 and 3 only",
+                "1 and 2 only"
+              ],
+              "a": 3,
+              "e": "Statements 1 and 2 are correct. <b>Statement 3 is wrong</b>: the dynasty was founded by Mahapadma Nanda; Dhana Nanda was its last ruler, overthrown by Chandragupta Maurya.",
+              "q_hi": "मगध के नंद वंश के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. महापद्म नंद को सर्वक्षत्रांतक, अर्थात सभी क्षत्रियों का संहारक कहा जाता है।\n2. यूनानी ग्रंथों में धनानंद को एग्रामेस (Agrammes) या ज़ैंड्रामेस (Xandrames) कहा गया है।\n3. धनानंद इस वंश का संस्थापक था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 3",
+                "केवल 1 और 3",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं। <b>कथन 3 गलत है</b>: इस वंश की स्थापना महापद्म नंद ने की थी; धनानंद इसका अंतिम शासक था, जिसे चंद्रगुप्त मौर्य ने अपदस्थ किया।"
+            },
+            {
+              "q": "Along with the Ganga and the Son, which river encircled Magadha on three sides and made it difficult for enemies to attack?",
+              "o": [
+                "Gandak",
+                "Yamuna",
+                "Champa",
+                "Chambal"
+              ],
+              "a": 2,
+              "e": "The Ganga, Son and <b>Champa</b> enclosed Magadha; Champa also separated it from Anga, and its addition after Bimbisara's annexation of Anga aided trade with South-East Asia, Sri Lanka and South India.",
+              "q_hi": "गंगा और सोन के साथ-साथ कौन-सी नदी मगध को तीन ओर से घेरती थी, जिससे शत्रुओं के लिए आक्रमण करना कठिन हो जाता था?",
+              "o_hi": [
+                "गंडक",
+                "यमुना",
+                "चंपा",
+                "चंबल"
+              ],
+              "e_hi": "गंगा, सोन और <b>चंपा</b> ने मगध को घेर रखा था; चंपा उसे अंग से भी अलग करती थी, और बिंबिसार द्वारा अंग के विलय के बाद इसके जुड़ने से दक्षिण-पूर्व एशिया, श्रीलंका और दक्षिण भारत के साथ व्यापार को सहायता मिली।"
+            },
+            {
+              "q": "Ahichchhatra and Kampilya were the capitals of the northern and southern regions respectively of which Mahajanapada?",
+              "o": [
+                "Kuru",
+                "Panchala",
+                "Matsya",
+                "Surasena"
+              ],
+              "a": 1,
+              "e": "<b>Panchala</b> had Ahichchhatra (northern) and Kampilya (southern) as capitals; Kannauj lay within it.",
+              "q_hi": "अहिच्छत्र और कांपिल्य किस महाजनपद के क्रमशः उत्तरी और दक्षिणी क्षेत्रों की राजधानियाँ थीं?",
+              "o_hi": [
+                "कुरु",
+                "पांचाल",
+                "मत्स्य",
+                "शूरसेन"
+              ],
+              "e_hi": "<b>पांचाल</b> की राजधानियाँ अहिच्छत्र (उत्तरी) और कांपिल्य (दक्षिणी) थीं; कन्नौज इसी के अंतर्गत था।"
+            }
+          ],
+          "test2": [
+            {
+              "q": "Consider the following statements about the factors behind the rise of Magadha:\n1. Magadhan society was dominated by the Brahmanas and had a strictly orthodox character.\n2. Availability of iron enabled Magadhan rulers to develop advanced weaponry.\n3. Magadha's agricultural prosperity was limited because it lacked fertile alluvial land and adequate rainfall.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "3 only",
+                "None of the statements given above",
+                "2 only",
+                "1 and 2 only"
+              ],
+              "a": 2,
+              "e": "<b>Only statement 2 is correct.</b> Iron-based weaponry helped Magadha. <b>Statement 1 is wrong</b>: Magadhan society was unorthodox, a mix of Aryan and non-Aryan peoples, not dominated by Brahmanas. <b>Statement 3 is wrong</b>: Magadha lay in the fertile, well-watered Ganga plains, which gave it a large agricultural surplus.",
+              "q_hi": "मगध के उत्थान के पीछे के कारकों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मगध समाज पर ब्राह्मणों का प्रभुत्व था और वह कठोर रूप से रूढ़िवादी था।\n2. लोहे की उपलब्धता से मगध के शासकों को उन्नत हथियार विकसित करने में सहायता मिली।\n3. मगध की कृषि समृद्धि सीमित थी, क्योंकि वहाँ उपजाऊ जलोढ़ भूमि और पर्याप्त वर्षा का अभाव था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं",
+                "केवल 2",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "<b>केवल कथन 2 सही है।</b> लोहे पर आधारित हथियारों से मगध को सहायता मिली। <b>कथन 1 गलत है</b>, क्योंकि मगध का समाज रूढ़िमुक्त था, जिसमें आर्य और अनार्य लोगों का मिश्रण था; उस पर ब्राह्मणों का प्रभुत्व नहीं था। <b>कथन 3 गलत है</b>, क्योंकि मगध गंगा के उपजाऊ और जल-समृद्ध मैदानों में स्थित था, जिससे उसे विशाल कृषि अधिशेष प्राप्त होता था।"
+            },
+            {
+              "q": "Which one of the following was the prince of Taxila who readily submitted to Alexander and augmented his army?",
+              "o": [
+                "Porus",
+                "Dhana Nanda",
+                "Bindusara",
+                "Ambhi"
+              ],
+              "a": 3,
+              "e": "<b>Ambhi</b>, prince of Taxila, submitted to Alexander. Porus, whose kingdom lay between the Jhelum and the Chenab, offered the strongest resistance.",
+              "q_hi": "निम्नलिखित में से कौन तक्षशिला का राजकुमार था, जिसने सिकंदर के समक्ष सहर्ष समर्पण कर दिया और उसकी सेना की शक्ति बढ़ाई?",
+              "o_hi": [
+                "पोरस",
+                "धनानंद",
+                "बिंदुसार",
+                "आंभी (Ambhi)"
+              ],
+              "e_hi": "तक्षशिला के राजकुमार <b>आंभी</b> ने सिकंदर के समक्ष समर्पण कर दिया। झेलम और चिनाब के बीच स्थित राज्य के शासक पोरस ने सबसे कड़ा प्रतिरोध किया।"
+            },
+            {
+              "q": "Match List-I with List-II:\nList-I\nA. Kharosthi script\nB. Nearchus\nC. Samaharta\nD. Sannidhata\nList-II\n1. Chief custodian of the state treasury and storehouse\n2. Admiral sent to explore the coast from the Indus mouth to the Euphrates\n3. Brought into India by Iranian scribes\n4. Highest officer in charge of assessment and collection\nWhich one of the following is correct?",
+              "o": [
+                "A-3, B-2, C-4, D-1",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-4, D-1",
+                "A-4, B-1, C-3, D-2"
+              ],
+              "a": 0,
+              "e": "Kharosthi came through Iranian scribes; Nearchus led Alexander's fleet; the samaharta handled assessment and collection while the sannidhata kept the treasury.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए:\nसूची-I\nA. खरोष्ठी लिपि\nB. नियार्कस (Nearchus)\nC. समाहर्ता\nD. सन्निधाता\nसूची-II\n1. राजकोष और भंडारगृह का मुख्य संरक्षक\n2. सिंधु के मुहाने से फरात तक तट का अन्वेषण करने हेतु भेजा गया नौसेनाध्यक्ष\n3. ईरानी लेखकों द्वारा भारत में लाई गई\n4. कर-निर्धारण और संग्रहण का सर्वोच्च अधिकारी\nनिम्नलिखित में से कौन-सा सही है?",
+              "o_hi": [
+                "A-3, B-2, C-4, D-1",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-4, D-1",
+                "A-4, B-1, C-3, D-2"
+              ],
+              "e_hi": "खरोष्ठी लिपि ईरानी लेखकों के माध्यम से आई; नियार्कस ने सिकंदर के बेड़े का नेतृत्व किया; समाहर्ता कर-निर्धारण और संग्रहण का कार्य देखता था, जबकि सन्निधाता कोषागार का संरक्षक था।"
+            },
+            {
+              "q": "Consider the following statements about Alexander's invasion of India:\n1. Porus, whose kingdom lay between the Jhelum and the Chenab, offered him the strongest resistance.\n2. Ambhi of Taxila offered him the strongest resistance and was defeated on the banks of the Jhelum.\n3. His army refused to march further east after he reached the Jhelum (Hydaspes).\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "All three",
+                "None"
+              ],
+              "a": 0,
+              "e": "<b>Only statement 1 is correct.</b> <b>Statement 2 is wrong</b>: Ambhi submitted readily to Alexander; it was Porus who resisted. <b>Statement 3 is wrong</b>: the homesick, war-weary soldiers, wary of the powerful Nandas of Magadha, refused to go beyond the Beas, not the Jhelum, forcing Alexander to retreat.",
+              "q_hi": "सिकंदर के भारत पर आक्रमण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पोरस, जिसका राज्य झेलम और चिनाब के बीच था, ने उसका सबसे कड़ा प्रतिरोध किया।\n2. तक्षशिला के आंभी ने उसका सबसे कड़ा प्रतिरोध किया और झेलम के तट पर पराजित हुआ।\n3. झेलम (हाइडेस्पीज़) पहुँचने के बाद उसकी सेना ने और आगे पूर्व की ओर बढ़ने से इनकार कर दिया।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "<b>केवल कथन 1 सही है।</b> <b>कथन 2 गलत है</b>, क्योंकि आंभी ने सिकंदर के समक्ष सहर्ष समर्पण कर दिया था; प्रतिरोध पोरस ने किया था। <b>कथन 3 गलत है</b>, क्योंकि घर लौटने को आतुर, युद्ध से थके और मगध के शक्तिशाली नंदों से आशंकित सैनिकों ने झेलम नहीं, बल्कि व्यास नदी से आगे बढ़ने से इनकार किया, जिससे सिकंदर को लौटना पड़ा।"
+            },
+            {
+              "q": "As per the treaty between Chandragupta Maurya and Seleucus Nicator, what did Seleucus receive from Chandragupta?",
+              "o": [
+                "500 horses",
+                "500 elephants",
+                "A Mauryan princess as ambassador",
+                "Control over Taxila"
+              ],
+              "a": 1,
+              "e": "Chandragupta acquired Baluchistan, eastern Afghanistan and the region west of the Indus, and in return gave Seleucus <b>500 elephants</b>.",
+              "q_hi": "चंद्रगुप्त मौर्य और सेल्यूकस निकेटर के बीच हुई संधि के अनुसार सेल्यूकस को चंद्रगुप्त से क्या प्राप्त हुआ?",
+              "o_hi": [
+                "500 घोड़े",
+                "500 हाथी",
+                "राजदूत के रूप में एक मौर्य राजकुमारी",
+                "तक्षशिला पर नियंत्रण"
+              ],
+              "e_hi": "चंद्रगुप्त ने बलूचिस्तान, पूर्वी अफगानिस्तान और सिंधु के पश्चिम का क्षेत्र प्राप्त किया तथा बदले में सेल्यूकस को <b>500 हाथी</b> दिए।"
+            },
+            {
+              "q": "Consider the following statements about Bindusara:\n1. He is referred to as Amitrochates in Greek sources.\n2. Deimachus was a Greek ambassador at his court.\n3. He ruled from 321 B.C. to 297 B.C.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "3 only",
+                "1 and 2 only"
+              ],
+              "a": 3,
+              "e": "<b>Statements 1 and 2 are correct; statement 3 is wrong.</b> Amitrochates (Amitraghata, slayer of foes) and the Greek ambassador Deimachus relate to Bindusara. He ruled 297-272 B.C.; 321-297 B.C. was Chandragupta's reign.",
+              "q_hi": "बिंदुसार के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यूनानी स्रोतों में उसका उल्लेख अमित्रोकेटीज़ (Amitrochates) के रूप में मिलता है।\n2. डाइमेकस (Deimachus) उसके दरबार में यूनानी राजदूत था।\n3. उसने 321 ई.पू. से 297 ई.पू. तक शासन किया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "केवल 3",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "<b>कथन 1 और 2 सही हैं; कथन 3 गलत है।</b> अमित्रोकेटीज़ (अमित्रघात, शत्रुओं का संहारक) और यूनानी राजदूत डाइमेकस बिंदुसार से संबंधित हैं। उसने 297-272 ई.पू. तक शासन किया; 321-297 ई.पू. चंद्रगुप्त का शासनकाल था।"
+            },
+            {
+              "q": "Consider the following statements about Ashokan inscriptions:\n1. In most of them Ashoka refers to himself by his personal name 'Ashoka' rather than as 'Devanampiya Piyadasi'.\n2. The name 'Ashoka' occurs only in the Major Rock Edicts found in Gujarat and Odisha.\n3. In the north-western part of the subcontinent they were written in Aramaic language and Kharoshthi script.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "3 only",
+                "2 and 3 only",
+                "1 and 3 only"
+              ],
+              "a": 1,
+              "e": "<b>Only statement 3 is correct.</b> <b>Statement 1 is wrong</b>: in most inscriptions Ashoka calls himself 'Devanampiya Piyadasi'. <b>Statement 2 is wrong</b>: the name 'Ashoka' occurs only in copies of Minor Rock Edict I found in Karnataka and Madhya Pradesh. Statement 3 is right: in the north-west they appeared in Aramaic language and the Kharoshthi script.",
+              "q_hi": "अशोक के अभिलेखों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अधिकांश अभिलेखों में अशोक ने 'देवानांपिय पियदसि' के बजाय अपने व्यक्तिगत नाम 'अशोक' से स्वयं का उल्लेख किया है।\n2. 'अशोक' नाम केवल गुजरात और ओडिशा में पाए गए बृहत् शिलालेखों में मिलता है।\n3. उपमहाद्वीप के उत्तर-पश्चिमी भाग में ये अभिलेख अरामाइक भाषा और खरोष्ठी लिपि में लिखे गए थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 3",
+                "केवल 2 और 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "<b>केवल कथन 3 सही है।</b> <b>कथन 1 गलत है</b>, क्योंकि अधिकांश अभिलेखों में अशोक स्वयं को 'देवानांपिय पियदसि' कहता है। <b>कथन 2 गलत है</b>, क्योंकि 'अशोक' नाम केवल कर्नाटक और मध्य प्रदेश में मिली लघु शिलालेख-I की प्रतियों में आता है। कथन 3 सही है, क्योंकि उत्तर-पश्चिम में ये अभिलेख अरामाइक भाषा और खरोष्ठी लिपि में मिले हैं।"
+            },
+            {
+              "q": "Which one of the following Greek settlements was established on the Jhelum following Alexander's campaign?",
+              "o": [
+                "Alexandria in the Kabul region",
+                "Alexandria in Sindh",
+                "Boukephala",
+                "Taxila"
+              ],
+              "a": 2,
+              "e": "<b>Boukephala</b> lay on the Jhelum. The other Alexandrias were in the Kabul region and Sindh; Taxila was an existing city whose prince Ambhi submitted.",
+              "q_hi": "सिकंदर के अभियान के बाद झेलम पर निम्नलिखित में से कौन-सी यूनानी बस्ती स्थापित की गई थी?",
+              "o_hi": [
+                "काबुल क्षेत्र में अलेक्जेंड्रिया",
+                "सिंध में अलेक्जेंड्रिया",
+                "बउकेफाला (Boukephala)",
+                "तक्षशिला"
+              ],
+              "e_hi": "<b>बउकेफाला</b> झेलम पर स्थित था। अन्य अलेक्जेंड्रिया काबुल क्षेत्र और सिंध में थे; तक्षशिला पहले से विद्यमान नगर था, जिसके राजकुमार आंभी ने समर्पण किया था।"
+            },
+            {
+              "q": "Consider the following statements about the Mauryan administration:\n1. Tosali, Suvarnagiri, Ujjain and Kaushambi were seats of provincial power, each governed by a kumara of the royal family.\n2. The samaharta was the highest officer in charge of assessment and collection.\n3. The Mauryas attached greater importance to storage and deposit than to assessment.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "2 and 3 only",
+                "1 and 3 only",
+                "2 only"
+              ],
+              "a": 3,
+              "e": "<b>Only statement 2 is correct.</b> The samaharta headed assessment and collection. <b>Statement 1 is wrong</b>: the provincial seats were Tosali, Suvarnagiri, Ujjain and Taxila, not Kaushambi. <b>Statement 3 is wrong</b>: the Mauryas gave greater importance to assessment than to storage.",
+              "q_hi": "मौर्य प्रशासन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. तोसली, सुवर्णगिरि, उज्जैन और कौशांबी प्रांतीय सत्ता के केंद्र थे, जिनमें से प्रत्येक पर राजपरिवार का एक कुमार शासन करता था।\n2. समाहर्ता कर-निर्धारण और संग्रहण का सर्वोच्च अधिकारी था।\n3. मौर्यों ने कर-निर्धारण की अपेक्षा भंडारण और संचय को अधिक महत्त्व दिया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "केवल 1 और 3",
+                "केवल 2"
+              ],
+              "e_hi": "<b>केवल कथन 2 सही है।</b> समाहर्ता कर-निर्धारण और संग्रहण का प्रमुख था। <b>कथन 1 गलत है</b>, क्योंकि प्रांतीय केंद्र तोसली, सुवर्णगिरि, उज्जैन और तक्षशिला थे, कौशांबी नहीं। <b>कथन 3 गलत है</b>, क्योंकि मौर्यों ने भंडारण की अपेक्षा कर-निर्धारण को अधिक महत्त्व दिया।"
+            },
+            {
+              "q": "Consider the following statements:\n1. After the Kalinga war, dhammaghosha was replaced by bherighosha under Ashoka.\n2. Punch-marked silver coins bearing symbols such as the peacock and crescented hill formed the imperial currency of the Mauryas.\n3. Chandragupta, with Kautilya's help, defeated Dhana Nanda in 321 B.C.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "1 and 2 only"
+              ],
+              "a": 1,
+              "e": "<b>Statements 2 and 3 are correct; statement 1 is wrong.</b> It was the reverse: after the Kalinga war, bherighosha (conquest by force) was replaced by dhammaghosha (conquest by dhamma). The punch-marked coin symbols are as stated, and Chandragupta overthrew the unpopular Dhana Nanda in 321 B.C.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. कलिंग युद्ध के बाद अशोक के शासनकाल में धम्मघोष का स्थान भेरीघोष ने ले लिया।\n2. मोर और अर्धचंद्राकार पहाड़ी जैसे प्रतीकों वाले आहत रजत सिक्के मौर्यों की शाही मुद्रा थे।\n3. चंद्रगुप्त ने कौटिल्य की सहायता से 321 ई.पू. में धनानंद को पराजित किया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "<b>कथन 2 और 3 सही हैं; कथन 1 गलत है।</b> वास्तव में इसका उल्टा हुआ: कलिंग युद्ध के बाद भेरीघोष (बल द्वारा विजय) का स्थान धम्मघोष (धम्म द्वारा विजय) ने लिया। आहत सिक्कों के प्रतीक कथनानुसार हैं और चंद्रगुप्त ने अलोकप्रिय धनानंद को 321 ई.पू. में अपदस्थ किया।"
+            }
+          ],
+          "test3": [
+            {
+              "q": "Remains of an 84-pillared hall of the Mauryan period, with polished single-piece buff sandstone pillars, have been discovered at which of the following places?",
+              "o": [
+                "Didarganj",
+                "Barabar",
+                "Kumrahar",
+                "Sarnath"
+              ],
+              "a": 2,
+              "e": "The 84-pillared hall was found at <b>Kumrahar</b> near Patna. Didarganj is known for the Yakshini statue and Barabar for the earliest rock-cut caves.",
+              "q_hi": "मौर्य काल के 84 स्तंभों वाले सभागार के अवशेष, जिनमें चमकदार पॉलिश वाले बलुआ पत्थर (बफ़ रंग) के एकाश्मक स्तंभ हैं, निम्नलिखित में से किस स्थान पर प्राप्त हुए हैं?",
+              "o_hi": [
+                "दीदारगंज",
+                "बराबर",
+                "कुम्रहार",
+                "सारनाथ"
+              ],
+              "e_hi": "84 स्तंभों वाला सभागार पटना के निकट <b>कुम्रहार</b> में मिला है। दीदारगंज यक्षिणी की मूर्ति के लिए तथा बराबर सबसे प्राचीन शैलकृत (चट्टान काटकर बनी) गुफाओं के लिए प्रसिद्ध है।"
+            },
+            {
+              "q": "Match the following works with their authors:\nList-I (Source)\nA. Mudrarakshasa\nB. Kathasaritasagara\nC. Rajatarangini\nD. Brihatkatha Manjari\nList-II (Author)\n1. Kalhana\n2. Somadeva\n3. Vishakhadatta\n4. Kshemendra\nWhich one of the following is correct?",
+              "o": [
+                "A-3, B-2, C-1, D-4",
+                "A-3, B-4, C-1, D-2",
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-3, C-4, D-1"
+              ],
+              "a": 0,
+              "e": "Mudrarakshasa is by <b>Vishakhadatta</b>, Kathasaritasagara by <b>Somadeva</b>, Rajatarangini by <b>Kalhana</b> and Brihatkatha Manjari by <b>Kshemendra</b>.",
+              "q_hi": "निम्नलिखित रचनाओं का उनके लेखकों से मिलान कीजिए:\nसूची-I (स्रोत)\nA. मुद्राराक्षस\nB. कथासरित्सागर\nC. राजतरंगिणी\nD. बृहत्कथामंजरी\nसूची-II (लेखक)\n1. कल्हण\n2. सोमदेव\n3. विशाखदत्त\n4. क्षेमेन्द्र\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-3, B-2, C-1, D-4",
+                "A-3, B-4, C-1, D-2",
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-3, C-4, D-1"
+              ],
+              "e_hi": "मुद्राराक्षस के रचयिता <b>विशाखदत्त</b>, कथासरित्सागर के <b>सोमदेव</b>, राजतरंगिणी के <b>कल्हण</b> तथा बृहत्कथामंजरी के <b>क्षेमेन्द्र</b> हैं।"
+            },
+            {
+              "q": "Consider the following statements about the Indo-Greeks:\n1. Their bilingual coins carried legends in Greek and Brahmi.\n2. The Bactrian Greeks ruled in the region north of the Oxus river, in present-day Uzbekistan.\n3. Demetrius, who invaded India around 190 BCE, had his capital at Sakala.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "None",
+                "All three"
+              ],
+              "a": 2,
+              "e": "All three statements are wrong. Statement 1: Indo-Greek bilingual coins bore Greek and <b>Kharoshthi</b> (not Brahmi) legends. Statement 2: Bactria lay <b>south</b> of the Oxus, in northern Afghanistan. Statement 3: it was <b>Menander</b> (Milinda), not Demetrius, who had his capital at Sakala (Sialkot).",
+              "q_hi": "इंडो-ग्रीक शासकों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. उनके द्विभाषी सिक्कों पर यूनानी और ब्राह्मी लिपि में लेख अंकित थे।\n2. बैक्ट्रियाई यूनानियों ने ऑक्सस नदी के उत्तर के क्षेत्र में, वर्तमान उज़्बेकिस्तान में शासन किया।\n3. डेमेट्रियस, जिसने लगभग 190 ई.पू. भारत पर आक्रमण किया, की राजधानी साकल थी।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "कोई नहीं",
+                "सभी तीन"
+              ],
+              "e_hi": "तीनों कथन गलत हैं। कथन 1: इंडो-ग्रीक द्विभाषी सिक्कों पर यूनानी और <b>खरोष्ठी</b> (ब्राह्मी नहीं) में लेख थे। कथन 2: बैक्ट्रिया ऑक्सस नदी के <b>दक्षिण</b> में, उत्तरी अफ़ग़ानिस्तान में स्थित था। कथन 3: साकल (सियालकोट) को राजधानी बनाने वाला शासक डेमेट्रियस नहीं, <b>मिनांडर</b> (मिलिंद) था।"
+            },
+            {
+              "q": "The Buddhist text Milindapanho records the philosophical questions put by the Indo-Greek king Milinda (Menander) to which monk?",
+              "o": [
+                "Ashvaghosha",
+                "Vasubandhu",
+                "Upagupta",
+                "Nagasena"
+              ],
+              "a": 3,
+              "e": "Menander is identified with Milinda, who was converted to Buddhism by <b>Nagasena</b> after being impressed by his answers.",
+              "q_hi": "बौद्ध ग्रंथ मिलिंदपन्हो में इंडो-ग्रीक राजा मिलिंद (मिनांडर) द्वारा किस भिक्षु से पूछे गए दार्शनिक प्रश्न दर्ज हैं?",
+              "o_hi": [
+                "अश्वघोष",
+                "वसुबंधु",
+                "उपगुप्त",
+                "नागसेन"
+              ],
+              "e_hi": "मिनांडर की पहचान मिलिंद से की जाती है, जो <b>नागसेन</b> के उत्तरों से प्रभावित होकर बौद्ध धर्म में दीक्षित हुआ।"
+            },
+            {
+              "q": "Consider the following statements about Rudradaman I:\n1. He undertook repairs of the Sudarsana lake in Kathiawar.\n2. He issued the first long inscription in chaste Sanskrit, whereas earlier long inscriptions were in Prakrit.\n3. He ruled over the Shaka branch based at Taxila in Punjab.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "3 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "1 and 2 only"
+              ],
+              "a": 3,
+              "e": "Statements 1 and 2 are correct. Statement 3 is wrong because Rudradaman belonged to the Shaka branch of <b>western India</b> (Sindh, Kutch, Gujarat); the Taxila branch was that of Maues.",
+              "q_hi": "रुद्रदामन प्रथम के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. उसने काठियावाड़ में सुदर्शन झील की मरम्मत करवाई।\n2. उसने शुद्ध संस्कृत में पहला लंबा अभिलेख जारी किया, जबकि इससे पहले के लंबे अभिलेख प्राकृत में थे।\n3. उसने पंजाब के तक्षशिला में स्थित शक शाखा पर शासन किया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 3",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं। कथन 3 गलत है, क्योंकि रुद्रदामन <b>पश्चिमी भारत</b> (सिंध, कच्छ, गुजरात) की शक शाखा से संबंधित था; तक्षशिला की शाखा मोअज़ (मौएस) की थी।"
+            },
+            {
+              "q": "The Takht-i-Bahi inscription dated 45 CE is associated with which ruler, during whose reign Saint Thomas is believed to have come to India?",
+              "o": [
+                "Maues",
+                "Azilises",
+                "Rajuvula",
+                "Gondophernes"
+              ],
+              "a": 3,
+              "e": "<b>Gondophernes</b> was the most famous Parthian king; the Takht-i-Bahi inscription (near Mardan, Peshawar) mentions him.",
+              "q_hi": "45 ई. का तख़्त-ए-बाही अभिलेख किस शासक से संबंधित है, जिसके शासनकाल में संत थॉमस के भारत आने की मान्यता है?",
+              "o_hi": [
+                "मोअज़ (मौएस)",
+                "एजिलिसेस",
+                "राजुवुल",
+                "गोंडोफर्नीज़"
+              ],
+              "e_hi": "<b>गोंडोफर्नीज़</b> सबसे प्रसिद्ध पार्थियन राजा था; तख़्त-ए-बाही अभिलेख (मर्दान, पेशावर के निकट) में उसका उल्लेख है।"
+            },
+            {
+              "q": "Consider the following statements about the Kushana ruler Kanishka:\n1. Purushapura (Peshawar) was one of his two capitals, the other being Mathura.\n2. The fourth Buddhist council was held during his reign at Kundalavana monastery near Srinagar under the presidentship of Ashvaghosha.\n3. His coins depict the Buddha as well as Greek and Hindu deities.\nHow many of the above statements are correct?",
+              "o": [
+                "All three",
+                "Only two",
+                "None",
+                "Only one"
+              ],
+              "a": 1,
+              "e": "Statements 1 and 3 are correct; statement 2 is wrong. The council at Kundalavana was presided over by <b>Vasumitra</b>, with Ashvaghosha as his deputy. His coins show the Buddha as well as <b>Greek and Hindu gods</b>, reflecting religious tolerance.",
+              "q_hi": "कुषाण शासक कनिष्क के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. पुरुषपुर (पेशावर) उसकी दो राजधानियों में से एक थी, दूसरी मथुरा थी।\n2. चौथी बौद्ध संगीति उसके शासनकाल में श्रीनगर के निकट कुंडलवन विहार में अश्वघोष की अध्यक्षता में हुई।\n3. उसके सिक्कों पर बुद्ध के साथ-साथ यूनानी और हिंदू देवताओं के चित्र भी अंकित हैं।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "सभी तीन",
+                "केवल दो",
+                "कोई नहीं",
+                "केवल एक"
+              ],
+              "e_hi": "कथन 1 और 3 सही हैं; कथन 2 गलत है। कुंडलवन की संगीति की अध्यक्षता <b>वसुमित्र</b> ने की थी, अश्वघोष उनके उपाध्यक्ष थे। उसके सिक्कों पर बुद्ध के साथ <b>यूनानी और हिंदू देवता</b> भी दिखते हैं, जो धार्मिक सहिष्णुता को दर्शाता है।"
+            },
+            {
+              "q": "Match the following Kushana rulers with their features:\nList-I (Ruler)\nA. Kujula Kadphises\nB. Vima Kadphises\nC. Kanishka\nD. Vasudeva\nList-II (Feature)\n1. Proclaimed himself 'Maheshvara' on coins\n2. Rabatak inscription\n3. Unified the five clans of the Yue-Chi\n4. Name and title reflect complete Indianisation\nWhich one of the following is correct?",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-3, B-1, C-2, D-4",
+                "A-3, B-2, C-1, D-4",
+                "A-4, B-1, C-2, D-3"
+              ],
+              "a": 1,
+              "e": "Kujula Kadphises <b>unified the Yue-Chi clans</b>; Vima Kadphises, a devotee of Shiva, used <b>Maheshvara</b>; Kanishka is known from the <b>Rabatak inscription</b>; Vasudeva's name ('Shaono Shao Vasudevo Koshano') shows Indianisation.",
+              "q_hi": "निम्नलिखित कुषाण शासकों का उनकी विशेषताओं से मिलान कीजिए:\nसूची-I (शासक)\nA. कुजुल कडफ़ाइसिस\nB. विम कडफ़ाइसिस\nC. कनिष्क\nD. वासुदेव\nसूची-II (विशेषता)\n1. सिक्कों पर स्वयं को 'महेश्वर' घोषित किया\n2. रबतक अभिलेख\n3. यू-ची के पाँच कबीलों को एकीकृत किया\n4. नाम और उपाधि पूर्ण भारतीयकरण को दर्शाते हैं\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-3, B-1, C-2, D-4",
+                "A-3, B-2, C-1, D-4",
+                "A-4, B-1, C-2, D-3"
+              ],
+              "e_hi": "कुजुल कडफ़ाइसिस ने <b>यू-ची कबीलों को एकीकृत</b> किया; शिव-भक्त विम कडफ़ाइसिस ने <b>महेश्वर</b> उपाधि का प्रयोग किया; कनिष्क की जानकारी <b>रबतक अभिलेख</b> से मिलती है; वासुदेव का नाम ('शाओनो शाओ वासुदेवो कोशानो') भारतीयकरण को दर्शाता है।"
+            },
+            {
+              "q": "Which one of the following correctly gives the chronological order of the Central Asian groups that established rule in north-western India after the Mauryas?",
+              "o": [
+                "Indo-Greeks - Shakas - Parthians - Kushanas",
+                "Shakas - Indo-Greeks - Parthians - Kushanas",
+                "Indo-Greeks - Parthians - Shakas - Kushanas",
+                "Indo-Greeks - Shakas - Kushanas - Parthians"
+              ],
+              "a": 0,
+              "e": "The Bactrian Greeks came first (2nd century BCE), followed by the Shakas, then the Parthians (mid 1st century CE), and finally the Kushanas, who ousted Gondophernes' successors.",
+              "q_hi": "उत्तर-पश्चिम भारत में मौर्यों के बाद शासन स्थापित करने वाले मध्य एशियाई समूहों का सही कालक्रम निम्नलिखित में से कौन-सा है?",
+              "o_hi": [
+                "इंडो-ग्रीक - शक - पार्थियन - कुषाण",
+                "शक - इंडो-ग्रीक - पार्थियन - कुषाण",
+                "इंडो-ग्रीक - पार्थियन - शक - कुषाण",
+                "इंडो-ग्रीक - शक - कुषाण - पार्थियन"
+              ],
+              "e_hi": "बैक्ट्रियाई यूनानी सबसे पहले (ई.पू. दूसरी शताब्दी) आए, उसके बाद शक, फिर पार्थियन (प्रथम शताब्दी ई. के मध्य) और अंत में कुषाण, जिन्होंने गोंडोफर्नीज़ के उत्तराधिकारियों को अपदस्थ किया।"
+            },
+            {
+              "q": "The Vikram Samvat (58 BCE) is traditionally reckoned from the victory of the king of Ujjain over which of the following?",
+              "o": [
+                "Indo-Greeks",
+                "Parthians",
+                "Shakas",
+                "Kushanas"
+              ],
+              "a": 2,
+              "e": "The king of Ujjain who took the title <b>Vikramaditya</b> is said to have thrown out the <b>Shakas</b> in 58 BCE, starting the Vikram Samvat.",
+              "q_hi": "विक्रम संवत् (58 ई.पू.) परंपरागत रूप से उज्जैन के राजा की निम्नलिखित में से किस पर विजय से गिना जाता है?",
+              "o_hi": [
+                "इंडो-ग्रीक",
+                "पार्थियन",
+                "शक",
+                "कुषाण"
+              ],
+              "e_hi": "उज्जैन के जिस राजा ने <b>विक्रमादित्य</b> की उपाधि धारण की, उसने 58 ई.पू. में <b>शकों</b> को खदेड़ा, ऐसी मान्यता है; इसी से विक्रम संवत् का आरंभ हुआ।"
+            }
+          ],
+          "test4": [
+            {
+              "q": "Consider the following statements about coinage in post-Mauryan India:\n1. The Kushanas were the first rulers in India to issue gold coins on a large scale.\n2. The Indo-Greeks had introduced gold coins in India before the Kushanas.\n3. The Satavahanas issued mostly lead coins, besides potin, copper and bronze money.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 3 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "1 and 2 only"
+              ],
+              "a": 2,
+              "e": "All three statements are correct. The <b>Indo-Greeks introduced</b> gold coins, but the <b>Kushanas</b> issued them on a large scale; the Satavahanas used gold as bullion and issued mostly lead coins, besides potin, copper and bronze.",
+              "q_hi": "मौर्योत्तर भारत में सिक्कों के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. कुषाण भारत में बड़े पैमाने पर स्वर्ण सिक्के जारी करने वाले प्रथम शासक थे।\n2. कुषाणों से पहले इंडो-ग्रीक शासकों ने भारत में स्वर्ण सिक्कों का प्रचलन आरंभ किया था।\n3. सातवाहनों ने मुख्यतः सीसे के सिक्के जारी किए, इसके अतिरिक्त पोटिन, ताँबे और काँसे की मुद्रा भी जारी की।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 3",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "तीनों कथन सही हैं। <b>इंडो-ग्रीक शासकों ने</b> स्वर्ण सिक्के आरंभ किए, किंतु <b>कुषाणों</b> ने उन्हें बड़े पैमाने पर जारी किया; सातवाहन सोने का प्रयोग धातु-पिंड (बुलियन) के रूप में करते थे और मुख्यतः सीसे के सिक्के जारी करते थे, साथ ही पोटिन, ताँबे और काँसे के भी।"
+            },
+            {
+              "q": "Match List-I with List-II:\nList-I\nA. Gandhara school\nB. Mathura school\nC. Amaravati school\nD. Karle\nList-II\n1. Sculptures made of spotted red sandstone\n2. Strong Greco-Roman (Hellenistic) influence\n3. Narrative art in the Krishna-Godavari valley depicting Jataka tales\n4. Most famous rock-cut chaitya of the western Deccan\nWhich one of the following is correct?",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-3, B-1, C-2, D-4"
+              ],
+              "a": 2,
+              "e": "Gandhara art shows Hellenistic influence; Mathura sculptures use spotted red sandstone; Amaravati art (Satavahana patronage, Krishna-Godavari valley) is narrative with Jataka scenes; Karle is the most famous chaitya.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए:\nसूची-I\nA. गांधार शैली\nB. मथुरा शैली\nC. अमरावती शैली\nD. कार्ले\nसूची-II\n1. चित्तीदार लाल बलुआ पत्थर की मूर्तियाँ\n2. प्रबल यूनानी-रोमन (हेलेनिस्टिक) प्रभाव\n3. कृष्णा-गोदावरी घाटी की कथात्मक कला, जिसमें जातक कथाओं का चित्रण है\n4. पश्चिमी दक्कन का सर्वाधिक प्रसिद्ध चट्टान-कटा चैत्य\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-3, B-1, C-2, D-4"
+              ],
+              "e_hi": "गांधार कला में हेलेनिस्टिक प्रभाव दिखता है; मथुरा की मूर्तियों में चित्तीदार लाल बलुआ पत्थर का प्रयोग हुआ; अमरावती कला (सातवाहन संरक्षण, कृष्णा-गोदावरी घाटी) कथात्मक है और उसमें जातक दृश्य हैं; कार्ले सर्वाधिक प्रसिद्ध चैत्य है।"
+            },
+            {
+              "q": "Which Satavahana ruler called himself the 'only brahmana', defeated the Shakas and claimed to have restored the four-fold varna order?",
+              "o": [
+                "Vashishthiputra Pulumayi",
+                "Gautamiputra Satakarni",
+                "Yajna Sri Satakarni",
+                "Hala"
+              ],
+              "a": 1,
+              "e": "<b>Gautamiputra Satakarni</b> (c. A.D. 106-130) made these claims. Pulumayi was his successor with capital at Paithan, Yajna Sri recovered north Konkan and Malwa, and Hala is associated with the Gathasaptasati.",
+              "q_hi": "किस सातवाहन शासक ने स्वयं को 'एकमात्र ब्राह्मण' कहा, शकों को पराजित किया और चतुर्वर्ण व्यवस्था की पुनर्स्थापना का दावा किया?",
+              "o_hi": [
+                "वासिष्ठीपुत्र पुलुमावि",
+                "गौतमीपुत्र सातकर्णि",
+                "यज्ञ श्री सातकर्णि",
+                "हाल"
+              ],
+              "e_hi": "<b>गौतमीपुत्र सातकर्णि</b> (लगभग 106-130 ई.) ने ये दावे किए। पुलुमावि उनका उत्तराधिकारी था जिसकी राजधानी पैठन थी, यज्ञ श्री ने उत्तरी कोंकण और मालवा पुनः प्राप्त किए, और हाल का संबंध गाथासप्तशती से है।"
+            },
+            {
+              "q": "Consider the following statements about Satavahana administration:\n1. Their district was called Ahara, as in Ashokan times.\n2. Rural administration was placed under the gaulmika, head of a military regiment.\n3. Among their feudatories, the raja, who had the right to strike coins, formed the highest grade.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1, 2 and 3",
+                "1 and 2 only",
+                "2 and 3 only",
+                "1 and 3 only"
+              ],
+              "a": 0,
+              "e": "All three statements are correct: Ahara districts, the gaulmika as a regimental head in rural areas, and three grades of feudatories (raja, mahabhoja, senapati) with only the raja entitled to coin.",
+              "q_hi": "सातवाहन प्रशासन के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. अशोक के समय की भाँति उनके जिले को आहार कहा जाता था।\n2. ग्रामीण प्रशासन गौल्मिक के अधीन था, जो सैन्य टुकड़ी का प्रमुख होता था।\n3. उनके सामंतों में राजा, जिसे सिक्के ढालने का अधिकार था, सर्वोच्च श्रेणी का था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं: आहार जिले, ग्रामीण क्षेत्रों में टुकड़ी-प्रमुख के रूप में गौल्मिक, तथा सामंतों की तीन श्रेणियाँ (राजा, महाभोज, सेनापति), जिनमें केवल राजा को सिक्के ढालने का अधिकार था।"
+            },
+            {
+              "q": "The Greek ambassador Heliodorus, who set up a pillar near Vidisha in Madhya Pradesh, did so in honour of which deity?",
+              "o": [
+                "Shiva",
+                "Vishnu",
+                "The Buddha",
+                "Surya"
+              ],
+              "a": 1,
+              "e": "Heliodorus became a devotee of <b>Vishnu</b> (Vaishnavism) and set up the pillar at Vidisha; the Greek ruler Menander, by contrast, became a Buddhist.",
+              "q_hi": "मध्य प्रदेश में विदिशा के निकट स्तंभ स्थापित करने वाले यूनानी राजदूत हेलियोडोरस ने ऐसा किस देवता के सम्मान में किया?",
+              "o_hi": [
+                "शिव",
+                "विष्णु",
+                "बुद्ध",
+                "सूर्य"
+              ],
+              "e_hi": "हेलियोडोरस <b>विष्णु</b> (वैष्णव धर्म) का भक्त बन गया और उसने विदिशा में स्तंभ स्थापित किया; इसके विपरीत यूनानी शासक मिनांडर बौद्ध बन गया था।"
+            },
+            {
+              "q": "Consider the following statements about the Satavahanas:\n1. They issued mostly lead coins, besides potin, copper and bronze money.\n2. Their official language was Sanskrit, written in the Kharosthi script.\n3. Rural administration was headed by the strategos, a military governor.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 only",
+                "1 only",
+                "1 and 3 only",
+                "2 and 3 only"
+              ],
+              "a": 1,
+              "e": "Only statement 1 is correct. <b>Statement 2 is wrong</b>: the official language was Prakrit, written in the Brahmi script. <b>Statement 3 is wrong</b>: rural administration was under the gaulmika, head of a military regiment; strategos were an Indo-Greek institution.",
+              "q_hi": "सातवाहनों के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. उन्होंने मुख्यतः सीसे के सिक्के जारी किए, साथ ही पोटिन, ताँबे और काँसे की मुद्रा भी।\n2. उनकी राजभाषा संस्कृत थी, जो खरोष्ठी लिपि में लिखी जाती थी।\n3. ग्रामीण प्रशासन का प्रमुख स्ट्रेटेगोस (सैन्य गवर्नर) होता था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2",
+                "केवल 1",
+                "केवल 1 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "केवल कथन 1 सही है। <b>कथन 2 गलत है</b>: राजभाषा प्राकृत थी, जो ब्राह्मी लिपि में लिखी जाती थी। <b>कथन 3 गलत है</b>: ग्रामीण प्रशासन सैन्य टुकड़ी के प्रमुख गौल्मिक के अधीन था; स्ट्रेटेगोस इंडो-ग्रीक संस्था थी।"
+            },
+            {
+              "q": "Consider the following statements about the Kushanas:\n1. They introduced military governors called strategos to rule conquered territories.\n2. They were the first rulers in India to issue silver coins on a large scale.\n3. The silk route was controlled by the Shakas rather than the Kushanas.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "None of the statements given above",
+                "3 only",
+                "1, 2 and 3"
+              ],
+              "a": 1,
+              "e": "None of the statements is correct. <b>Statement 1 is wrong</b>: strategos were introduced by the Indo-Greeks; the Kushanas used the satrap system. <b>Statement 2 is wrong</b>: the Kushanas were the first to issue <i>gold</i> coins on a large scale. <b>Statement 3 is wrong</b>: the Kushanas controlled the silk route and earned great income from tolls.",
+              "q_hi": "कुषाणों के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. उन्होंने विजित प्रदेशों के शासन के लिए स्ट्रेटेगोस नामक सैन्य गवर्नरों की व्यवस्था आरंभ की।\n2. वे भारत में बड़े पैमाने पर चाँदी के सिक्के जारी करने वाले प्रथम शासक थे।\n3. रेशम मार्ग पर कुषाणों का नहीं, बल्कि शकों का नियंत्रण था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "ऊपर दिए गए कथनों में से कोई नहीं",
+                "केवल 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कोई भी कथन सही नहीं है। <b>कथन 1 गलत है</b>: स्ट्रेटेगोस की व्यवस्था इंडो-ग्रीक शासकों ने आरंभ की; कुषाणों ने क्षत्रप प्रणाली अपनाई। <b>कथन 2 गलत है</b>: कुषाण बड़े पैमाने पर <i>स्वर्ण</i> सिक्के जारी करने वाले प्रथम शासक थे। <b>कथन 3 गलत है</b>: रेशम मार्ग पर कुषाणों का नियंत्रण था और वे चुंगी से भारी आय अर्जित करते थे।"
+            },
+            {
+              "q": "The Gathasaptasati, a collection of Prakrit verses, is attributed to which Satavahana king?",
+              "o": [
+                "Gautamiputra Satakarni",
+                "Yajna Sri Satakarni",
+                "Vashishthiputra Pulumayi",
+                "Hala"
+              ],
+              "a": 3,
+              "e": "The <b>Gathasaptasati</b> in Prakrit is attributed to the Satavahana king <b>Hala</b>.",
+              "q_hi": "प्राकृत पद्यों का संकलन गाथासप्तशती किस सातवाहन राजा से संबद्ध है?",
+              "o_hi": [
+                "गौतमीपुत्र सातकर्णि",
+                "यज्ञ श्री सातकर्णि",
+                "वासिष्ठीपुत्र पुलुमावि",
+                "हाल"
+              ],
+              "e_hi": "प्राकृत भाषा की <b>गाथासप्तशती</b> सातवाहन राजा <b>हाल</b> से संबद्ध मानी जाती है।"
+            },
+            {
+              "q": "Consider the following statements about the assimilation of foreigners in post-Mauryan India:\n1. The Shakas and Kushanas remained outside the Indian social order and were never absorbed into it.\n2. Manu described the Shakas and Parthians as Kshatriyas who had fallen from their status.\n3. The Shakas and Kushanas retained their own script and religion and remained culturally distinct.\nHow many of the above statements are correct?",
+              "o": [
+                "All three",
+                "None",
+                "Only two",
+                "Only one"
+              ],
+              "a": 3,
+              "e": "Only statement 2 is correct. <b>Statements 1 and 3 are wrong</b>: the Shakas and Kushanas were absorbed into Indian society as Kshatriyas; they had no script, language or religion of their own, adopted Indian ones and became completely Indianised.",
+              "q_hi": "मौर्योत्तर भारत में विदेशियों के समावेशन के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. शक और कुषाण भारतीय सामाजिक व्यवस्था से बाहर रहे और कभी उसमें आत्मसात नहीं हुए।\n2. मनु ने शकों और पार्थियनों को पतित क्षत्रिय बताया है।\n3. शकों और कुषाणों ने अपनी लिपि और धर्म को बनाए रखा और सांस्कृतिक रूप से भिन्न बने रहे।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "सभी तीन",
+                "कोई नहीं",
+                "केवल दो",
+                "केवल एक"
+              ],
+              "e_hi": "केवल कथन 2 सही है। <b>कथन 1 और 3 गलत हैं</b>: शक और कुषाण क्षत्रियों के रूप में भारतीय समाज में समाहित हो गए; उनकी अपनी कोई लिपि, भाषा या धर्म नहीं था, उन्होंने भारतीय लिपि, भाषा और धर्म अपना लिए और पूर्णतः भारतीय बन गए।"
+            },
+            {
+              "q": "Consider the following statements about Satavahana political history:\n1. The Satavahanas succeeded the Mauryas in the Deccan after a gap of about a hundred years.\n2. Yajna Sri Satakarni recovered north Konkan and Malwa from the Kushanas.\n3. The Shaka ruler Rudradaman I defeated the Satavahanas twice and destroyed them completely, ending their rule.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "1 and 3 only",
+                "1 only",
+                "1 and 2 only"
+              ],
+              "a": 2,
+              "e": "Only statement 1 is correct. <b>Statement 2 is wrong</b>: Yajna Sri Satakarni recovered north Konkan and Malwa from the <b>Shaka</b> rulers. <b>Statement 3 is wrong</b>: Rudradaman I defeated the Satavahanas twice but did not destroy them because of matrimonial relations.",
+              "q_hi": "सातवाहनों के राजनीतिक इतिहास के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. सातवाहन लगभग सौ वर्षों के अंतराल के बाद दक्कन में मौर्यों के उत्तराधिकारी बने।\n2. यज्ञ श्री सातकर्णि ने उत्तरी कोंकण और मालवा को कुषाणों से पुनः प्राप्त किया।\n3. शक शासक रुद्रदामन प्रथम ने सातवाहनों को दो बार पराजित किया और उन्हें पूर्णतः नष्ट करके उनका शासन समाप्त कर दिया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 1 और 3",
+                "केवल 1",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "केवल कथन 1 सही है। <b>कथन 2 गलत है</b>: यज्ञ श्री सातकर्णि ने उत्तरी कोंकण और मालवा <b>शक</b> शासकों से पुनः प्राप्त किए। <b>कथन 3 गलत है</b>: रुद्रदामन प्रथम ने सातवाहनों को दो बार पराजित किया, किंतु वैवाहिक संबंधों के कारण उन्हें नष्ट नहीं किया।"
+            }
+          ],
+          "test5": [
+            {
+              "q": "Consider the following statements about the early history of the Deep South:\n1. The Pugalur inscriptions mention four generations of Chera rulers.\n2. Megasthenes was aware of the Pandyas.\n3. The Sangam age is named after the academies of poets that were traditionally centred at Madurai.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 2 only",
+                "1, 2 and 3",
+                "2 and 3 only"
+              ],
+              "a": 3,
+              "e": "Statement 1 is wrong: the Pugalur (Arasalur) inscriptions mention <b>three</b> generations of Chera rulers. Statements 2 and 3 are correct: Megasthenes knew of the Pandyas, and the Sangam academies were centred at Madurai, the Pandya capital.",
+              "q_hi": "सुदूर दक्षिण के प्रारंभिक इतिहास के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पुगलूर अभिलेखों में चेर शासकों की चार पीढ़ियों का उल्लेख है।\n2. मेगस्थनीज़ को पांड्यों की जानकारी थी।\n3. संगम युग का नाम कवियों की उन सभाओं (संगमों) के नाम पर पड़ा है, जिनका केंद्र परंपरागत रूप से मदुरै था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 2",
+                "1, 2 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "कथन 1 गलत है: पुगलूर (अरसलूर) अभिलेखों में चेर शासकों की <b>तीन</b> पीढ़ियों का उल्लेख है। कथन 2 और 3 सही हैं: मेगस्थनीज़ को पांड्यों की जानकारी थी तथा संगम सभाओं का केंद्र पांड्य राजधानी मदुरै था।"
+            },
+            {
+              "q": "Match List-I (Land type of Sangam Tamilakam) with List-II (Chief deity):\nList-I\nA. Kurinji\nB. Mullai\nC. Marutham\nD. Neithal\nList-II\n1. Varuna\n2. Murugan\n3. Mayon\n4. Indra\nWhich one of the following is correct?",
+              "o": [
+                "A-2, B-3, C-4, D-1",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-4, B-3, C-2, D-1"
+              ],
+              "a": 0,
+              "e": "Kurinji (hilly tracts) - Murugan; Mullai (pastoral) - Mayon; Marutham (agricultural) - Indra; Neithal (coastal) - Varuna. Palai (desert) had Korravai as deity.",
+              "q_hi": "सूची-I (संगमकालीन तमिलकम की भूमि का प्रकार) का सूची-II (प्रमुख देवता) से मिलान कीजिए:\nसूची-I\nA. कुरिंजी\nB. मुल्लै\nC. मरुदम\nD. नेयदल\nसूची-II\n1. वरुण\n2. मुरुगन\n3. मायोन\n4. इंद्र\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-2, B-3, C-4, D-1",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-4, B-3, C-2, D-1"
+              ],
+              "e_hi": "कुरिंजी (पहाड़ी क्षेत्र) - मुरुगन; मुल्लै (चरागाह) - मायोन; मरुदम (कृषि क्षेत्र) - इंद्र; नेयदल (तटीय क्षेत्र) - वरुण। पालै (मरुस्थल) की देवी कोर्रवै थी।"
+            },
+            {
+              "q": "Consider the following statements:\n1. Karikalan built the Kallanai (Grand Anicut) across the river Kaveri.\n2. Senguttuvan is credited with introducing the Pattini cult, the worship of Kannagi as the ideal wife.\n3. Maduraikkanji, describing the socio-economic conditions of the Pandyas, was composed by Ilango Adigal.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "Only one",
+                "All three",
+                "None"
+              ],
+              "a": 0,
+              "e": "Statements 1 and 2 are correct (so only two). Statement 3 is wrong: Maduraikkanji was written by <b>Mangudi Maruthanar</b>; Ilango Adigal wrote the Silappadikaram.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. करिकालन ने कावेरी नदी पर कल्लनै (ग्रैंड एनिकट) का निर्माण करवाया।\n2. सेंगुट्टुवन को पत्तिनी पंथ, अर्थात आदर्श पत्नी के रूप में कण्णगी की पूजा, आरंभ करने का श्रेय दिया जाता है।\n3. पांड्यों की सामाजिक-आर्थिक स्थिति का वर्णन करने वाली मदुरैकांजी की रचना इलंगो आदिगल ने की थी।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं (अतः केवल दो)। कथन 3 गलत है: मदुरैकांजी की रचना <b>मांगुडी मरुदनार</b> ने की थी; इलंगो आदिगल ने सिलप्पदिकारम की रचना की।"
+            },
+            {
+              "q": "Which one of the following Sangam-age works is regarded as the earliest Tamil literary work and is primarily a treatise on Tamil grammar, while also giving information on the political and social conditions of the time?",
+              "o": [
+                "Thirukkural",
+                "Tolkappiyam",
+                "Silappadikaram",
+                "Manimekalai"
+              ],
+              "a": 1,
+              "e": "<b>Tolkappiyam</b> by Tolkappiyar is the earliest Tamil literary work and a grammar text. Thirukkural is an ethical treatise by Thiruvalluvar; the other two are epics.",
+              "q_hi": "संगम युग की निम्नलिखित में से कौन-सी रचना को सबसे प्राचीन तमिल साहित्यिक कृति माना जाता है और जो मुख्यतः तमिल व्याकरण का ग्रंथ है, साथ ही उस काल की राजनीतिक और सामाजिक स्थितियों की जानकारी भी देती है?",
+              "o_hi": [
+                "तिरुक्कुरल",
+                "तोल्काप्पियम",
+                "सिलप्पदिकारम",
+                "मणिमेकलै"
+              ],
+              "e_hi": "तोल्काप्पियर द्वारा रचित <b>तोल्काप्पियम</b> सबसे प्राचीन तमिल साहित्यिक कृति और व्याकरण ग्रंथ है। तिरुक्कुरल तिरुवल्लुवर की नीति-ग्रंथ है; शेष दो महाकाव्य हैं।"
+            },
+            {
+              "q": "Consider the following statements about Sangam literature:\n1. Ettutogai and Pattupattu are called Keezhkanakku and deal only with ethics and morals.\n2. Pathinenkilkanakku comprises eighteen epic poems on heroic valour.\n3. Silappadikaram was composed by Sittalai Sathanar.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "None of the statements given above",
+                "1, 2 and 3"
+              ],
+              "a": 2,
+              "e": "All three statements are wrong. (1) Ettutogai and Pattupattu are called <b>Melkanakku</b> (major works) and deal with Agam and Puram themes. (2) Pathinenkilkanakku comprises eighteen <b>minor didactic works</b> on ethics and morals, not epics. (3) Silappadikaram was composed by <b>Ilango Adigal</b>; Sittalai Sathanar wrote the Manimekalai.",
+              "q_hi": "संगम साहित्य के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. एट्टुथोगै और पत्तुप्पाट्टु को कीळकणक्कु कहा जाता है और ये केवल नीति और नैतिकता से संबंधित हैं।\n2. पथिनेनकीळकणक्कु में वीरता पर आधारित अठारह महाकाव्य सम्मिलित हैं।\n3. सिलप्पदिकारम की रचना सित्तलै सात्तनार ने की थी।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं",
+                "1, 2 और 3"
+              ],
+              "e_hi": "तीनों कथन गलत हैं। (1) एट्टुथोगै और पत्तुप्पाट्टु को <b>मेलकणक्कु</b> (प्रमुख रचनाएँ) कहा जाता है और इनमें अगम तथा पुरम विषय हैं। (2) पथिनेनकीळकणक्कु में नीति और नैतिकता पर आधारित अठारह <b>लघु उपदेशात्मक रचनाएँ</b> हैं, महाकाव्य नहीं। (3) सिलप्पदिकारम की रचना <b>इलंगो आदिगल</b> ने की; सित्तलै सात्तनार ने मणिमेकलै लिखी।"
+            },
+            {
+              "q": "Which one of the following kingdoms is NOT mentioned among the southern neighbours in the Ashokan inscriptions?",
+              "o": [
+                "Cholas",
+                "Pandyas",
+                "Satyaputras",
+                "Pallavas"
+              ],
+              "a": 3,
+              "e": "Ashokan inscriptions mention the Cholas, Pandyas, Keralaputras and Satyaputras. The <b>Pallavas</b> are not mentioned.",
+              "q_hi": "अशोक के अभिलेखों में दक्षिणी पड़ोसियों के रूप में निम्नलिखित में से किस राज्य का उल्लेख नहीं है?",
+              "o_hi": [
+                "चोल",
+                "पांड्य",
+                "सत्यपुत्र",
+                "पल्लव"
+              ],
+              "e_hi": "अशोक के अभिलेखों में चोल, पांड्य, केरलपुत्र और सत्यपुत्र का उल्लेख है। <b>पल्लवों</b> का उल्लेख नहीं है।"
+            },
+            {
+              "q": "Match List-I (Sangam kingdom) with List-II (Emblem):\nList-I\nA. Cheras\nB. Cholas\nC. Pandyas\nList-II\n1. Fish\n2. Bow\n3. Tiger\nWhich one of the following is correct?",
+              "o": [
+                "A-2, B-3, C-1",
+                "A-3, B-2, C-1",
+                "A-2, B-1, C-3",
+                "A-1, B-3, C-2"
+              ],
+              "a": 0,
+              "e": "The Cheras had the bow, the Cholas the tiger and the Pandyas the fish as emblem.",
+              "q_hi": "सूची-I (संगम राज्य) का सूची-II (प्रतीक) से मिलान कीजिए:\nसूची-I\nA. चेर\nB. चोल\nC. पांड्य\nसूची-II\n1. मछली\n2. धनुष\n3. बाघ\nनिम्नलिखित में से कौन-सा एक सही है?",
+              "o_hi": [
+                "A-2, B-3, C-1",
+                "A-3, B-2, C-1",
+                "A-2, B-1, C-3",
+                "A-1, B-3, C-2"
+              ],
+              "e_hi": "चेरों का प्रतीक धनुष, चोलों का बाघ और पांड्यों का मछली था।"
+            },
+            {
+              "q": "Which one of the following was the chief port of the Sangam Cholas, associated with their efficient navy?",
+              "o": [
+                "Muziris",
+                "Tondi",
+                "Puhar",
+                "Korkai"
+              ],
+              "a": 2,
+              "e": "<b>Puhar</b> (Kaveripattinam) was the Chola port. Muziris and Tondi were Chera ports, and Korkai was a Pandya port.",
+              "q_hi": "निम्नलिखित में से कौन-सा संगमकालीन चोलों का प्रमुख बंदरगाह था, जो उनकी कुशल नौसेना से संबद्ध था?",
+              "o_hi": [
+                "मुजिरिस",
+                "तोंडी",
+                "पुहार",
+                "कोरकै"
+              ],
+              "e_hi": "<b>पुहार</b> (कावेरीपट्टिनम) चोलों का बंदरगाह था। मुजिरिस और तोंडी चेर बंदरगाह थे तथा कोरकै पांड्य बंदरगाह था।"
+            },
+            {
+              "q": "Consider the following statements about Sangam administration:\n1. Manram was the royal court of the king.\n2. Kavalmaram was the flag-staff of the ruler.\n3. Perur denoted a big village and Sitrur a small village.\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o": [
+                "Only two",
+                "Only one",
+                "All three",
+                "None"
+              ],
+              "a": 1,
+              "e": "Only statement 3 is correct. Statement 1 is wrong: <b>Avai</b> was the royal court; Manram was the village assembly. Statement 2 is wrong: <b>Kodimaram</b> was the flag-staff, while Kavalmaram was the tutelary (protective) tree of the ruler.",
+              "q_hi": "संगम प्रशासन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मन्रम राजा का राजदरबार था।\n2. कावलमरम शासक का ध्वज-स्तंभ था।\n3. पेरूर का अर्थ बड़ा गाँव तथा सित्रूर का अर्थ छोटा गाँव था।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 3 सही है। कथन 1 गलत है: राजदरबार को <b>अवै</b> कहा जाता था; मन्रम ग्राम सभा थी। कथन 2 गलत है: <b>कोडिमरम</b> ध्वज-स्तंभ था, जबकि कावलमरम शासक का संरक्षक वृक्ष था।"
+            },
+            {
+              "q": "The decline of the three early Tamil kingdoms of the Sangam age is associated with the invasion of which of the following?",
+              "o": [
+                "Kalabhras",
+                "Pallavas",
+                "Rashtrakutas",
+                "Satavahanas"
+              ],
+              "a": 0,
+              "e": "The invasion of the <b>Kalabhras</b> led to the decline of the Cheras, Cholas and Pandyas, ending the Sangam age.",
+              "q_hi": "संगम युग के तीन प्रारंभिक तमिल राज्यों का पतन निम्नलिखित में से किसके आक्रमण से संबद्ध है?",
+              "o_hi": [
+                "कलभ्र",
+                "पल्लव",
+                "राष्ट्रकूट",
+                "सातवाहन"
+              ],
+              "e_hi": "<b>कलभ्रों</b> के आक्रमण से चेर, चोल और पांड्य राज्यों का पतन हुआ और संगम युग का अंत हुआ।"
+            }
+          ]
+        },
+        "title_hi": "महाजनपद",
+        "desc_hi": "महाजनपद एवं मगध का उदय, सिकंदर का आक्रमण एवं मौर्य, हिंद-यूनानी, शक, कुषाण, सातवाहन एवं संगम युग"
+      }
+    ]
   }
 }
