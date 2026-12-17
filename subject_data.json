@@ -134303,6 +134303,591 @@
         },
         "title_hi": "महाजनपद",
         "desc_hi": "महाजनपद एवं मगध का उदय, सिकंदर का आक्रमण एवं मौर्य, हिंद-यूनानी, शक, कुषाण, सातवाहन एवं संगम युग"
+      },
+      {
+        "id": "am_gupta_harsha",
+        "title": "Gupta and Harsha Period",
+        "desc": "Rise and decline of the Guptas, polity and administration, economy, society, religion, art and science, and the age of Harsha",
+        "questions": {
+          "test1": [
+            {
+              "q": "Consider the following statements about the origin of the Gupta dynasty:\n1. The Guptas were possibly feudatories of the Kushans in Uttar Pradesh.\n2. The original kingdom of the Guptas comprised Bengal and Odisha at the end of the third century AD.\n3. Early Gupta coins and inscriptions are largely found in Bihar.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "Only one",
+                "All three",
+                "None"
+              ],
+              "a": 1,
+              "e": "Only statement 1 is correct: the Guptas were probably Kushan feudatories in UP. <b>Statement 2 is wrong</b> because their original kingdom comprised UP and Bihar, and <b>statement 3 is wrong</b> because early Gupta coins and inscriptions are largely found in UP.",
+              "q_hi": "गुप्त वंश की उत्पत्ति के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. गुप्त संभवतः उत्तर प्रदेश में कुषाणों के सामंत थे।\n2. तीसरी शताब्दी ईसवी के अंत में गुप्तों के मूल राज्य में बंगाल और ओडिशा सम्मिलित थे।\n3. आरंभिक गुप्त सिक्के और अभिलेख मुख्यतः बिहार में पाए जाते हैं।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 1 सही है; गुप्त संभवतः उत्तर प्रदेश में कुषाणों के सामंत थे। <b>कथन 2 गलत है</b>, क्योंकि उनके मूल राज्य में उत्तर प्रदेश और बिहार सम्मिलित थे, तथा <b>कथन 3 गलत है</b>, क्योंकि आरंभिक गुप्त सिक्के और अभिलेख मुख्यतः उत्तर प्रदेश में मिलते हैं।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Ruler)\nA. Chandragupta I\nB. Samudragupta\nC. Chandragupta II\nD. Kumaragupta I\nList-II (Association)\n1. Founded Nalanda University\n2. Started the Gupta Era\n3. Adopted the title of Vikramaditya\n4. Subject of the Prayag Prashasti\nCode:",
+              "o": [
+                "A-2, B-4, C-3, D-1",
+                "A-2, B-4, C-1, D-3",
+                "A-4, B-2, C-3, D-1",
+                "A-1, B-4, C-3, D-2"
+              ],
+              "a": 0,
+              "e": "Chandragupta I started the Gupta Era (A-2); Samudragupta is the subject of Harishena's Prayag Prashasti (B-4); Chandragupta II adopted the title Vikramaditya (C-3); Kumaragupta I founded Nalanda (D-1).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:\nसूची-I (शासक)\nA. चंद्रगुप्त प्रथम\nB. समुद्रगुप्त\nC. चंद्रगुप्त द्वितीय\nD. कुमारगुप्त प्रथम\nसूची-II (संबद्धता)\n1. नालंदा विश्वविद्यालय की स्थापना की\n2. गुप्त संवत् का आरंभ किया\n3. विक्रमादित्य की उपाधि धारण की\n4. प्रयाग प्रशस्ति का विषय\nकूट:",
+              "o_hi": [
+                "A-2, B-4, C-3, D-1",
+                "A-2, B-4, C-1, D-3",
+                "A-4, B-2, C-3, D-1",
+                "A-1, B-4, C-3, D-2"
+              ],
+              "e_hi": "चंद्रगुप्त प्रथम ने गुप्त संवत् का आरंभ किया (A-2); समुद्रगुप्त हरिषेण की प्रयाग प्रशस्ति के विषय हैं (B-4); चंद्रगुप्त द्वितीय ने विक्रमादित्य की उपाधि धारण की (C-3); कुमारगुप्त प्रथम ने नालंदा की स्थापना की (D-1)।"
+            },
+            {
+              "q": "Consider the following statements about Samudragupta:\n1. His court poet Harishena composed the Prayag Prashasti, which is engraved on the same pillar at Allahabad that carries Ashoka's inscriptions.\n2. He assumed the title of Maharajadhiraja and started the Gupta Era.\n3. The Prayag Prashasti was composed by Kalidasa, a poet of his court.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "3 only",
+                "1, 2 and 3",
+                "1 only",
+                "2 and 3 only"
+              ],
+              "a": 2,
+              "e": "Only statement 1 is correct. <b>Statement 2 is wrong</b> because Chandragupta I assumed the title Maharajadhiraja and started the Gupta Era; <b>statement 3 is wrong</b> because the Prashasti was composed by Harishena.",
+              "q_hi": "समुद्रगुप्त के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. उनके दरबारी कवि हरिषेण ने प्रयाग प्रशस्ति की रचना की, जो इलाहाबाद में उसी स्तंभ पर उत्कीर्ण है जिस पर अशोक के अभिलेख हैं।\n2. उन्होंने 'महाराजाधिराज' की उपाधि धारण की और गुप्त संवत् का आरंभ किया।\n3. प्रयाग प्रशस्ति की रचना उनके दरबार के कवि कालिदास ने की थी।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 3",
+                "1, 2 और 3",
+                "केवल 1",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "केवल कथन 1 सही है। <b>कथन 2 गलत है</b>, क्योंकि 'महाराजाधिराज' की उपाधि चंद्रगुप्त प्रथम ने धारण की और गुप्त संवत् का आरंभ किया; <b>कथन 3 गलत है</b>, क्योंकि प्रशस्ति के रचयिता हरिषेण थे।"
+            },
+            {
+              "q": "Which one of the following adversely affected India's export of silk to the eastern Roman (Byzantine) empire around AD 550?",
+              "o": [
+                "Introduction of heavy taxes on Indian silk by the Byzantine rulers",
+                "Closure of the Khyber Pass by the Huna invaders",
+                "Loss of the Gujarat ports to the Kushanas",
+                "Learning of the art of growing silk by the eastern Roman empire from the Chinese"
+              ],
+              "a": 3,
+              "e": "Around AD 550 the people of the eastern Roman empire learnt the art of growing silk from the Chinese, which hurt India's export trade and contributed to the decline of long-distance trade in the Gupta period.",
+              "q_hi": "लगभग 550 ईसवी में पूर्वी रोमन (बीजान्टिन) साम्राज्य को भारत के रेशम निर्यात पर निम्नलिखित में से किस कारण से प्रतिकूल प्रभाव पड़ा?",
+              "o_hi": [
+                "बीजान्टिन शासकों द्वारा भारतीय रेशम पर भारी कर लगाया जाना",
+                "हूण आक्रमणकारियों द्वारा खैबर दर्रे को बंद कर दिया जाना",
+                "गुजरात के बंदरगाहों का कुषाणों के हाथों में चले जाना",
+                "पूर्वी रोमन साम्राज्य द्वारा चीनियों से रेशम उत्पादन की कला सीख लेना"
+              ],
+              "e_hi": "लगभग 550 ईसवी में पूर्वी रोमन साम्राज्य के लोगों ने चीनियों से रेशम उत्पादन की कला सीख ली, जिससे भारत के निर्यात व्यापार पर प्रतिकूल प्रभाव पड़ा और गुप्तकाल में दीर्घ-दूरी के व्यापार में गिरावट आई।"
+            },
+            {
+              "q": "Consider the following statements about Chandragupta II:\n1. The Chinese pilgrim Fa-hsien visited India during the reign of Samudragupta.\n2. He married his daughter Prabhavati to a Kadamba prince.\n3. He adopted the title of Vikramaditya.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "3 only",
+                "None of the statements given above",
+                "1 and 3 only"
+              ],
+              "a": 1,
+              "e": "Only statement 3 is correct. <b>Statement 1 is wrong</b> because Fa-hsien (AD 399-414) came during Chandragupta II's reign; <b>statement 2 is wrong</b> because Prabhavati was married to a Vakataka prince.",
+              "q_hi": "चंद्रगुप्त द्वितीय के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. चीनी यात्री फाह्यान ने समुद्रगुप्त के शासनकाल में भारत की यात्रा की।\n2. उन्होंने अपनी पुत्री प्रभावती का विवाह एक कदंब राजकुमार से किया।\n3. उन्होंने विक्रमादित्य की उपाधि धारण की।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "केवल कथन 3 सही है। <b>कथन 1 गलत है</b>, क्योंकि फाह्यान (399-414 ई.) चंद्रगुप्त द्वितीय के काल में आया था; <b>कथन 2 गलत है</b>, क्योंकि प्रभावती का विवाह वाकाटक राजकुमार से हुआ था।"
+            },
+            {
+              "q": "Consider the following statements about the later Gupta period:\n1. Nalanda University was founded by Skandagupta.\n2. Vishnugupta is the last known ruler of the Gupta dynasty.\n3. The invasion of the Hunas from Central Asia ultimately led to the downfall of the empire.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "1 and 2 only",
+                "1 only",
+                "1, 2 and 3"
+              ],
+              "a": 0,
+              "e": "Statements 2 and 3 are correct. <b>Statement 1 is wrong</b> because Nalanda University was founded by Kumaragupta I.",
+              "q_hi": "परवर्ती गुप्त काल के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. नालंदा विश्वविद्यालय की स्थापना स्कंदगुप्त ने की थी।\n2. विष्णुगुप्त गुप्त वंश के अंतिम ज्ञात शासक हैं।\n3. मध्य एशिया से हूणों के आक्रमण ने अंततः साम्राज्य के पतन को जन्म दिया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 1 और 2",
+                "केवल 1",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 2 और 3 सही हैं। <b>कथन 1 गलत है</b>, क्योंकि नालंदा विश्वविद्यालय की स्थापना कुमारगुप्त प्रथम ने की थी।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Term in Gupta administration)\nA. Bhukti\nB. Uparika\nC. Vishayapati\nD. Vishti\nList-II (Meaning)\n1. Forced labour\n2. Head of a district\n3. Province\n4. Governor of a province\nCode:",
+              "o": [
+                "A-4, B-3, C-2, D-1",
+                "A-3, B-4, C-1, D-2",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-4, C-2, D-1"
+              ],
+              "a": 3,
+              "e": "Bhukti was a province (A-3), its governor was the Uparika (B-4), the Vishayapati headed the Vishaya or district (C-2), and Vishti was forced labour imposed on villagers in central and western India (D-1).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:\nसूची-I (गुप्त प्रशासन का पद/शब्द)\nA. भुक्ति\nB. उपरिक\nC. विषयपति\nD. विष्टि\nसूची-II (अर्थ)\n1. बेगार (बलात् श्रम)\n2. जिले का प्रमुख\n3. प्रांत\n4. प्रांत का राज्यपाल\nकूट:",
+              "o_hi": [
+                "A-4, B-3, C-2, D-1",
+                "A-3, B-4, C-1, D-2",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-4, C-2, D-1"
+              ],
+              "e_hi": "भुक्ति प्रांत थी (A-3), उसका राज्यपाल उपरिक था (B-4), विषयपति विषय अर्थात् जिले का प्रमुख होता था (C-2), तथा विष्टि मध्य एवं पश्चिमी भारत में ग्रामवासियों पर थोपा गया बेगार था (D-1)।"
+            },
+            {
+              "q": "The first known example of the immolation of a widow after the death of her husband (AD 510) occurred in which of the following periods?",
+              "o": [
+                "Kushan period",
+                "Mauryan period",
+                "Gupta period",
+                "Pallava period"
+              ],
+              "a": 2,
+              "e": "The first example of a widow's immolation (sati) occurred during the Gupta period, in AD 510.",
+              "q_hi": "पति की मृत्यु के बाद विधवा के सती होने का प्रथम ज्ञात उदाहरण (510 ई.) निम्नलिखित में से किस काल में मिलता है?",
+              "o_hi": [
+                "कुषाण काल",
+                "मौर्य काल",
+                "गुप्त काल",
+                "पल्लव काल"
+              ],
+              "e_hi": "विधवा के सती होने का प्रथम उदाहरण गुप्तकाल में 510 ई. में मिलता है।"
+            },
+            {
+              "q": "Consider the following statements about the Gupta coinage:\n1. In gold content, the Gupta coins were purer than those of the Kushanas.\n2. The Gupta copper coins were more numerous than those of the Kushanas.\n3. After the conquest of Gujarat, the Guptas issued a large number of silver coins mainly for local exchange.\nHow many of the above statements are correct?",
+              "o": [
+                "All three",
+                "None",
+                "Only two",
+                "Only one"
+              ],
+              "a": 3,
+              "e": "Only statement 3 is correct. <b>Statement 1 is wrong</b> because Gupta gold coins were not as pure as the Kushan ones; <b>statement 2 is wrong</b> because, unlike the Kushans, the Guptas issued very few copper coins.",
+              "q_hi": "गुप्तकालीन मुद्रा-प्रणाली के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्वर्ण की मात्रा की दृष्टि से गुप्तों के सिक्के कुषाणों के सिक्कों से अधिक शुद्ध थे।\n2. गुप्तों के ताँबे के सिक्के कुषाणों के ताँबे के सिक्कों से संख्या में अधिक थे।\n3. गुजरात की विजय के बाद गुप्तों ने मुख्यतः स्थानीय विनिमय के लिए बड़ी संख्या में चाँदी के सिक्के जारी किए।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "सभी तीन",
+                "कोई नहीं",
+                "केवल दो",
+                "केवल एक"
+              ],
+              "e_hi": "केवल कथन 3 सही है। <b>कथन 1 गलत है</b>, क्योंकि गुप्तों के स्वर्ण सिक्के कुषाणों के सिक्कों जितने शुद्ध नहीं थे; <b>कथन 2 गलत है</b>, क्योंकि कुषाणों के विपरीत गुप्तों के ताँबे के सिक्के बहुत कम थे।"
+            },
+            {
+              "q": "Which one of the following was a striking development resulting from the land grants made to priests and brahmanas in the Gupta period?",
+              "o": [
+                "Emergence of priestly landlords at the cost of local peasants, especially in eastern and central Madhya Pradesh",
+                "Decline in the number of brahmanas in the villages of central India",
+                "Increase in the taxes on trade and commerce collected by the emperor",
+                "Abolition of forced labour in central and western India"
+              ],
+              "a": 0,
+              "e": "Land grants brought virgin areas under cultivation but also created priestly landlords imposed from above on local tribal peasants, who were reduced to a lower status. Trade taxes decreased, land taxes increased and forced labour (vishti) existed.",
+              "q_hi": "गुप्तकाल में पुरोहितों और ब्राह्मणों को दिए गए भूमि अनुदानों का निम्नलिखित में से कौन-सा एक उल्लेखनीय परिणाम था?",
+              "o_hi": [
+                "विशेषकर पूर्वी एवं मध्य मध्य प्रदेश में स्थानीय किसानों की कीमत पर पुरोहित भूस्वामियों का उदय",
+                "मध्य भारत के गाँवों में ब्राह्मणों की संख्या में कमी",
+                "सम्राट द्वारा वसूले जाने वाले व्यापार एवं वाणिज्य करों में वृद्धि",
+                "मध्य एवं पश्चिमी भारत में बेगार का उन्मूलन"
+              ],
+              "e_hi": "भूमि अनुदानों से अछूते क्षेत्र कृषि के अंतर्गत आए, किंतु साथ ही ऊपर से थोपे गए पुरोहित भूस्वामियों का उदय हुआ, जिससे स्थानीय आदिवासी किसानों की स्थिति निम्न हो गई। व्यापार पर कर घटे, भूमि कर बढ़े और विष्टि (बेगार) प्रचलित थी।"
+            }
+          ],
+          "test2": [
+            {
+              "q": "Consider the following statements about religion in the Gupta period:\n1. Buddhism became more important than it had been in the days of Ashoka and Kanishka.\n2. Bhagavatism, centred on the worship of Shiva, originated during the Gupta period.\n3. The Gupta kings followed a policy of intolerance towards other religious sects.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "None of the statements given above"
+              ],
+              "a": 3,
+              "e": "All three are wrong. Buddhism ceased to be as important as under Ashoka and Kanishka; Bhagavatism originated in post-Maurya times and centred on <b>Vishnu</b>; Gupta kings followed a policy of <b>tolerance</b>.",
+              "q_hi": "गुप्त काल में धर्म के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. बौद्ध धर्म का महत्त्व अशोक और कनिष्क के समय की तुलना में अधिक हो गया था।\n2. शिव की पूजा पर केंद्रित भागवत धर्म का उदय गुप्त काल में हुआ।\n3. गुप्त शासकों ने अन्य धार्मिक संप्रदायों के प्रति असहिष्णुता की नीति अपनाई।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "तीनों कथन गलत हैं। गुप्त काल में बौद्ध धर्म का महत्त्व अशोक और कनिष्क के समय जैसा नहीं रहा; भागवत धर्म का उदय मौर्योत्तर काल में हुआ और वह <b>विष्णु</b> की पूजा पर केंद्रित था; गुप्त शासकों की नीति <b>सहिष्णुता</b> की थी।"
+            },
+            {
+              "q": "The Matharas, also known as Pitribhaktas, who dominated the area between the Mahanadi and the Krishna at the peak of their power, ruled in which region?",
+              "o": [
+                "Orissa",
+                "Bengal",
+                "Kamarupa (Assam)",
+                "Kosala in Chhattisgarh only"
+              ],
+              "a": 0,
+              "e": "The Matharas (Pitribhaktas) were the most important of the states formed in <b>Orissa</b> from the second half of the 4th century to the 6th century.",
+              "q_hi": "मठर (माठर), जिन्हें पितृभक्त भी कहा जाता था और जिन्होंने अपने चरमोत्कर्ष पर महानदी और कृष्णा के बीच के क्षेत्र पर प्रभुत्व स्थापित किया, किस क्षेत्र के शासक थे?",
+              "o_hi": [
+                "ओडिशा",
+                "बंगाल",
+                "कामरूप (असम)",
+                "केवल छत्तीसगढ़ का कोसल"
+              ],
+              "e_hi": "मठर (पितृभक्त) चौथी शताब्दी के उत्तरार्ध से छठी शताब्दी के बीच <b>ओडिशा</b> में गठित राज्यों में सबसे महत्त्वपूर्ण थे।"
+            },
+            {
+              "q": "Consider the following statements about art and architecture in the Gupta period:\n1. The period was rich in architecture, with a large number of stone temples.\n2. The Ajanta paintings are regarded as the finest specimens of Buddhist art of the period.\n3. The earliest structure at the Nalanda Buddhist university, set up in the fifth century, was made of stone.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 3 only",
+                "2 only",
+                "1, 2 and 3"
+              ],
+              "a": 2,
+              "e": "Only statement 2 is correct. The Gupta period was <b>poor</b> in architecture (a few brick temples and one stone temple), and the earliest structure at Nalanda was made of <b>brick</b>.",
+              "q_hi": "गुप्त काल की कला एवं स्थापत्य के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह काल स्थापत्य की दृष्टि से समृद्ध था, जिसमें बड़ी संख्या में पत्थर के मंदिर बने।\n2. अजंता के चित्र इस काल की बौद्ध कला के सर्वोत्कृष्ट नमूने माने जाते हैं।\n3. पाँचवीं शताब्दी में स्थापित नालंदा बौद्ध विश्वविद्यालय की सबसे प्राचीन संरचना पत्थर की बनी थी।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 3",
+                "केवल 2",
+                "1, 2 और 3"
+              ],
+              "e_hi": "केवल कथन 2 सही है। गुप्त काल स्थापत्य की दृष्टि से <b>निर्धन</b> था (कुछ ईंट के मंदिर और एक पत्थर का मंदिर), और नालंदा की सबसे प्राचीन संरचना <b>ईंट</b> की बनी थी।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Work)\nA. Aryabhatiya\nB. Amarakosha\nC. Abhijnanashakuntalam\nD. Mrichchhakatika\nList-II (Author)\n1. Kalidasa\n2. Aryabhata\n3. Amarasimha\n4. Shudraka",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-4, B-3, C-1, D-2"
+              ],
+              "a": 1,
+              "e": "Aryabhatiya was written by Aryabhata, Amarakosha was compiled by Amarasimha, Abhijnanashakuntalam by Kalidasa, and Mrichchhakatika (the Little Clay Cart) was a refashioning by Shudraka.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (रचना)\nA. आर्यभटीय\nB. अमरकोश\nC. अभिज्ञानशाकुंतलम्\nD. मृच्छकटिक\nसूची-II (रचयिता)\n1. कालिदास\n2. आर्यभट\n3. अमरसिंह\n4. शूद्रक",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-4, B-3, C-1, D-2"
+              ],
+              "e_hi": "आर्यभटीय की रचना आर्यभट ने की, अमरकोश का संकलन अमरसिंह ने किया, अभिज्ञानशाकुंतलम् कालिदास की रचना है, और मृच्छकटिक (लिटिल क्ले कार्ट) को शूद्रक ने पुनर्रचित किया।"
+            },
+            {
+              "q": "Consider the following statements about literature in the Gupta period:\n1. The drama Daridracharudatta, attributed to Bhasa, was later refashioned as Mrichchhakatika by Shudraka.\n2. The Amarakosha was compiled by Aryabhata.\n3. The Ramayana and the Mahabharata were almost completed by the fourth century AD.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 3 only",
+                "2 only",
+                "1 and 2 only",
+                "2 and 3 only"
+              ],
+              "a": 0,
+              "e": "Statements 1 and 3 are correct. Statement 2 is wrong: the Amarakosha was compiled by <b>Amarasimha</b>, while Aryabhata wrote the Aryabhatiya.",
+              "q_hi": "गुप्त काल के साहित्य के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. भास को श्रेय दिया जाने वाला नाटक दरिद्रचारुदत्त बाद में शूद्रक द्वारा मृच्छकटिक के रूप में पुनर्रचित किया गया।\n2. अमरकोश का संकलन आर्यभट ने किया।\n3. रामायण और महाभारत चौथी शताब्दी ईस्वी तक लगभग पूर्ण हो चुके थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 3",
+                "केवल 2",
+                "केवल 1 और 2",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "कथन 1 और 3 सही हैं। कथन 2 गलत है: अमरकोश का संकलन <b>अमरसिंह</b> ने किया था, जबकि आर्यभट ने आर्यभटीय की रचना की।"
+            },
+            {
+              "q": "The title 'varman', adopted by the Kamarupa kings, which was given to the kshatriyas by Manu, means:",
+              "o": [
+                "Protector of the people",
+                "Armour",
+                "Lord of the earth",
+                "Conqueror of enemies"
+              ],
+              "a": 1,
+              "e": "The title <b>varman</b> means armour and symbolises a warrior. It was used not only in northern, central and western India but also in Bengal, Orissa, Andhra, Karnataka and Tamil Nadu.",
+              "q_hi": "कामरूप के राजाओं द्वारा अपनाई गई 'वर्मन' उपाधि, जो मनु द्वारा क्षत्रियों को दी गई थी, का अर्थ है:",
+              "o_hi": [
+                "प्रजा का रक्षक",
+                "कवच",
+                "पृथ्वी का स्वामी",
+                "शत्रुओं का विजेता"
+              ],
+              "e_hi": "<b>वर्मन</b> उपाधि का अर्थ कवच है और यह योद्धा का प्रतीक है। इसका प्रयोग उत्तरी, मध्य और पश्चिमी भारत के साथ-साथ बंगाल, ओडिशा, आंध्र, कर्नाटक और तमिलनाडु में भी होता था।"
+            },
+            {
+              "q": "Consider the following statements about science and technology in the Gupta period:\n1. Aryabhata of Pataliputra wrote the Aryabhatiya in the fifth century.\n2. The title of the astronomical work Romaka Siddhanta indicates that it was influenced by Greek and Roman ideas.\n3. The iron pillar at Mehrauli in Delhi, made in the fourth century AD, has not gathered rust over fifteen centuries.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "All three",
+                "Only two",
+                "None"
+              ],
+              "a": 1,
+              "e": "All three statements are correct: Aryabhata wrote the Aryabhatiya, the Romaka Siddhanta shows Greek-Roman influence, and the rust-free Mehrauli iron pillar testifies to the metallurgical skill of the craftsmen.",
+              "q_hi": "गुप्त काल में विज्ञान एवं प्रौद्योगिकी के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. पाटलिपुत्र के आर्यभट ने पाँचवीं शताब्दी में आर्यभटीय की रचना की।\n2. खगोलशास्त्रीय ग्रंथ रोमक सिद्धांत का नाम संकेत करता है कि वह यूनानी और रोमन विचारों से प्रभावित था।\n3. दिल्ली के मेहरौली का लौह स्तंभ, जो चौथी शताब्दी ईस्वी में बना था, पंद्रह शताब्दियों में भी जंग से मुक्त रहा।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "सभी तीन",
+                "केवल दो",
+                "कोई नहीं"
+              ],
+              "e_hi": "तीनों कथन सही हैं: आर्यभट ने आर्यभटीय लिखा, रोमक सिद्धांत यूनानी-रोमन प्रभाव दर्शाता है, और जंगरहित मेहरौली लौह स्तंभ शिल्पकारों के धातुकर्म-कौशल का प्रमाण है।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I\nA. Shashanka\nB. Bhaskaravarman\nC. Dandabhukti\nD. Samudragupta\nList-II\n1. Ruler of Kamarupa who met Hiuen Tsang\n2. Ruler of independent Gauda, adversary of Harsha\n3. Fiscal and administrative unit on the Bengal-Orissa border\n4. Conquered Kosala and Mahakantara",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-1, C-2, D-4",
+                "A-2, B-1, C-3, D-4"
+              ],
+              "a": 3,
+              "e": "Shashanka ruled Gauda as an independent state; Bhaskaravarman headed Kamarupa, visited by Hiuen Tsang; Dandabhukti was a fiscal-administrative unit on the Bengal-Orissa border; Samudragupta conquered Kosala and Mahakantara.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I\nA. शशांक\nB. भास्करवर्मन\nC. दंडभुक्ति\nD. समुद्रगुप्त\nसूची-II\n1. ह्वेनसांग से मिलने वाला कामरूप का शासक\n2. स्वतंत्र गौड़ का शासक, हर्ष का शत्रु\n3. बंगाल-ओडिशा सीमा पर राजकोषीय एवं प्रशासनिक इकाई\n4. कोसल और महाकांतार को जीतने वाला",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-1, C-2, D-4",
+                "A-2, B-1, C-3, D-4"
+              ],
+              "e_hi": "शशांक ने स्वतंत्र राज्य गौड़ पर शासन किया; भास्करवर्मन कामरूप के शासक थे, जहाँ ह्वेनसांग आया; दंडभुक्ति बंगाल-ओडिशा सीमा पर राजकोषीय-प्रशासनिक इकाई थी; समुद्रगुप्त ने कोसल और महाकांतार को जीता।"
+            },
+            {
+              "q": "Consider the following statements about eastern India during the Gupta and post-Gupta period:\n1. Kosala and Mahakantara were conquered by Ashoka in the fourth century.\n2. Under the Matharas, in the mid-fifth century, people began the practice of dividing the year into twelve lunar months.\n3. Gauda functioned as an independent state ruled by Shashanka by about AD 600.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 2 only",
+                "1 and 3 only",
+                "2 and 3 only"
+              ],
+              "a": 3,
+              "e": "Statements 2 and 3 are correct. Statement 1 is wrong: Kosala and Mahakantara were conquered by <b>Samudragupta</b> in the fourth century, not by Ashoka.",
+              "q_hi": "गुप्त एवं गुप्तोत्तर काल में पूर्वी भारत के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कोसल और महाकांतार को चौथी शताब्दी में अशोक ने जीता था।\n2. मठरों के काल में, पाँचवीं शताब्दी के मध्य में, वर्ष को बारह चंद्र मासों में बाँटने की प्रथा शुरू हुई।\n3. लगभग 600 ई. तक गौड़ शशांक द्वारा शासित एक स्वतंत्र राज्य के रूप में कार्य कर रहा था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 2",
+                "केवल 1 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "कथन 2 और 3 सही हैं। कथन 1 गलत है: कोसल और महाकांतार को चौथी शताब्दी में <b>समुद्रगुप्त</b> ने जीता था, अशोक ने नहीं।"
+            },
+            {
+              "q": "Which one of the following is correct regarding the Gupta-period development of religion and temples?",
+              "o": [
+                "Idol worship in temples became a common feature of Hinduism from the Gupta period onwards",
+                "Temple worship was entirely absent until the Gupta period",
+                "Mahayana Buddhism overshadowed Bhagavatism by Gupta times",
+                "Nalanda became a centre of Brahmanical Vedic learning only"
+              ],
+              "a": 0,
+              "e": "From the Gupta period onwards idol worship in temples became common in Hinduism. Bhagavatism had <b>overshadowed Mahayana Buddhism</b> by Gupta times, and Nalanda became a centre of <b>Buddhist</b> education.",
+              "q_hi": "गुप्त काल में धर्म और मंदिरों के विकास के संबंध में निम्नलिखित में से कौन-सा सही है?",
+              "o_hi": [
+                "गुप्त काल से हिंदू धर्म में मंदिरों में मूर्ति-पूजा एक सामान्य विशेषता बन गई",
+                "गुप्त काल तक मंदिर-पूजा पूर्णतः अनुपस्थित थी",
+                "गुप्त काल तक महायान बौद्ध धर्म ने भागवत धर्म को पीछे छोड़ दिया था",
+                "नालंदा केवल ब्राह्मणीय वैदिक शिक्षा का केंद्र बना"
+              ],
+              "e_hi": "गुप्त काल से हिंदू धर्म में मंदिरों में मूर्ति-पूजा सामान्य हो गई। गुप्त काल तक <b>भागवत धर्म ने महायान बौद्ध धर्म</b> को पीछे छोड़ दिया था, और नालंदा <b>बौद्ध</b> शिक्षा का केंद्र बना।"
+            }
+          ],
+          "test3": [
+            {
+              "q": "Consider the following statements about Harshavardhana and the sources of his reign:\n1. Harsha belonged to a ruling dynasty based at Thanesar in present-day Haryana.\n2. Harsha made Kanauj his seat of power and extended his authority in all directions from there.\n3. The early history of Harsha's reign is reconstructed from the Harshacharita written by his court poet Banabhatta.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "1 and 3 only",
+                "1, 2 and 3",
+                "2 and 3 only"
+              ],
+              "a": 2,
+              "e": "All three statements are correct: Harsha (AD 606-47) rose from Thanesar, made Kanauj his seat of power, and Banabhatta's <b>Harshacharita</b> is the main source for his early reign.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (हर्षवर्धन और उनके शासनकाल के स्रोतों):\n1. हर्ष वर्तमान हरियाणा के थानेसर में स्थित एक शासक वंश से संबंधित था।\n2. हर्ष ने कन्नौज को अपनी सत्ता का केंद्र बनाया और वहाँ से सभी दिशाओं में अपना अधिकार बढ़ाया।\n3. हर्ष के शासनकाल का आरंभिक इतिहास उसके दरबारी कवि बाणभट्ट द्वारा रचित हर्षचरित के आधार पर पुनर्निर्मित किया जाता है।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 1 और 3",
+                "1, 2 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं: हर्ष (606-47 ई.) थानेसर से उभरा, उसने कन्नौज को अपनी सत्ता का केंद्र बनाया तथा उसके आरंभिक शासनकाल का मुख्य स्रोत बाणभट्ट का <b>हर्षचरित</b> है।"
+            },
+            {
+              "q": "Which one of the following best describes the administration of Harsha's empire?",
+              "o": [
+                "Feudal and decentralised, with feudatories supplying soldiers and horses to the imperial army",
+                "Highly centralised, with a large standing bureaucracy paid entirely in cash",
+                "Republican, with power vested in popular assemblies of the provinces",
+                "Uniform, with provincial governors appointed directly by the king in every region"
+              ],
+              "a": 0,
+              "e": "Harsha governed on Gupta lines, but his administration had become <b>feudal and decentralised</b>; every feudatory contributed his quota of foot soldiers and horses to the imperial army.",
+              "q_hi": "हर्ष के साम्राज्य के प्रशासन का सबसे उपयुक्त वर्णन निम्नलिखित में से कौन-सा है?",
+              "o_hi": [
+                "सामंती और विकेंद्रीकृत, जिसमें सामंत शाही सेना को सैनिक और घोड़े उपलब्ध कराते थे",
+                "अत्यधिक केंद्रीकृत, जिसमें पूर्णतः नकद वेतन पाने वाली विशाल स्थायी नौकरशाही थी",
+                "गणतंत्रात्मक, जिसमें सत्ता प्रांतों की लोकप्रिय सभाओं में निहित थी",
+                "एकसमान, जिसमें प्रत्येक क्षेत्र में राजा द्वारा सीधे नियुक्त प्रांतीय राज्यपाल थे"
+              ],
+              "e_hi": "हर्ष ने गुप्तों की तर्ज़ पर शासन किया, किंतु उसका प्रशासन <b>सामंती और विकेंद्रीकृत</b> हो चुका था; प्रत्येक सामंत साम्राज्य की सेना के लिए अपने हिस्से के पैदल सैनिक और घोड़े देता था।"
+            },
+            {
+              "q": "Consider the following statements about the administration of Harsha:\n1. Every feudatory contributed his quota of foot soldiers and horses to the imperial army.\n2. According to Hiuan Tsang, Harsha's revenues were divided into four parts, one of which was earmarked for religious purposes.\n3. Harsha issued a very large number of coins, reflecting the abundance of cash payments to his officers.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "3 only",
+                "1 and 2 only",
+                "1 and 3 only",
+                "2 and 3 only"
+              ],
+              "a": 1,
+              "e": "Statements 1 and 2 are correct. Statement 3 is wrong: officers were rewarded with land grants, which explains why <b>few coins</b> were issued by Harsha.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (हर्ष के प्रशासन):\n1. प्रत्येक सामंत शाही सेना में अपने हिस्से के पैदल सैनिक और घोड़े देता था।\n2. ह्वेनसांग के अनुसार, हर्ष की आय चार भागों में विभाजित थी, जिनमें से एक भाग धार्मिक कार्यों के लिए निर्धारित था।\n3. हर्ष ने बहुत बड़ी संख्या में सिक्के जारी किए, जो उसके अधिकारियों को नकद भुगतान की प्रचुरता को दर्शाते हैं।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 3",
+                "केवल 1 और 2",
+                "केवल 1 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं। कथन 3 गलत है: अधिकारियों को भूमि अनुदान से पुरस्कृत किया जाता था, इसी कारण हर्ष द्वारा <b>बहुत कम सिक्के</b> जारी किए गए।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Person)\nA. Banabhatta\nB. Hiuan Tsang\nC. Pulakeshin II\nD. Harsha\nList-II\n1. Chalukya king who stopped Harsha's southward march at the Narmada\n2. Chinese pilgrim who stayed in India for about fifteen years\n3. Court poet who wrote the Harshacharita\n4. Author of the play Ratnavali\nCode:",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-4, B-3, C-2, D-1",
+                "A-3, B-2, C-1, D-4"
+              ],
+              "a": 3,
+              "e": "Banabhatta wrote the Harshacharita (A-3); Hiuan Tsang was the Chinese pilgrim (B-2); Pulakeshin II of the Chalukyas checked Harsha at the Narmada (C-1); Harsha authored Ratnavali (D-4).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:\nसूची-I (व्यक्ति)\nA. बाणभट्ट\nB. ह्वेनसांग\nC. पुलकेशिन द्वितीय\nD. हर्ष\nसूची-II\n1. चालुक्य राजा, जिसने नर्मदा पर हर्ष के दक्षिणी अभियान को रोका\n2. चीनी तीर्थयात्री, जो लगभग पंद्रह वर्ष भारत में रहा\n3. दरबारी कवि, जिसने हर्षचरित की रचना की\n4. नाटक रत्नावली का रचयिता\nकूट:",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-4, B-3, C-2, D-1",
+                "A-3, B-2, C-1, D-4"
+              ],
+              "e_hi": "बाणभट्ट ने हर्षचरित लिखा (A-3); ह्वेनसांग चीनी तीर्थयात्री था (B-2); चालुक्य शासक पुलकेशिन द्वितीय ने नर्मदा पर हर्ष को रोका (C-1); हर्ष ने रत्नावली की रचना की (D-4)।"
+            },
+            {
+              "q": "Consider the following statements about the religious outlook and works of Harsha:\n1. Harsha was a devout Buddhist from the beginning of his reign and never showed any inclination towards Shaivism.\n2. The grand assembly at Kanauj was convened to publicise the doctrines of Hinayana Buddhism.\n3. Harsha is remembered as the author of three plays: Priyadarshika, Ratnavali and Nagananda.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "3 only",
+                "1 only",
+                "2 only",
+                "1 and 3 only"
+              ],
+              "a": 0,
+              "e": "Only statement 3 is correct. Harsha was a <b>Shaiva in his early years</b> and became a Buddhist patron later, and the Kanauj assembly publicised <b>Mahayana</b> doctrines.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (हर्ष की धार्मिक दृष्टि और रचनाओं):\n1. हर्ष अपने शासन के आरंभ से ही एक निष्ठावान बौद्ध था और उसने शैव मत के प्रति कभी कोई झुकाव नहीं दिखाया।\n2. कन्नौज में भव्य सभा का आयोजन हीनयान बौद्ध धर्म के सिद्धांतों का प्रचार करने के लिए किया गया था।\n3. हर्ष तीन नाटकों के रचयिता के रूप में याद किया जाता है: प्रियदर्शिका, रत्नावली और नागानंद।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 3",
+                "केवल 1",
+                "केवल 2",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "केवल कथन 3 सही है। हर्ष आरंभिक वर्षों में <b>शैव</b> था और बाद में बौद्ध धर्म का संरक्षक बना; कन्नौज की सभा में <b>महायान</b> के सिद्धांतों का प्रचार किया गया।"
+            },
+            {
+              "q": "Which one of the following is NOT a play attributed to Harshavardhana?",
+              "o": [
+                "Priyadarshika",
+                "Ratnavali",
+                "Mrichchhakatika",
+                "Nagananda"
+              ],
+              "a": 2,
+              "e": "Harsha authored Priyadarshika, Ratnavali and Nagananda. <b>Mrichchhakatika</b> is attributed to Shudraka.",
+              "q_hi": "निम्नलिखित में से कौन-सा नाटक हर्षवर्धन द्वारा रचित नहीं माना जाता?",
+              "o_hi": [
+                "प्रियदर्शिका",
+                "रत्नावली",
+                "मृच्छकटिक",
+                "नागानंद"
+              ],
+              "e_hi": "हर्ष ने प्रियदर्शिका, रत्नावली और नागानंद की रचना की। <b>मृच्छकटिक</b> शूद्रक की रचना मानी जाती है।"
+            },
+            {
+              "q": "Consider the following statements about Harsha and his contemporaries:\n1. Harsha's southward march was stopped on the banks of the Tapti by the Chalukya king Pulakeshin II.\n2. Pulakeshin II ruled over parts of Karnataka and Maharashtra from his capital at Kanchi.\n3. The Chinese pilgrim Hiuan Tsang visited India in the sixth century and stayed for about fifteen years.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "All three",
+                "None"
+              ],
+              "a": 3,
+              "e": "None is correct. Harsha was stopped at the <b>Narmada</b>, Pulakeshin's capital was <b>Badami</b>, and Hiuan Tsang visited in the <b>seventh century</b>.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (हर्ष और उसके समकालीनों):\n1. हर्ष के दक्षिणी अभियान को चालुक्य राजा पुलकेशिन द्वितीय ने ताप्ती नदी के तट पर रोक दिया।\n2. पुलकेशिन द्वितीय ने अपनी राजधानी कांची से कर्नाटक और महाराष्ट्र के कुछ भागों पर शासन किया।\n3. चीनी तीर्थयात्री ह्वेनसांग छठी शताब्दी में भारत आया और लगभग पंद्रह वर्ष यहाँ रहा।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "कोई भी सही नहीं है। हर्ष को <b>नर्मदा</b> पर रोका गया, पुलकेशिन की राजधानी <b>बादामी</b> थी और ह्वेनसांग <b>सातवीं शताब्दी</b> में आया था।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Place)\nA. Thanesar\nB. Kanauj\nC. Badami\nD. Prayag\nList-II\n1. Capital of the Chalukya king Pulakeshin II\n2. Original seat of the ruling dynasty of Harsha, in present-day Haryana\n3. Venue of the grand assembly to publicise Mahayana doctrines\n4. Venue of a later assembly held under Harsha\nCode:",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-4, C-1, D-2"
+              ],
+              "a": 1,
+              "e": "Thanesar in Haryana was the original seat of Harsha's dynasty (A-2); the grand Mahayana assembly was at Kanauj (B-3); Badami was Pulakeshin II's capital (C-1); a later assembly was held at Prayag (D-4).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:\nसूची-I (स्थान)\nA. थानेसर\nB. कन्नौज\nC. बादामी\nD. प्रयाग\nसूची-II\n1. चालुक्य राजा पुलकेशिन द्वितीय की राजधानी\n2. हर्ष के शासक वंश का मूल केंद्र, वर्तमान हरियाणा में\n3. महायान के सिद्धांतों के प्रचार हेतु भव्य सभा का स्थल\n4. हर्ष के शासन में आयोजित परवर्ती सभा का स्थल\nकूट:",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-4, C-1, D-2"
+              ],
+              "e_hi": "हरियाणा का थानेसर हर्ष के वंश का मूल केंद्र था (A-2); महायान की भव्य सभा कन्नौज में हुई (B-3); बादामी पुलकेशिन द्वितीय की राजधानी थी (C-1); परवर्ती सभा प्रयाग में हुई (D-4)।"
+            },
+            {
+              "q": "Consider the following statements about conditions in Harsha's empire:\n1. Hiuan Tsang reports that, according to the laws of the land, severe punishments were inflicted for crime.\n2. Law and order was so well maintained in Harsha's empire that Hiuan Tsang travelled without any loss of belongings.\n3. Pataliputra, rather than Kanauj, typifies the coming of the feudal age in north India, while Kanauj represents the pre-feudal order.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 only",
+                "1 and 3 only",
+                "None of the statements given above"
+              ],
+              "a": 0,
+              "e": "Only statement 1 is correct. Law and order was <b>not well maintained</b> (Hiuan Tsang was robbed), and it is <b>Kanauj</b> that typifies the feudal age while Pataliputra represents the pre-feudal order.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (हर्ष के साम्राज्य की स्थितियों):\n1. ह्वेनसांग बताता है कि देश के कानूनों के अनुसार अपराध के लिए कठोर दंड दिए जाते थे।\n2. हर्ष के साम्राज्य में कानून-व्यवस्था इतनी अच्छी थी कि ह्वेनसांग को अपनी किसी वस्तु की हानि नहीं हुई।\n3. उत्तर भारत में सामंती युग के आगमन का प्रतीक कन्नौज के बजाय पाटलिपुत्र है, जबकि कन्नौज पूर्व-सामंती व्यवस्था का प्रतिनिधित्व करता है।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2",
+                "केवल 1 और 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 1 सही है। कानून-व्यवस्था <b>सुदृढ़ नहीं</b> थी (ह्वेनसांग को लूट लिया गया) और सामंती युग का प्रतीक <b>कन्नौज</b> है, जबकि पाटलिपुत्र पूर्व-सामंती व्यवस्था का प्रतिनिधित्व करता है।"
+            },
+            {
+              "q": "According to Hiuan Tsang, Harsha's revenues were divided into four parts. Which one of the following was NOT among the purposes for which these parts were earmarked?",
+              "o": [
+                "Expenditure of the king",
+                "Endowment of scholars",
+                "Maintenance of a standing navy",
+                "Endowment of officials and public servants"
+              ],
+              "a": 2,
+              "e": "The four parts were for the king's expenditure, scholars, officials and public servants, and religious purposes. <b>A standing navy</b> was not among them.",
+              "q_hi": "ह्वेनसांग के अनुसार, हर्ष की आय चार भागों में विभाजित थी। निम्नलिखित में से कौन-सा उन उद्देश्यों में सम्मिलित नहीं था जिनके लिए ये भाग निर्धारित किए गए थे?",
+              "o_hi": [
+                "राजा का व्यय",
+                "विद्वानों को अनुदान",
+                "स्थायी नौसेना का रखरखाव",
+                "अधिकारियों और लोक सेवकों को अनुदान"
+              ],
+              "e_hi": "चार भाग राजा के व्यय, विद्वानों, अधिकारियों और लोक सेवकों तथा धार्मिक कार्यों के लिए थे। <b>स्थायी नौसेना</b> इनमें सम्मिलित नहीं थी।"
+            }
+          ]
+        },
+        "title_hi": "गुप्त एवं हर्ष काल",
+        "desc_hi": "गुप्तों का उत्कर्ष एवं पतन, शासन-प्रणाली एवं प्रशासन, अर्थव्यवस्था, समाज, धर्म, कला एवं विज्ञान तथा हर्ष का काल"
       }
     ]
   }
