@@ -134888,6 +134888,783 @@
         },
         "title_hi": "गुप्त एवं हर्ष काल",
         "desc_hi": "गुप्तों का उत्कर्ष एवं पतन, शासन-प्रणाली एवं प्रशासन, अर्थव्यवस्था, समाज, धर्म, कला एवं विज्ञान तथा हर्ष का काल"
+      },
+      {
+        "id": "am_great_mughals",
+        "title": "The Great Mughals",
+        "desc": "Babur to Aurangzeb: battles and conquests, rebellions, central and provincial administration, army, mansabdari and jagirdari, land revenue, trade, religion and foreign travellers",
+        "questions": {
+          "test1": [
+            {
+              "q": "Consider the following statements about the battles of Babur:\n1. In the Battle of Khanwa (1527), Babur defeated the forces of Ibrahim Lodi.\n2. In the Battle of Chanderi (1528), Babur defeated Rana Sanga of Mewar.\n3. In the First Battle of Panipat (1526), Babur's effective use of artillery contributed to his victory.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "Only one",
+                "All three",
+                "None"
+              ],
+              "a": 1,
+              "e": "Only statement 3 is correct. <b>Statement 1 is wrong</b> because at Khanwa Babur fought Rana Sanga, as Ibrahim Lodi had already been defeated at Panipat. <b>Statement 2 is wrong</b> because at Chanderi the opponent was Medini Rai.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए बाबर के युद्धों के बारे में:\n1. खानवा के युद्ध (1527) में बाबर ने इब्राहिम लोदी की सेना को पराजित किया।\n2. चंदेरी के युद्ध (1528) में बाबर ने मेवाड़ के राणा सांगा को पराजित किया।\n3. पानीपत के प्रथम युद्ध (1526) में तोपखाने के प्रभावी उपयोग ने बाबर की विजय में योगदान दिया।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 3 सही है। <b>कथन 1 गलत है</b> क्योंकि खानवा में बाबर का सामना राणा सांगा से हुआ था; इब्राहिम लोदी पानीपत में पहले ही पराजित हो चुका था। <b>कथन 2 गलत है</b> क्योंकि चंदेरी में उसका प्रतिद्वंद्वी मेदिनी राय था।"
+            },
+            {
+              "q": "Which battle in 1540 forced Humayun to lose his kingdom to Sher Shah Suri, leaving him a 'prince without a kingdom'?",
+              "o": [
+                "Battle of Chausa",
+                "Battle of Ghagra",
+                "Battle of Kanauj",
+                "Battle of Khanwa"
+              ],
+              "a": 2,
+              "e": "Sher Shah defeated Humayun decisively at the <b>Battle of Kanauj (Bilgram) in 1540</b>, after an earlier victory at Chausa in 1539. Ghagra and Khanwa were fought by Babur.",
+              "q_hi": "1540 में किस युद्ध के कारण हुमायूँ शेर शाह सूरी के हाथों अपना राज्य खोकर 'बिना राज्य का राजकुमार' रह गया?",
+              "o_hi": [
+                "चौसा का युद्ध",
+                "घाघरा का युद्ध",
+                "कन्नौज का युद्ध",
+                "खानवा का युद्ध"
+              ],
+              "e_hi": "शेर शाह ने हुमायूँ को 1540 में <b>कन्नौज (बिलग्राम) के युद्ध</b> में निर्णायक रूप से पराजित किया; इससे पूर्व 1539 में चौसा में उसकी विजय हुई थी। घाघरा और खानवा के युद्ध बाबर ने लड़े थे।"
+            },
+            {
+              "q": "Consider the following statements about Akbar's conquests:\n1. Baz Bahadur, the defeated ruler of Malwa, was later enrolled as a mansabdar in Akbar's court.\n2. Chittor was captured in 1567 from Rana Pratap Singh of Mewar.\n3. In 1596, Chand Bibi surrendered the fort of Ahmednagar, which was then fully annexed by Akbar.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "3 only",
+                "1 and 2 only"
+              ],
+              "a": 0,
+              "e": "Only statement 1 is correct. <b>Statement 2 is wrong</b> because Chittor (1567) was taken from Rana Uday Singh, not Rana Pratap. <b>Statement 3 is wrong</b> because in 1596 Chand Bibi only ceded Berar; Ahmednagar fort fell in 1600 after her death.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए अकबर की विजयों के बारे में:\n1. मालवा के पराजित शासक बाज बहादुर को बाद में अकबर के दरबार में मनसबदार बनाया गया।\n2. 1567 में चित्तौड़ मेवाड़ के राणा प्रताप सिंह से छीना गया।\n3. 1596 में चाँद बीबी ने अहमदनगर का किला समर्पित कर दिया, जिसके बाद अकबर ने उसे पूर्णतः मिला लिया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "केवल 3",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "केवल कथन 1 सही है। <b>कथन 2 गलत है</b> क्योंकि चित्तौड़ (1567) राणा उदय सिंह से लिया गया था, राणा प्रताप से नहीं। <b>कथन 3 गलत है</b> क्योंकि 1596 में चाँद बीबी ने केवल बरार सौंपा था; अहमदनगर का किला उसकी मृत्यु के बाद 1600 में गिरा।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Battle)\nA. Battle of Khanwa (1527)\nB. Battle of Chanderi (1528)\nC. Battle of Chausa (1539)\nD. Second Battle of Panipat (1556)\nList-II (Opponent of the Mughal side)\n1. Hemu\n2. Medini Rai\n3. Rana Sanga\n4. Sher Shah\nCode:",
+              "o": [
+                "A-2, B-3, C-4, D-1",
+                "A-3, B-2, C-1, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-3, B-2, C-4, D-1"
+              ],
+              "a": 3,
+              "e": "Khanwa was fought against Rana Sanga, Chanderi against Medini Rai, Chausa between Humayun and Sher Shah, and the Second Battle of Panipat against Hemu.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (युद्ध)\nA. खानवा का युद्ध (1527)\nB. चंदेरी का युद्ध (1528)\nC. चौसा का युद्ध (1539)\nD. पानीपत का द्वितीय युद्ध (1556)\nसूची-II (मुगल पक्ष का प्रतिद्वंद्वी)\n1. हेमू\n2. मेदिनी राय\n3. राणा सांगा\n4. शेर शाह\nकूट:",
+              "o_hi": [
+                "A-2, B-3, C-4, D-1",
+                "A-3, B-2, C-1, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-3, B-2, C-4, D-1"
+              ],
+              "e_hi": "खानवा का युद्ध राणा सांगा के विरुद्ध, चंदेरी का मेदिनी राय के विरुद्ध, चौसा का युद्ध हुमायूँ और शेर शाह के बीच तथा पानीपत का द्वितीय युद्ध हेमू के विरुद्ध लड़ा गया था।"
+            },
+            {
+              "q": "Consider the following statements about the reign of Jahangir:\n1. Prince Khusrau, after his failed revolt, was executed.\n2. Rana Pratap Singh of Mewar submitted to Jahangir after a campaign led by Prince Khurram.\n3. Guru Arjan Dev, the fifth Sikh Guru, was executed for blessing Khusrau's revolt.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 2 only",
+                "3 only",
+                "1, 2 and 3"
+              ],
+              "a": 2,
+              "e": "Only statement 3 is correct. <b>Statement 1 is wrong</b> because Khusrau was defeated, captured and blinded, not executed. <b>Statement 2 is wrong</b> because Rana Pratap died in 1597; it was his son Rana Amar Singh who submitted in 1615.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए जहाँगीर के शासनकाल के बारे में:\n1. राजकुमार खुसरो को असफल विद्रोह के बाद मृत्युदंड दिया गया।\n2. मेवाड़ के राणा प्रताप सिंह ने राजकुमार खुर्रम के नेतृत्व में अभियान के बाद जहाँगीर की अधीनता स्वीकार की।\n3. पाँचवें सिख गुरु अर्जुन देव को खुसरो के विद्रोह को आशीर्वाद देने के कारण मृत्युदंड दिया गया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 2",
+                "केवल 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "केवल कथन 3 सही है। <b>कथन 1 गलत है</b> क्योंकि खुसरो को पराजित कर बंदी बनाया गया और अंधा कर दिया गया, मृत्युदंड नहीं दिया गया। <b>कथन 2 गलत है</b> क्योंकि राणा प्रताप की मृत्यु 1597 में हो गई थी; 1615 में उनके पुत्र राणा अमर सिंह ने अधीनता स्वीकार की।"
+            },
+            {
+              "q": "Shah Jahan reorganised the Deccan territories into four Mughal provinces. Which one of the following was NOT among them?",
+              "o": [
+                "Khandesh",
+                "Bijapur",
+                "Berar",
+                "Telangana"
+              ],
+              "a": 1,
+              "e": "The four provinces were Ahmednagar (with Daulatabad), Khandesh, Berar and Telangana, placed under Aurangzeb as viceroy. <b>Bijapur</b> was still an independent Sultanate then and was not one of them.",
+              "q_hi": "शाहजहाँ ने दक्कन के क्षेत्रों को चार मुगल प्रांतों में पुनर्गठित किया। निम्नलिखित में से कौन-सा उनमें शामिल नहीं था?",
+              "o_hi": [
+                "खानदेश",
+                "बीजापुर",
+                "बरार",
+                "तेलंगाना"
+              ],
+              "e_hi": "चार प्रांत अहमदनगर (दौलताबाद सहित), खानदेश, बरार और तेलंगाना थे, जिनका वायसराय औरंगजेब को बनाया गया। <b>बीजापुर</b> उस समय स्वतंत्र सल्तनत था और इनमें शामिल नहीं था।"
+            },
+            {
+              "q": "Consider the following statements about Shah Jahan's reign:\n1. Aurangzeb was made viceroy of the Deccan provinces.\n2. Kandahar, recovered in 1638, remained with the Mughals till the end of his reign.\n3. The Portuguese were driven out of Hugli by Jahangir.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "All three",
+                "None"
+              ],
+              "a": 0,
+              "e": "Only statement 1 is correct. <b>Statement 2 is wrong</b> because Kandahar, recovered in 1638, was lost again to the Persians in 1649. <b>Statement 3 is wrong</b> because the Portuguese were expelled from Hugli in 1632 under Shah Jahan.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए शाहजहाँ के शासनकाल के बारे में:\n1. औरंगजेब को दक्कन के प्रांतों का वायसराय बनाया गया।\n2. 1638 में पुनः प्राप्त कंधार उसके शासनकाल के अंत तक मुगलों के पास रहा।\n3. पुर्तगालियों को हुगली से जहाँगीर ने खदेड़ा था।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 1 सही है। <b>कथन 2 गलत है</b> क्योंकि 1638 में पुनः प्राप्त कंधार 1649 में फारसियों के हाथों फिर खो गया। <b>कथन 3 गलत है</b> क्योंकि पुर्तगालियों को हुगली से 1632 में शाहजहाँ के शासन में निकाला गया।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Event)\nA. Execution of Guru Arjan Dev\nB. Satnami revolt (1672)\nC. Jat rebellion (1669)\nD. Execution of Guru Tegh Bahadur\nList-II (Related feature)\n1. Led by Gokul, a local zamindar of Mathura\n2. Rebellion of peasants, artisans and other low-status groups in the Haryana region\n3. Followed intrigues of Ram Rai against the incumbent Guru\n4. Followed Prince Khusrau's revolt against Jahangir\nCode:",
+              "o": [
+                "A-4, B-1, C-2, D-3",
+                "A-2, B-4, C-1, D-3",
+                "A-1, B-2, C-4, D-3",
+                "A-4, B-2, C-1, D-3"
+              ],
+              "a": 3,
+              "e": "Guru Arjan Dev was executed after Khusrau's revolt under Jahangir; the Satnamis were peasants and artisans of the Narnaul-Haryana region; the Jats of Mathura rose under Gokul; Guru Tegh Bahadur was executed after Ram Rai's intrigues.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (घटना)\nA. गुरु अर्जुन देव को मृत्युदंड\nB. सतनामी विद्रोह (1672)\nC. जाट विद्रोह (1669)\nD. गुरु तेग बहादुर को मृत्युदंड\nसूची-II (संबंधित विशेषता)\n1. मथुरा के स्थानीय जमींदार गोकुल के नेतृत्व में\n2. हरियाणा क्षेत्र में किसानों, कारीगरों तथा अन्य निम्न-स्थिति समूहों का विद्रोह\n3. तत्कालीन गुरु के विरुद्ध राम राय के षड्यंत्रों के बाद\n4. जहाँगीर के विरुद्ध राजकुमार खुसरो के विद्रोह के बाद\nकूट:",
+              "o_hi": [
+                "A-4, B-1, C-2, D-3",
+                "A-2, B-4, C-1, D-3",
+                "A-1, B-2, C-4, D-3",
+                "A-4, B-2, C-1, D-3"
+              ],
+              "e_hi": "गुरु अर्जुन देव को जहाँगीर के काल में खुसरो के विद्रोह के बाद मृत्युदंड मिला; सतनामी नारनौल-हरियाणा क्षेत्र के किसान और कारीगर थे; मथुरा के जाटों ने गोकुल के नेतृत्व में विद्रोह किया; गुरु तेग बहादुर को राम राय के षड्यंत्रों के बाद मृत्युदंड दिया गया।"
+            },
+            {
+              "q": "Consider the following statements about Aurangzeb's Deccan policy:\n1. It aimed partly at curbing the Sunni kingdoms of Golconda and Bijapur.\n2. It was also influenced by the flight of his rebel son Prince Akbar to the Marathas.\n3. Golconda was annexed in 1686, before Bijapur in 1687.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 3 only",
+                "1 only",
+                "2 only",
+                "2 and 3 only"
+              ],
+              "a": 2,
+              "e": "Only statement 2 is correct. <b>Statement 1 is wrong</b> because Golconda and Bijapur were Shia kingdoms. <b>Statement 3 is wrong</b> because Bijapur fell in 1686 and Golconda in 1687.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए औरंगजेब की दक्कन नीति के बारे में:\n1. इसका एक उद्देश्य गोलकुंडा और बीजापुर के सुन्नी राज्यों पर अंकुश लगाना था।\n2. इस पर उसके विद्रोही पुत्र राजकुमार अकबर के मराठों के पास भाग जाने का भी प्रभाव था।\n3. गोलकुंडा को 1686 में, बीजापुर से पहले, मिला लिया गया; बीजापुर 1687 में मिलाया गया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 3",
+                "केवल 1",
+                "केवल 2",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "केवल कथन 2 सही है। <b>कथन 1 गलत है</b> क्योंकि गोलकुंडा और बीजापुर शिया राज्य थे। <b>कथन 3 गलत है</b> क्योंकि बीजापुर 1686 में और गोलकुंडा 1687 में मुगलों के अधीन हुआ।"
+            },
+            {
+              "q": "In 1581 Akbar marched against his half-brother Mirza Hakim, who was the ruler of",
+              "o": [
+                "Kandahar",
+                "Kabul",
+                "Khandesh",
+                "Kashmir"
+              ],
+              "a": 1,
+              "e": "Mirza Hakim, Akbar's half-brother, held <b>Kabul</b>; Akbar's 1581 campaign forced him to submit.",
+              "q_hi": "1581 में अकबर ने अपने सौतेले भाई मिर्जा हकीम के विरुद्ध अभियान किया, जो किसका शासक था?",
+              "o_hi": [
+                "कंधार",
+                "काबुल",
+                "खानदेश",
+                "कश्मीर"
+              ],
+              "e_hi": "अकबर का सौतेला भाई मिर्जा हकीम <b>काबुल</b> का शासक था; 1581 के अभियान से उसे अधीनता स्वीकार करनी पड़ी।"
+            }
+          ],
+          "test2": [
+            {
+              "q": "Consider the following statements about the central administration of the Mughal Empire:\n1. The Diwan-i-kul was the head of the revenue and finance department of the empire.\n2. The Mir Bakhshi supervised the dagh (branding of horses) and chehra (descriptive roll) systems.\n3. The Mir Saman was in charge of the imperial treasury and the checking of all accounts.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 2 only",
+                "2 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 1,
+              "e": "Statements 1 and 2 are correct. <b>Statement 3 is incorrect</b>: the imperial treasury and accounts were supervised by the Diwan; the Mir Saman headed the royal karkhanas (workshops) and household stores.",
+              "q_hi": "मुगल साम्राज्य के केंद्रीय प्रशासन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. दीवान-ए-कुल साम्राज्य के राजस्व एवं वित्त विभाग का प्रमुख होता था।\n2. मीर बख्शी दाग (घोड़ों को दागना) तथा चेहरा (हुलिया-आधारित सैनिक सूची) प्रणालियों का पर्यवेक्षण करता था।\n3. मीर सामान शाही खजाने का प्रभारी था तथा सभी लेखाओं की जाँच करता था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं। <b>कथन 3 गलत है</b>: शाही खजाने और लेखाओं का पर्यवेक्षण दीवान करता था; मीर सामान शाही कारखानों (कार्यशालाओं) एवं गृह-भंडारों का प्रमुख था।"
+            },
+            {
+              "q": "At the time of the Ain-i-Akbari (c. 1595-96), into how many subas was the Mughal Empire divided under Akbar?",
+              "o": [
+                "9",
+                "12",
+                "15",
+                "18"
+              ],
+              "a": 1,
+              "e": "Akbar organised the empire into 12 subas, which later increased to 15 with the addition of Berar, Khandesh and Ahmednagar. The hierarchy ran Suba, Sarkar, Pargana (Mahal) and village (mauza).",
+              "q_hi": "अकबर के शासनकाल में 'आइन-ए-अकबरी' (लगभग 1595-96) के समय मुगल साम्राज्य कितने सूबों में विभाजित था?",
+              "o_hi": [
+                "9",
+                "12",
+                "15",
+                "18"
+              ],
+              "e_hi": "अकबर ने साम्राज्य को 12 सूबों में संगठित किया था, जो बरार, खानदेश और अहमदनगर के जुड़ने से बढ़कर 15 हो गए। प्रशासनिक क्रम सूबा, सरकार, परगना (महाल) तथा गाँव (मौजा) था।"
+            },
+            {
+              "q": "Consider the following statements about the provincial administration under the Mughals:\n1. The Subadar (Sipah Salar or Nazim) was appointed by the provincial diwan.\n2. The provincial Diwan was an independent officer who was answerable to the Centre.\n3. The Waqai-nigars supplied reports directly to the emperor as part of the imperial intelligence and postal system.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 3 only",
+                "1, 2 and 3",
+                "2 and 3 only"
+              ],
+              "a": 3,
+              "e": "Statements 2 and 3 are correct. <b>Statement 1 is incorrect</b>: the Subadar was directly appointed by the emperor, not by the diwan; the diwan, as an independent check, was himself answerable to the Centre.",
+              "q_hi": "मुगलों के अधीन प्रांतीय प्रशासन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सूबेदार (सिपहसालार या नाजिम) की नियुक्ति प्रांतीय दीवान द्वारा की जाती थी।\n2. प्रांतीय दीवान एक स्वतंत्र अधिकारी था जो केंद्र के प्रति उत्तरदायी होता था।\n3. वाक़या-नवीस शाही गुप्तचर एवं डाक प्रणाली के अंग के रूप में सीधे सम्राट को रिपोर्ट भेजते थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 3",
+                "1, 2 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "कथन 2 और 3 सही हैं। <b>कथन 1 गलत है</b>: सूबेदार की नियुक्ति सीधे सम्राट द्वारा की जाती थी, दीवान द्वारा नहीं; दीवान स्वतंत्र अधिकारी के रूप में स्वयं केंद्र के प्रति उत्तरदायी था।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Officer)\nA. Mir Bakhshi\nB. Mir Saman\nC. Sadr-us-Sudur\nD. Qazi-ul-quzat\nList-II (Function)\n1. Head of the ecclesiastical department\n2. Officer in charge of royal karkhanas\n3. Head of the judiciary\n4. Supervised dagh and chehra",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-4, B-2, C-3, D-1",
+                "A-4, B-2, C-1, D-3",
+                "A-2, B-4, C-1, D-3"
+              ],
+              "a": 2,
+              "e": "Mir Bakhshi supervised dagh and chehra (A-4); Mir Saman headed the royal karkhanas (B-2); Sadr-us-Sudur headed the ecclesiastical department (C-1); Qazi-ul-quzat was the head of the judiciary (D-3).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:\nसूची-I (अधिकारी)\nA. मीर बख्शी\nB. मीर सामान\nC. सद्र-उस-सुदूर\nD. क़ाज़ी-उल-क़ुज़ात\nसूची-II (कार्य)\n1. धार्मिक विभाग का प्रमुख\n2. शाही कारखानों का प्रभारी\n3. न्यायपालिका का प्रमुख\n4. दाग और चेहरा का पर्यवेक्षण",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-4, B-2, C-3, D-1",
+                "A-4, B-2, C-1, D-3",
+                "A-2, B-4, C-1, D-3"
+              ],
+              "e_hi": "मीर बख्शी दाग और चेहरा का पर्यवेक्षण करता था (A-4); मीर सामान शाही कारखानों का प्रमुख था (B-2); सद्र-उस-सुदूर धार्मिक विभाग का प्रमुख था (C-1); क़ाज़ी-उल-क़ुज़ात न्यायपालिका का प्रमुख था (D-3)।"
+            },
+            {
+              "q": "Consider the following statements about the local administration under the Mughals:\n1. The Faujdar was the officer who assessed and supervised revenue collection at the sarkar level.\n2. The Shiqdar was the executive officer of a village.\n3. The Qiladar was the governor of a port, appointed directly by the emperor.\nHow many of the above statements are correct?",
+              "o": [
+                "None",
+                "Only one",
+                "Only two",
+                "All three"
+              ],
+              "a": 0,
+              "e": "None of the statements is correct. The <b>Faujdar</b> handled law and order at the sarkar level (revenue was the Amalguzar's task); the <b>Shiqdar</b> was the executive officer of the pargana; the <b>Qiladar</b> commanded a fort, while the port governor was the Mutasaddi.",
+              "q_hi": "मुगलों के अधीन स्थानीय प्रशासन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. फौजदार सरकार स्तर पर राजस्व निर्धारण एवं संग्रह का पर्यवेक्षण करने वाला अधिकारी था।\n2. शिकदार किसी गाँव का कार्यकारी अधिकारी होता था।\n3. किलेदार किसी बंदरगाह का गवर्नर होता था, जिसकी नियुक्ति सीधे सम्राट करता था।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "कोई नहीं",
+                "केवल एक",
+                "केवल दो",
+                "सभी तीन"
+              ],
+              "e_hi": "कोई भी कथन सही नहीं है। <b>फौजदार</b> सरकार स्तर पर कानून-व्यवस्था देखता था (राजस्व का कार्य अमलगुजार का था); <b>शिकदार</b> परगने का कार्यकारी अधिकारी था; <b>किलेदार</b> किले का प्रभारी होता था, जबकि बंदरगाह का गवर्नर मुतसद्दी था।"
+            },
+            {
+              "q": "Under the Mughals, which one of the following types of light artillery was mounted on elephants?",
+              "o": [
+                "Narnal",
+                "Shutarnal",
+                "Gajnal",
+                "Qila-shikan"
+              ],
+              "a": 2,
+              "e": "Gajnal was the light artillery mounted on elephants; narnal was carried by men and shutarnal on camels. Qila-shikan refers to heavy siege guns.",
+              "q_hi": "मुगलों के अधीन निम्नलिखित में से कौन-सी हल्की तोप हाथियों पर लादी जाती थी?",
+              "o_hi": [
+                "Narnal",
+                "Shutarnal",
+                "Gajnal",
+                "Qila-shikan"
+              ],
+              "e_hi": "गजनाल हाथियों पर लादी जाने वाली हल्की तोप थी; नरनाल को आदमी ले जाते थे और शुतरनाल ऊँटों पर लादी जाती थी। क़िला-शिकन भारी घेराबंदी तोपों को कहते थे।"
+            },
+            {
+              "q": "Consider the following statements about the military organisation of the Mughals:\n1. The Mughals maintained a large and regular navy as the fourth wing of their army.\n2. Gunpowder artillery was first introduced into India by Akbar.\n3. Chehra was the practice of branding the horses of mansabdars.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "None of the statements given above"
+              ],
+              "a": 3,
+              "e": "None of the statements is correct. The Mughals had no regular navy, only a flotilla of boats; effective field artillery was brought by Babur (Panipat, 1526) and developed rapidly thereafter; dagh was the branding of horses, whereas chehra was the descriptive roll of soldiers.",
+              "q_hi": "मुगलों के सैन्य संगठन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मुगल अपनी सेना की चौथी शाखा के रूप में एक विशाल एवं नियमित नौसेना रखते थे।\n2. बारूद-आधारित तोपखाना भारत में सर्वप्रथम अकबर द्वारा लाया गया।\n3. चेहरा मनसबदारों के घोड़ों को दागने की प्रथा थी।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "कोई भी कथन सही नहीं है। मुगलों के पास नियमित नौसेना नहीं थी, केवल नौकाओं का बेड़ा था; प्रभावी तोपखाना बाबर (पानीपत, 1526) लेकर आया और उसके बाद तेज़ी से विकसित हुआ; घोड़ों को दागना 'दाग' था, जबकि 'चेहरा' सैनिकों की हुलिया-आधारित सूची थी।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Officer)\nA. Mutasaddi\nB. Kotwal\nC. Qanungo\nD. Qiladar\nList-II (Function)\n1. Officer in charge of a fort\n2. Safeguarded life and property in towns\n3. Governor of a port\n4. Kept land records and noted crops in the pargana",
+              "o": [
+                "A-3, B-2, C-4, D-1",
+                "A-3, B-2, C-1, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-4, B-2, C-3, D-1"
+              ],
+              "a": 0,
+              "e": "Mutasaddi was the governor of a port (A-3); Kotwal safeguarded life and property in towns (B-2); Qanungo kept land records of the pargana (C-4); Qiladar was in charge of a fort (D-1).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:\nसूची-I (अधिकारी)\nA. मुतसद्दी\nB. कोतवाल\nC. कानूनगो\nD. किलेदार\nसूची-II (कार्य)\n1. किले का प्रभारी अधिकारी\n2. नगरों में जान-माल की सुरक्षा करता था\n3. बंदरगाह का गवर्नर\n4. परगने में भूमि-अभिलेख रखता तथा फसलों का ब्योरा दर्ज करता था",
+              "o_hi": [
+                "A-3, B-2, C-4, D-1",
+                "A-3, B-2, C-1, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-4, B-2, C-3, D-1"
+              ],
+              "e_hi": "मुतसद्दी बंदरगाह का गवर्नर था (A-3); कोतवाल नगरों में जान-माल की रक्षा करता था (B-2); कानूनगो परगने के भूमि-अभिलेख रखता था (C-4); किलेदार किले का प्रभारी था (D-1)।"
+            },
+            {
+              "q": "Consider the following statements about the mansab system of the Mughals:\n1. The word mansab is of Arabic origin and means rank or position.\n2. The mansab system was introduced by Akbar.\n3. A mansabdar's rank determined his status, salary and obligations in the imperial service.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "None",
+                "All three"
+              ],
+              "a": 3,
+              "e": "All three statements are correct. Mansab (Arabic: rank/position) was Akbar's system for grading officers, and it fixed each officer's status, pay and obligations.",
+              "q_hi": "मुगलों की मनसब प्रणाली के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'मनसब' शब्द अरबी मूल का है और इसका अर्थ पद या स्थिति है।\n2. मनसब प्रणाली की शुरुआत अकबर ने की थी।\n3. मनसबदार का पद शाही सेवा में उसकी हैसियत, वेतन और दायित्वों को निर्धारित करता था।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "कोई नहीं",
+                "सभी तीन"
+              ],
+              "e_hi": "तीनों कथन सही हैं। मनसब (अरबी: पद/स्थिति) अधिकारियों के श्रेणीकरण की अकबर की प्रणाली थी, जो प्रत्येक अधिकारी की हैसियत, वेतन और दायित्व तय करती थी।"
+            },
+            {
+              "q": "In Mughal village administration, the village headman was generally known as",
+              "o": [
+                "Shiqdar",
+                "Muqaddam",
+                "Amalguzar",
+                "Mutasaddi"
+              ],
+              "a": 1,
+              "e": "The village headman was the Muqaddam. The Shiqdar was a pargana officer, the Amalguzar assessed revenue, and the Mutasaddi governed a port.",
+              "q_hi": "मुगल ग्राम प्रशासन में गाँव का मुखिया सामान्यतः किस नाम से जाना जाता था?",
+              "o_hi": [
+                "Shiqdar",
+                "Muqaddam",
+                "Amalguzar",
+                "Mutasaddi"
+              ],
+              "e_hi": "गाँव का मुखिया मुकद्दम होता था। शिकदार परगना-स्तर का अधिकारी था, अमलगुजार राजस्व निर्धारण करता था और मुतसद्दी बंदरगाह का गवर्नर था।"
+            }
+          ],
+          "test3": [
+            {
+              "q": "Consider the following statements about the Mughal mansabdari system:\n1. The zat rank of a mansabdar determined the number of cavalrymen he was required to maintain.\n2. A jagirdar was permitted to collect land revenue and other taxes from the jagir assigned to him in lieu of his salary.\n3. Mansabdars could be paid only through assignment of jagirs, as payment in cash (naqdi) was not practised.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "3 only",
+                "2 only",
+                "1 and 3 only"
+              ],
+              "a": 2,
+              "e": "Only <b>statement 2</b> is correct. Zat was the personal rank (status and salary), while the <b>sawar</b> rank fixed the number of troopers; payment was also made in cash (naqdi), not only through jagirs.",
+              "q_hi": "मुगलकालीन मनसबदारी प्रणाली के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. मनसबदार का जात पद उसके द्वारा रखे जाने वाले घुड़सवारों की संख्या निर्धारित करता था।\n2. जागीरदार को वेतन के बदले उसे सौंपी गई जागीर से भू-राजस्व तथा अन्य कर वसूलने की अनुमति थी।\n3. मनसबदारों को केवल जागीर सौंपकर ही भुगतान किया जा सकता था, क्योंकि नकद (नकदी) भुगतान प्रचलित नहीं था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 3",
+                "केवल 2",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "केवल <b>कथन 2</b> सही है। जात व्यक्तिगत पद (प्रतिष्ठा एवं वेतन) था, जबकि घुड़सवारों की संख्या <b>सवार</b> पद से तय होती थी; भुगतान केवल जागीर से ही नहीं, नकद (नकदी) भी किया जाता था।"
+            },
+            {
+              "q": "Which of the following types of jagir was hereditary and non-transferable, and was granted to zamindars or Rajas in their own dominions?",
+              "o": [
+                "Watan jagir",
+                "Tankha jagir",
+                "Mashrut jagir",
+                "Khalisa land"
+              ],
+              "a": 0,
+              "e": "<b>Watan jagir</b> was hereditary and non-transferable, given to zamindars and Rajas (including Rajputs) in their home territories. Tankha jagirs were non-hereditary and transferable.",
+              "q_hi": "निम्नलिखित में से किस प्रकार की जागीर वंशानुगत तथा अंतरणीय नहीं थी और ज़मींदारों अथवा राजाओं को उनके अपने क्षेत्र में दी जाती थी?",
+              "o_hi": [
+                "वतन जागीर",
+                "तनख्वाह (तनखा) जागीर",
+                "मशरूत जागीर",
+                "खालिसा भूमि"
+              ],
+              "e_hi": "<b>वतन जागीर</b> वंशानुगत तथा अंतरणीय नहीं थी; यह ज़मींदारों एवं राजाओं (राजपूतों सहित) को उनके अपने क्षेत्रों में दी जाती थी। तनखा जागीर वंशानुगत नहीं और अंतरणीय होती थी।"
+            },
+            {
+              "q": "Consider the following statements about Mughal jagirs:\n1. Tankha jagirs were assigned in lieu of salary and were non-hereditary and transferable.\n2. Watan jagirs were hereditary and non-transferable, and Rajput mansabdars were typically entitled to them in their homelands.\n3. Mashrut jagirs were non-hereditary grants made subject to certain conditions.\nHow many of the above statements are correct?",
+              "o": [
+                "None",
+                "Only one",
+                "Only two",
+                "All three"
+              ],
+              "a": 3,
+              "e": "All three statements are correct: tankha jagirs were salary assignments that were transferable, watan jagirs were hereditary and non-transferable, and mashrut jagirs were conditional and non-hereditary.",
+              "q_hi": "मुगलकालीन जागीरों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. तनखा जागीरें वेतन के बदले दी जाती थीं तथा वंशानुगत नहीं और अंतरणीय होती थीं।\n2. वतन जागीरें वंशानुगत एवं अंतरणीय नहीं होती थीं, और राजपूत मनसबदार सामान्यतः अपनी मातृभूमि में इनके अधिकारी होते थे।\n3. मशरूत जागीरें कुछ शर्तों के अधीन दिए गए ऐसे अनुदान थीं जो वंशानुगत नहीं थे।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "कोई नहीं",
+                "केवल एक",
+                "केवल दो",
+                "सभी तीन"
+              ],
+              "e_hi": "तीनों कथन सही हैं: तनखा जागीरें वेतन के बदले अंतरणीय आवंटन थीं, वतन जागीरें वंशानुगत एवं अंतरणीय नहीं थीं, तथा मशरूत जागीरें सशर्त और गैर-वंशानुगत थीं।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Term)\nA. Zat\nB. Sawar\nC. Du-aspah sih-aspah\nD. Monthly scale of salary\nList-II (Description)\n1. Number of cavalrymen a mansabdar had to maintain\n2. Personal rank of a mansabdar\n3. Allowed selected nobles to maintain more troopers without raising zat rank\n4. Salaries paid for only a part of the year, introduced under Shah Jahan\nCode:",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-1, C-2, D-4"
+              ],
+              "a": 1,
+              "e": "Zat was the personal rank (A-2), sawar fixed the number of cavalrymen (B-1), du-aspah sih-aspah (Jahangir) permitted more troopers without a rise in zat (C-3), and Shah Jahan introduced the monthly scale (D-4).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I (शब्द)\nA. जात\nB. सवार\nC. दु-अस्पा सिह-अस्पा\nD. वेतन की मासिक मापनी\nसूची-II (विवरण)\n1. मनसबदार द्वारा रखे जाने वाले घुड़सवारों की संख्या\n2. मनसबदार का व्यक्तिगत पद\n3. चयनित अमीरों को जात पद बढ़ाए बिना अधिक सैनिक रखने की अनुमति\n4. वेतन का वर्ष के केवल कुछ भाग के लिए भुगतान, शाहजहाँ के काल में प्रारंभ\nकूट:",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-1, C-2, D-4"
+              ],
+              "e_hi": "जात व्यक्तिगत पद (A-2) था, सवार घुड़सवारों की संख्या तय करता था (B-1), दु-अस्पा सिह-अस्पा (जहाँगीर) ने जात बढ़ाए बिना अधिक सैनिक रखने की अनुमति दी (C-3), और शाहजहाँ ने मासिक मापनी लागू की (D-4)।"
+            },
+            {
+              "q": "Consider the following statements about the Mughal land revenue collection:\n1. The assessment of land revenue was called hasil, while the actual collection was called jama.\n2. The actual collection (hasil) was carried out separately for the kharif and the rabi crops.\n3. Under ghalla bakhshi, the peasant paid a fixed cash rate per bigha irrespective of the crop sown.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "All three",
+                "None"
+              ],
+              "a": 0,
+              "e": "Only <b>statement 2</b> is correct. Assessment was <b>jama</b> (tashkhis) and collection was <b>hasil</b>; ghalla bakhshi (batai) meant division of the crop, not a fixed cash rate.",
+              "q_hi": "मुगलकालीन भू-राजस्व संग्रह के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. भू-राजस्व के निर्धारण को हासिल कहा जाता था, जबकि वास्तविक वसूली को जमा कहा जाता था।\n2. वास्तविक वसूली (हासिल) खरीफ और रबी फसलों के लिए अलग-अलग की जाती थी।\n3. घल्ला बख्शी के अंतर्गत किसान बोई गई फसल की परवाह किए बिना प्रति बीघा निश्चित नकद दर चुकाता था।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "केवल <b>कथन 2</b> सही है। निर्धारण <b>जमा</b> (तशखीस) तथा वसूली <b>हासिल</b> कहलाती थी; घल्ला बख्शी (बटाई) में फसल का बँटवारा होता था, निश्चित नकद दर नहीं।"
+            },
+            {
+              "q": "Which one of the following categories of peasants in Mughal India comprised non-resident cultivators who belonged to another village but cultivated land on a contractual basis?",
+              "o": [
+                "Khud-kashta",
+                "Bargadar",
+                "Mirasidar",
+                "Pahi-kashta"
+              ],
+              "a": 3,
+              "e": "<b>Pahi-kashta</b> were non-resident cultivators who tilled land of another village on contract, whereas khud-kashta were residents of the village where they held land.",
+              "q_hi": "मुगलकालीन भारत में किसानों की निम्नलिखित में से कौन-सी श्रेणी ऐसे अनिवासी कृषकों की थी जो किसी अन्य गाँव के थे, किंतु संविदा के आधार पर भूमि जोतते थे?",
+              "o_hi": [
+                "खुद-काश्त",
+                "बरगादार",
+                "मिरासीदार",
+                "पाही-काश्त"
+              ],
+              "e_hi": "<b>पाही-काश्त</b> अनिवासी कृषक थे जो अन्य गाँव की भूमि संविदा पर जोतते थे, जबकि खुद-काश्त उसी गाँव के निवासी थे जहाँ उनकी भूमि थी।"
+            },
+            {
+              "q": "Consider the following statements about Mughal land revenue systems:\n1. Under the zabti system, a cash revenue rate (dastur ul amal) was fixed for each crop, and the system drew upon Sher Shah's rai.\n2. The zabti system was applied uniformly in all provinces of the empire, including Bengal.\n3. Under kankut (danabandi), the revenue demand was fixed after the yield of the land was estimated.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 3 only",
+                "2 and 3 only",
+                "3 only"
+              ],
+              "a": 1,
+              "e": "Statements 1 and 3 are correct. Statement 2 is wrong: zabti was confined to areas such as Delhi, Agra, Awadh, Lahore and Multan (and a few more regions), not applied everywhere, e.g. Bengal.",
+              "q_hi": "मुगल भू-राजस्व प्रणालियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. ज़ब्ती प्रणाली में प्रत्येक फसल के लिए नकद राजस्व दर (दस्तूर-उल-अमल) निर्धारित की जाती थी, और यह प्रणाली शेरशाह की राई पर आधारित थी।\n2. ज़ब्ती प्रणाली बंगाल सहित साम्राज्य के सभी प्रांतों में एकसमान रूप से लागू थी।\n3. कनकूत (दानाबंदी) में भूमि की उपज का अनुमान लगाने के बाद राजस्व की माँग निश्चित की जाती थी।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 3",
+                "केवल 2 और 3",
+                "केवल 3"
+              ],
+              "e_hi": "कथन 1 और 3 सही हैं। कथन 2 गलत है: ज़ब्ती दिल्ली, आगरा, अवध, लाहौर एवं मुल्तान जैसे (तथा कुछ अन्य) क्षेत्रों तक सीमित थी, बंगाल जैसे सभी क्षेत्रों में लागू नहीं थी।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (System)\nA. Ghalla bakhshi\nB. Kankut\nC. Zabti\nD. Ijara\nList-II (Feature)\n1. Fixed cash rate for each crop based on measurement\n2. Land farmed out to a third party known as revenue farmer\n3. Division of the crop at the threshing floor after grain was extracted\n4. Revenue demand fixed after estimating the grain yield\nCode:",
+              "o": [
+                "A-4, B-3, C-1, D-2",
+                "A-3, B-4, C-2, D-1",
+                "A-3, B-4, C-1, D-2",
+                "A-1, B-4, C-3, D-2"
+              ],
+              "a": 2,
+              "e": "Ghalla bakhshi was crop division after threshing (A-3); kankut involved estimating the yield (B-4); zabti fixed cash rates per crop (C-1); ijara was revenue farming (D-2).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I (प्रणाली)\nA. घल्ला बख्शी\nB. कनकूत\nC. ज़ब्ती\nD. इजारा\nसूची-II (विशेषता)\n1. मापन पर आधारित, प्रत्येक फसल के लिए निश्चित नकद दर\n2. भूमि का राजस्व-ठेकेदार नामक तृतीय पक्ष को ठेके पर दिया जाना\n3. अनाज निकालने के बाद खलिहान में फसल का बँटवारा\n4. अनाज की उपज का अनुमान लगाकर राजस्व की माँग निश्चित करना\nकूट:",
+              "o_hi": [
+                "A-4, B-3, C-1, D-2",
+                "A-3, B-4, C-2, D-1",
+                "A-3, B-4, C-1, D-2",
+                "A-1, B-4, C-3, D-2"
+              ],
+              "e_hi": "घल्ला बख्शी में दँवाई के बाद फसल का बँटवारा होता था (A-3); कनकूत में उपज का अनुमान लगाया जाता था (B-4); ज़ब्ती में प्रति फसल नकद दरें निश्चित थीं (C-1); इजारा राजस्व-ठेका प्रणाली थी (D-2)।"
+            },
+            {
+              "q": "Consider the following statements about the ijara system and peasants in Mughal India:\n1. In the ijara system, land was farmed out to a third party when peasants lacked the means to cultivate or cultivation was impossible due to a calamity.\n2. The Mughal state disapproved of revenue farming, yet it was common in jagir lands.\n3. Khud-kashta peasants were residents of the village in which they held their lands.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "1 and 3 only"
+              ],
+              "a": 2,
+              "e": "All three statements are correct: ijara was revenue farming prompted by lack of means or calamity, it was officially disapproved but common in jagirs, and khud-kashta were resident cultivators.",
+              "q_hi": "मुगलकालीन भारत में इजारा प्रणाली एवं किसानों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इजारा प्रणाली में, जब किसानों के पास खेती के साधन नहीं होते थे या किसी आपदा के कारण खेती असंभव हो जाती थी, तब भूमि तृतीय पक्ष को ठेके पर दी जाती थी।\n2. मुगल राज्य राजस्व-ठेके को अस्वीकार करता था, फिर भी जागीर भूमि में यह सामान्य था।\n3. खुद-काश्त किसान उसी गाँव के निवासी होते थे जिसमें उनकी भूमि स्थित थी।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं: इजारा साधनों के अभाव या आपदा के कारण अपनाई जाने वाली राजस्व-ठेका प्रणाली थी, राज्य इसे अस्वीकार करता था किंतु जागीरों में यह सामान्य थी, और खुद-काश्त निवासी कृषक थे।"
+            },
+            {
+              "q": "The practice known as du-aspah sih-aspah, which allowed selected nobles to maintain a larger number of troopers without any change in their zat rank, was introduced by",
+              "o": [
+                "Akbar",
+                "Jahangir",
+                "Shah Jahan",
+                "Aurangzeb"
+              ],
+              "a": 1,
+              "e": "Du-aspah sih-aspah was introduced by <b>Jahangir</b>; Shah Jahan later introduced the monthly scale for mansabdars' salaries.",
+              "q_hi": "दु-अस्पा सिह-अस्पा की प्रथा, जिसमें चयनित अमीरों को जात पद में परिवर्तन किए बिना अधिक सैनिक रखने की अनुमति थी, किसके द्वारा प्रारंभ की गई थी?",
+              "o_hi": [
+                "अकबर",
+                "जहाँगीर",
+                "शाहजहाँ",
+                "औरंगज़ेब"
+              ],
+              "e_hi": "दु-अस्पा सिह-अस्पा <b>जहाँगीर</b> द्वारा प्रारंभ की गई; बाद में शाहजहाँ ने मनसबदारों के वेतन के लिए मासिक मापनी लागू की।"
+            }
+          ],
+          "test4": [
+            {
+              "q": "Consider the following statements about Din-i-Ilahi:\n1. It was announced by Akbar in 1575, immediately after the Ibadat Khana was built at Fatehpur Sikri.\n2. Birbal is traditionally regarded as the only Hindu who accepted it.\n3. It was a syncretic order that borrowed elements from several faiths, including Islam, Hinduism and Zoroastrianism.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 2 only",
+                "2 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 2,
+              "e": "Statement 1 is wrong: Din-i-Ilahi (Tawhid-i-Ilahi) was promulgated in <b>1582</b>; the Ibadat Khana dates from 1575. Statements 2 and 3 are correct: Birbal was the only Hindu member, and the order was syncretic.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, दीन-ए-इलाही के संबंध में:\n1. अकबर ने इसकी घोषणा 1575 में की, जो फतेहपुर सीकरी में इबादतखाना के निर्माण के तुरंत बाद का समय था।\n2. बीरबल को परंपरागत रूप से एकमात्र हिंदू माना जाता है जिसने इसे स्वीकार किया।\n3. यह एक समन्वयवादी पंथ था जिसने इस्लाम, हिंदू धर्म और पारसी धर्म सहित अनेक धर्मों के तत्त्व ग्रहण किए।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 1 गलत है: दीन-ए-इलाही (तौहीद-ए-इलाही) की घोषणा <b>1582</b> में हुई थी; इबादतखाना 1575 का है। कथन 2 और 3 सही हैं: बीरबल एकमात्र हिंदू सदस्य थे और यह पंथ समन्वयवादी था।"
+            },
+            {
+              "q": "In which year did Akbar propound the syncretic Din-i-Ilahi (Tawhid-i-Ilahi)?",
+              "o": [
+                "1575",
+                "1582",
+                "1605",
+                "1579"
+              ],
+              "a": 1,
+              "e": "Akbar announced Din-i-Ilahi in <b>1582</b>. 1575 is the year of the Ibadat Khana and 1579 of the Mahzar (infallibility decree).",
+              "q_hi": "अकबर ने समन्वयवादी दीन-ए-इलाही (तौहीद-ए-इलाही) की स्थापना किस वर्ष की थी?",
+              "o_hi": [
+                "1575",
+                "1582",
+                "1605",
+                "1579"
+              ],
+              "e_hi": "अकबर ने दीन-ए-इलाही की घोषणा <b>1582</b> में की। 1575 इबादतखाना का और 1579 महजर (अचूकता की घोषणा) का वर्ष है।"
+            },
+            {
+              "q": "Consider the following statements about trade and trading classes in Mughal India:\n1. Banjaras were itinerant traders who specialised in transporting grain and other goods.\n2. Beoparis and baniks were wholesale merchants who handled bulk trade.\n3. Sarrafs or shroffs specialised in transporting goods over long distances.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 only",
+                "1 and 3 only",
+                "2 and 3 only"
+              ],
+              "a": 0,
+              "e": "Only statement 1 is correct. Beoparis/baniks were <b>retail</b> traders (wholesale was by seths/bohras), and sarrafs/shroffs dealt in money changing, keeping and lending, not transport.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, मुगलकालीन भारत में व्यापार और व्यापारी वर्गों के संबंध में:\n1. बंजारे घुमंतू व्यापारी थे जो अनाज और अन्य वस्तुओं के परिवहन में विशेषज्ञ थे।\n2. बेओपारी और बनिक थोक व्यापारी थे जो बड़े पैमाने पर व्यापार करते थे।\n3. सर्राफ या शरॉफ लंबी दूरी तक माल ढोने में विशेषज्ञ थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2",
+                "केवल 1 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "केवल कथन 1 सही है। बेओपारी/बनिक <b>खुदरा</b> व्यापारी थे (थोक व्यापार सेठ/बोहरा करते थे) और सर्राफ/शरॉफ मुद्रा-परिवर्तन, जमा और उधार का कार्य करते थे, माल-परिवहन का नहीं।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Term)\nList-II (Meaning)\nA. Hundi\nB. Banjara\nC. Sarraf\nD. Seth/Bohra\n1. Transporter of goods\n2. Wholesale merchant\n3. Money changer and lender\n4. Letter of credit payable after a certain time",
+              "o": [
+                "A-4, B-1, C-3, D-2",
+                "A-4, B-3, C-1, D-2",
+                "A-3, B-1, C-4, D-2",
+                "A-4, B-1, C-2, D-3"
+              ],
+              "a": 0,
+              "e": "Hundi - letter of credit (4); Banjara - transporter (1); Sarraf - money changer/lender (3); Seth/Bohra - wholesale merchant (2).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (शब्द)\nसूची-II (अर्थ)\nA. हुंडी\nB. बंजारा\nC. सर्राफ\nD. सेठ/बोहरा\n1. माल ढोने वाला\n2. थोक व्यापारी\n3. मुद्रा-परिवर्तक और ऋणदाता\n4. निश्चित अवधि के बाद देय साख-पत्र",
+              "o_hi": [
+                "A-4, B-1, C-3, D-2",
+                "A-4, B-3, C-1, D-2",
+                "A-3, B-1, C-4, D-2",
+                "A-4, B-1, C-2, D-3"
+              ],
+              "e_hi": "हुंडी - साख-पत्र (4); बंजारा - माल ढोने वाला (1); सर्राफ - मुद्रा-परिवर्तक/ऋणदाता (3); सेठ/बोहरा - थोक व्यापारी (2)।"
+            },
+            {
+              "q": "Consider the following statements about Sulh-i-kul:\n1. It means universal peace and tolerance, and Akbar's idea of it grew out of the religious discussions held in the Ibadat Khana.\n2. The Ibadat Khana, where these discussions took place, was built by Akbar at Agra.\n3. Abul Fazl was its chief ideological exponent, and it remained an important principle of governance under Jahangir and Shah Jahan.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 only",
+                "2 and 3 only",
+                "1 and 3 only"
+              ],
+              "a": 3,
+              "e": "Statements 1 and 3 are correct. Statement 2 is wrong: the Ibadat Khana was built in 1575 at <b>Fatehpur Sikri</b>, not Agra.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, सुलह-ए-कुल के संबंध में:\n1. इसका अर्थ है सार्वभौमिक शांति और सहिष्णुता, और इसकी अकबरी अवधारणा इबादतखाना में हुई धार्मिक चर्चाओं से विकसित हुई।\n2. जिस इबादतखाना में ये चर्चाएँ होती थीं, उसका निर्माण अकबर ने आगरा में कराया था।\n3. अबुल फज़ल इसके प्रमुख वैचारिक प्रवक्ता थे, और जहाँगीर तथा शाहजहाँ के काल में भी यह शासन का एक महत्त्वपूर्ण सिद्धांत बना रहा।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2",
+                "केवल 2 और 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "कथन 1 और 3 सही हैं। कथन 2 गलत है: इबादतखाना 1575 में आगरा में नहीं, बल्कि <b>फतेहपुर सीकरी</b> में बना था।"
+            },
+            {
+              "q": "Which foreign traveller, a French physician who was closely associated with Dara Shukoh, wrote 'Travels in the Mughal Empire'?",
+              "o": [
+                "Francois Bernier",
+                "Jean Baptiste Tavernier",
+                "Niccolao Manucci",
+                "Peter Mundy"
+              ],
+              "a": 0,
+              "e": "<b>Francois Bernier</b> (in India 1656-68) was a French physician and wrote 'Travels in the Mughal Empire'. Tavernier was a gem merchant, Manucci a Venetian and Mundy an English merchant.",
+              "q_hi": "किस विदेशी यात्री ने, जो फ्रांसीसी चिकित्सक था और दारा शिकोह से घनिष्ठ रूप से जुड़ा था, 'ट्रैवल्स इन द मुगल एम्पायर' लिखी?",
+              "o_hi": [
+                "फ्रांस्वा बर्नियर",
+                "जीन बैप्टिस्ट टैवर्नियर",
+                "निकोलाओ मनुची",
+                "पीटर मुंडी"
+              ],
+              "e_hi": "<b>फ्रांस्वा बर्नियर</b> (भारत में 1656-68) फ्रांसीसी चिकित्सक थे और 'ट्रैवल्स इन द मुगल एम्पायर' के लेखक थे। टैवर्नियर रत्न-व्यापारी, मनुची वेनिस-निवासी और मुंडी अंग्रेज़ व्यापारी था।"
+            },
+            {
+              "q": "Consider the following statements about foreign visitors to the Mughal court:\n1. Ralph Fitch, who travelled in India during Akbar's reign, was a Portuguese Jesuit priest.\n2. Sir Thomas Roe came to Jahangir's court as an ambassador of the English king James I to seek a trade agreement.\n3. Francisco Pelsaert, a Dutch merchant, wrote an account of Jahangir's India.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "All three",
+                "None"
+              ],
+              "a": 1,
+              "e": "Statements 2 and 3 are correct; statement 1 is wrong. Ralph Fitch (1585-91) was an <b>English merchant</b>, not a Portuguese priest; Monserrate was the Jesuit.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, मुगल दरबार में आए विदेशी आगंतुकों के संबंध में:\n1. अकबर के शासनकाल में भारत की यात्रा करने वाला राल्फ फिच एक पुर्तगाली जेसुइट पादरी था।\n2. सर टॉमस रो अंग्रेज़ राजा जेम्स प्रथम के राजदूत के रूप में व्यापारिक समझौते की माँग लेकर जहाँगीर के दरबार में आया।\n3. डच व्यापारी फ्रांसिस्को पेलसर्ट ने जहाँगीर के भारत का वर्णन लिखा।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "कथन 2 और 3 सही हैं; कथन 1 गलत है। राल्फ फिच (1585-91) एक <b>अंग्रेज़ व्यापारी</b> था, पुर्तगाली पादरी नहीं; जेसुइट पादरी मोन्सेरात था।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Traveller)\nList-II (Work / Description)\nA. Francisco Pelsaert\nB. Francois Bernier\nC. Niccolao Manucci\nD. Anthony Monserrate\n1. Storia do Mogor\n2. Travels in the Mughal Empire\n3. Jahangir's India\n4. Commentary on his journey to the court of Akbar",
+              "o": [
+                "A-2, B-3, C-1, D-4",
+                "A-3, B-2, C-4, D-1",
+                "A-3, B-1, C-2, D-4",
+                "A-3, B-2, C-1, D-4"
+              ],
+              "a": 3,
+              "e": "Pelsaert - Jahangir's India (3); Bernier - Travels in the Mughal Empire (2); Manucci - Storia do Mogor (1); Monserrate - Commentary on his journey to the court of Akbar (4).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (यात्री)\nसूची-II (कृति/विवरण)\nA. फ्रांसिस्को पेलसर्ट\nB. फ्रांस्वा बर्नियर\nC. निकोलाओ मनुची\nD. एंटनी मोन्सेरात\n1. स्तोरिया दो मोगोर\n2. ट्रैवल्स इन द मुगल एम्पायर\n3. जहाँगीर्स इंडिया\n4. अकबर के दरबार की यात्रा पर टिप्पणी",
+              "o_hi": [
+                "A-2, B-3, C-1, D-4",
+                "A-3, B-2, C-4, D-1",
+                "A-3, B-1, C-2, D-4",
+                "A-3, B-2, C-1, D-4"
+              ],
+              "e_hi": "पेलसर्ट - जहाँगीर्स इंडिया (3); बर्नियर - ट्रैवल्स इन द मुगल एम्पायर (2); मनुची - स्तोरिया दो मोगोर (1); मोन्सेरात - अकबर के दरबार की यात्रा पर टिप्पणी (4)।"
+            },
+            {
+              "q": "Consider the following statements about European travellers in Mughal India:\n1. Jean Baptiste Tavernier was a French physician and political philosopher attached to Dara Shukoh.\n2. Niccolao Manucci, a Portuguese writer, returned to Europe after his stay and never came back to India.\n3. Peter Mundy, a Dutch merchant, visited India during the reign of Shah Jahan.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "3 only",
+                "None of the statements given above",
+                "1 and 2 only"
+              ],
+              "a": 2,
+              "e": "All three statements are wrong. Tavernier was a French <b>gem merchant</b> (Bernier was the physician); Manucci was a <b>Venetian</b> who stayed on in India; Mundy was an <b>English</b> merchant.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, मुगलकालीन भारत में यूरोपीय यात्रियों के संबंध में:\n1. जीन बैप्टिस्ट टैवर्नियर एक फ्रांसीसी चिकित्सक और राजनीतिक दार्शनिक था, जो दारा शिकोह से संबद्ध था।\n2. पुर्तगाली लेखक निकोलाओ मनुची अपने प्रवास के बाद यूरोप लौट गया और फिर कभी भारत नहीं आया।\n3. डच व्यापारी पीटर मुंडी ने शाहजहाँ के शासनकाल में भारत की यात्रा की।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "तीनों कथन गलत हैं। टैवर्नियर फ्रांसीसी <b>रत्न-व्यापारी</b> था (चिकित्सक बर्नियर थे); मनुची <b>वेनिस-निवासी</b> था जो भारत में ही रह गया; मुंडी <b>अंग्रेज़</b> व्यापारी था।"
+            },
+            {
+              "q": "Which of the following was a Portuguese Jesuit priest who stayed at Akbar's court at Fatehpur Sikri?",
+              "o": [
+                "Ralph Fitch",
+                "Pietro Della Valle",
+                "Anthony Monserrate",
+                "William Hawkins"
+              ],
+              "a": 2,
+              "e": "<b>Anthony Monserrate</b> was a Portuguese Jesuit at Akbar's court. Fitch was an English merchant, Della Valle an Italian, and Hawkins an English envoy to Jahangir.",
+              "q_hi": "निम्नलिखित में से कौन एक पुर्तगाली जेसुइट पादरी था, जो फतेहपुर सीकरी में अकबर के दरबार में रहा?",
+              "o_hi": [
+                "राल्फ फिच",
+                "पिएत्रो देला वाले",
+                "एंटनी मोन्सेरात",
+                "विलियम हॉकिन्स"
+              ],
+              "e_hi": "<b>एंटनी मोन्सेरात</b> अकबर के दरबार में रहने वाला पुर्तगाली जेसुइट पादरी था। फिच अंग्रेज़ व्यापारी, देला वाले इतालवी और हॉकिन्स जहाँगीर के दरबार में अंग्रेज़ दूत था।"
+            }
+          ]
+        },
+        "title_hi": "महान मुगल",
+        "desc_hi": "बाबर से औरंगज़ेब तक: युद्ध एवं विजय, विद्रोह, केंद्रीय एवं प्रांतीय प्रशासन, सेना, मनसबदारी एवं जागीरदारी, भू-राजस्व, व्यापार, धर्म एवं विदेशी यात्री"
       }
     ]
   }
