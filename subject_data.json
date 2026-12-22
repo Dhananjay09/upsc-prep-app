@@ -135665,6 +135665,1560 @@
         },
         "title_hi": "महान मुगल",
         "desc_hi": "बाबर से औरंगज़ेब तक: युद्ध एवं विजय, विद्रोह, केंद्रीय एवं प्रांतीय प्रशासन, सेना, मनसबदारी एवं जागीरदारी, भू-राजस्व, व्यापार, धर्म एवं विदेशी यात्री"
+      },
+      {
+        "id": "am_delhi_sultanate",
+        "title": "Delhi Sultanate",
+        "desc": "Arab, Ghaznavid and Ghurid invasions; Slave, Khalji, Tughlaq, Sayyid and Lodi dynasties; administration and foreign travellers",
+        "questions": {
+          "test1": [
+            {
+              "q": "Consider the following statements about Mahmud of Ghazni:\n1. His expeditions into India were mainly intended to set up garrison towns to ensure a regular flow of tribute.\n2. He assumed the title of Yamini-ud-Daulah.\n3. His raid on the temple city of Somnath took place in 1175.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 only",
+                "1 and 3 only",
+                "None of the statements given above"
+              ],
+              "a": 1,
+              "e": "Only statement 2 is correct. <b>Statement 1 is false</b>: Mahmud's raids aimed at loot and replenishing his treasury, whereas garrison towns were the Ghurid method. <b>Statement 3 is false</b>: Somnath was sacked in 1025.",
+              "q_hi": "महमूद ग़ज़नवी के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. भारत में उसके अभियानों का मुख्य उद्देश्य नियमित कर-प्राप्ति सुनिश्चित करने हेतु सैन्य-छावनी नगर स्थापित करना था।\n2. उसने यमीन-उद-दौला की उपाधि धारण की।\n3. सोमनाथ के मंदिर-नगर पर उसका आक्रमण 1175 ई. में हुआ।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2",
+                "केवल 1 और 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 2 सही है। <b>कथन 1 गलत है</b>: महमूद के आक्रमणों का उद्देश्य लूट और कोष की पूर्ति था; सैन्य-छावनी नगर स्थापित करना ग़ोरी आक्रमणों की पद्धति थी। <b>कथन 3 गलत है</b>: सोमनाथ पर आक्रमण 1025 ई. में हुआ था।"
+            },
+            {
+              "q": "In 1179 AD, Muhammad Ghori suffered a defeat near Mt. Abu at the hands of the:",
+              "o": [
+                "Chauhans of Ajmer",
+                "Paramaras of Malwa",
+                "Chalukyas of Gujarat",
+                "Chandelas of Bundelkhand"
+              ],
+              "a": 2,
+              "e": "The Chalukyas (Solankis) of Gujarat defeated Ghori at Mt. Abu in 1179. After this reverse he turned to consolidate his position in Sind and the Punjab.",
+              "q_hi": "1179 ई. में माउंट आबू के निकट मुहम्मद ग़ोरी को किसके हाथों पराजय का सामना करना पड़ा?",
+              "o_hi": [
+                "अजमेर के चौहान",
+                "मालवा के परमार",
+                "गुजरात के चालुक्य",
+                "बुंदेलखंड के चंदेल"
+              ],
+              "e_hi": "1179 ई. में गुजरात के चालुक्यों (सोलंकियों) ने माउंट आबू में ग़ोरी को पराजित किया। इस पराजय के बाद उसने सिंध और पंजाब में अपनी स्थिति सुदृढ़ की।"
+            },
+            {
+              "q": "Consider the following statements about Muhammad Ghori and his Indian campaigns:\n1. In the First Battle of Tarain (1191), Ghori defeated Prithviraj Chauhan.\n2. The Battle of Chandawar (1194) was fought between Ghori's forces and the Paramara ruler of Malwa.\n3. Qutb-ud-din Aibak was appointed as Ghori's deputy in India.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 only",
+                "1 and 2 only",
+                "3 only"
+              ],
+              "a": 3,
+              "e": "Only statement 3 is correct. <b>Statement 1 is false</b>: Prithviraj won the First Battle of Tarain (1191); Ghori won the Second (1192). <b>Statement 2 is false</b>: Chandawar was fought against Jaychand, the Gahadavala ruler of Kanauj.",
+              "q_hi": "मुहम्मद ग़ोरी और उसके भारतीय अभियानों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. तराइन के प्रथम युद्ध (1191 ई.) में ग़ोरी ने पृथ्वीराज चौहान को पराजित किया।\n2. चंदावर का युद्ध (1194 ई.) ग़ोरी की सेना और मालवा के परमार शासक के बीच लड़ा गया।\n3. कुतुबुद्दीन ऐबक को भारत में ग़ोरी का प्रतिनिधि (उप-शासक) नियुक्त किया गया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2",
+                "केवल 1 और 2",
+                "केवल 3"
+              ],
+              "e_hi": "केवल कथन 3 सही है। <b>कथन 1 गलत है</b>: तराइन का प्रथम युद्ध (1191) पृथ्वीराज ने जीता था; द्वितीय युद्ध (1192) में ग़ोरी विजयी हुआ। <b>कथन 2 गलत है</b>: चंदावर का युद्ध कन्नौज के गहड़वाल शासक जयचंद के विरुद्ध लड़ा गया था।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Ruler)\nA. Qutb-ud-din Aibak\nB. Iltutmish\nC. Raziya\nD. Balban\nList-II (Association)\n1. Appointed the Abyssinian Jamaluddin Yaqut as amir-i-akhur\n2. Popularly known as Lakh Baksh\n3. Obtained a Letter of Investiture from the Abbasid Caliph\n4. Led a punitive expedition against the governor of Bengal",
+              "o": [
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-4, D-1"
+              ],
+              "a": 0,
+              "e": "Aibak was called Lakh Baksh for his generosity (A-2). Iltutmish got the Letter of Investiture from the Abbasid Caliph in 1229 (B-3). Raziya appointed Yaqut as amir-i-akhur (C-1). Balban sent an expedition against Tughril Khan of Bengal (D-4).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (शासक)\nA. कुतुबुद्दीन ऐबक\nB. इल्तुतमिश\nC. रज़िया\nD. बलबन\nसूची-II (संबद्धता)\n1. अबीसीनियाई जमालुद्दीन याकूत को अमीर-ए-आखुर नियुक्त किया\n2. लाख बख्श के नाम से प्रसिद्ध\n3. अब्बासी खलीफा से मंसूर-पत्र (लेटर ऑफ इन्वेस्टिचर) प्राप्त किया\n4. बंगाल के गवर्नर के विरुद्ध दंडात्मक अभियान का नेतृत्व किया",
+              "o_hi": [
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-4, D-1"
+              ],
+              "e_hi": "ऐबक अपनी उदारता के कारण लाख बख्श कहलाया (A-2)। इल्तुतमिश को 1229 ई. में अब्बासी खलीफा से मंसूर-पत्र मिला (B-3)। रज़िया ने याकूत को अमीर-ए-आखुर बनाया (C-1)। बलबन ने बंगाल के तुग़रिल खाँ के विरुद्ध अभियान भेजा (D-4)।"
+            },
+            {
+              "q": "Consider the following statements about Iltutmish:\n1. He completed the construction of the Qutb Minar.\n2. He organised his trusted nobles into a group known as Turkan-i-Chahalgani.\n3. He is credited with introducing the silver tanka and the copper jittal coins of the Sultanate period.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "1 and 3 only"
+              ],
+              "a": 2,
+              "e": "All three statements are correct. Iltutmish completed the Qutb Minar begun by Aibak, created the 'Group of Forty' and standardised the silver tanka and copper jittal.",
+              "q_hi": "इल्तुतमिश के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. उसने कुतुबमीनार का निर्माण कार्य पूरा करवाया।\n2. उसने अपने विश्वस्त अमीरों को तुर्कान-ए-चहलगानी नामक समूह में संगठित किया।\n3. सल्तनत काल के चाँदी के टंका और ताँबे के जीतल सिक्कों के प्रचलन का श्रेय उसे दिया जाता है।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं। इल्तुतमिश ने ऐबक द्वारा आरंभ की गई कुतुबमीनार को पूर्ण किया, 'चालीस अमीरों का दल' गठित किया तथा चाँदी के टंका और ताँबे के जीतल को प्रचलित किया।"
+            },
+            {
+              "q": "Iltutmish is credited with saving the Delhi Sultanate from the Mongol threat by refusing to support which of the following against Chengiz Khan?",
+              "o": [
+                "Khusrau Malik, the last Ghaznavid ruler",
+                "Sultan Sanjar of the Seljuks",
+                "Taj-ud-din Yildiz of Ghazni",
+                "Jalaluddin Mangbarni, the Khwarazmi prince"
+              ],
+              "a": 3,
+              "e": "Jalaluddin Mangbarni, the Khwarazmi Shah fleeing Chengiz Khan, sought help from Iltutmish, who declined to support him, sparing India a Mongol invasion at that time.",
+              "q_hi": "इल्तुतमिश को चंगेज़ खाँ के विरुद्ध निम्नलिखित में से किसे समर्थन देने से इनकार करके दिल्ली सल्तनत को मंगोल संकट से बचाने का श्रेय दिया जाता है?",
+              "o_hi": [
+                "अंतिम ग़ज़नवी शासक ख़ुसरो मलिक",
+                "सेल्जुक सुल्तान संजर",
+                "ग़ज़नी का ताजुद्दीन यल्दोज़",
+                "ख़्वारिज़्मी राजकुमार जलालुद्दीन मंगबर्नी"
+              ],
+              "e_hi": "चंगेज़ खाँ से भागते हुए ख़्वारिज़्मी शाह जलालुद्दीन मंगबर्नी ने इल्तुतमिश से सहायता माँगी, जिसे इल्तुतमिश ने अस्वीकार कर दिया; इस प्रकार उस समय भारत मंगोल आक्रमण से बच गया।"
+            },
+            {
+              "q": "Consider the following statements about Balban:\n1. After ascending the throne in 1266, he took the title Ulugh Khan.\n2. He followed an autocratic policy and did not allow any noble to assume great power.\n3. He sent a punitive expedition against Tughril Khan, the governor of Bengal.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "1 only",
+                "1 and 2 only",
+                "1, 2 and 3"
+              ],
+              "a": 0,
+              "e": "Statements 2 and 3 are correct. <b>Statement 1 is false</b>: Balban already bore the title Ulugh Khan as Naib (deputy) of Nasiruddin Mahmud, long before he became Sultan.",
+              "q_hi": "बलबन के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. 1266 ई. में सिंहासन पर बैठने के बाद उसने उलुग ख़ाँ की उपाधि धारण की।\n2. उसने निरंकुश नीति अपनाई और किसी भी अमीर को अधिक शक्ति प्राप्त नहीं करने दी।\n3. उसने बंगाल के गवर्नर तुग़रिल ख़ाँ के विरुद्ध दंडात्मक अभियान भेजा।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 1",
+                "केवल 1 और 2",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 2 और 3 सही हैं। <b>कथन 1 गलत है</b>: बलबन नासिरुद्दीन महमूद के नायब (उप-शासक) के रूप में बहुत पहले से ही उलुग ख़ाँ की उपाधि धारण करता था, सुल्तान बनने से पहले।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Event)\nA. Mahmud of Ghazni's raid on Somnath\nB. Defeat of Ghori at Mt. Abu\nC. First Battle of Tarain\nD. Second Battle of Tarain\nList-II (Year)\n1. 1025\n2. 1179\n3. 1191\n4. 1192",
+              "o": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-1, B-3, C-2, D-4"
+              ],
+              "a": 1,
+              "e": "Somnath was raided in 1025, Ghori was defeated at Mt. Abu in 1179, and the two battles of Tarain were fought in 1191 and 1192.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (घटना)\nA. महमूद ग़ज़नवी का सोमनाथ पर आक्रमण\nB. माउंट आबू में ग़ोरी की पराजय\nC. तराइन का प्रथम युद्ध\nD. तराइन का द्वितीय युद्ध\nसूची-II (वर्ष)\n1. 1025\n2. 1179\n3. 1191\n4. 1192",
+              "o_hi": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-1, B-3, C-2, D-4"
+              ],
+              "e_hi": "सोमनाथ पर आक्रमण 1025 में, माउंट आबू में ग़ोरी की पराजय 1179 में, तथा तराइन के दोनों युद्ध क्रमशः 1191 और 1192 में हुए।"
+            },
+            {
+              "q": "Consider the following statements about Raziya Sultan:\n1. Her brother Ruknuddin Firoz occupied the throne before she ascended it.\n2. She appointed the Abyssinian Malik Jamaluddin Yaqut as the Wazir of the Sultanate.\n3. Altunia, the governor of Bhatinda, rebelled against her, and both were later killed near Kaithal.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "3 only",
+                "1 and 3 only"
+              ],
+              "a": 3,
+              "e": "Statements 1 and 3 are correct. <b>Statement 2 is false</b>: Yaqut was made amir-i-akhur (master of the horses), not Wazir.",
+              "q_hi": "सुल्तान रज़िया के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. उसके सिंहासनारूढ़ होने से पहले उसके भाई रुक्नुद्दीन फ़िरोज़ ने गद्दी सँभाली थी।\n2. उसने अबीसीनियाई मलिक जमालुद्दीन याकूत को सल्तनत का वज़ीर नियुक्त किया।\n3. भटिंडा के गवर्नर अल्तूनिया ने उसके विरुद्ध विद्रोह किया और बाद में दोनों कैथल के निकट मारे गए।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "केवल 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "कथन 1 और 3 सही हैं। <b>कथन 2 गलत है</b>: याकूत को अमीर-ए-आखुर (अश्वशाला का प्रमुख) बनाया गया था, वज़ीर नहीं।"
+            },
+            {
+              "q": "Muhammad bin Qasim's invasion of Sind in AD 712, regarded as the first Islamic invasion of India, was directed against which ruler?",
+              "o": [
+                "Jayapala",
+                "Dahir",
+                "Anandapala",
+                "Trilochanapala"
+              ],
+              "a": 1,
+              "e": "Muhammad bin Qasim defeated Dahir, the ruler of Sind, in 712. Jayapala, Anandapala and Trilochanapala were Hindushahi rulers who faced the Ghaznavids later.",
+              "q_hi": "712 ई. में मुहम्मद बिन क़ासिम का सिंध पर आक्रमण, जिसे भारत पर प्रथम इस्लामी आक्रमण माना जाता है, किस शासक के विरुद्ध था?",
+              "o_hi": [
+                "जयपाल",
+                "दाहिर",
+                "आनंदपाल",
+                "त्रिलोचनपाल"
+              ],
+              "e_hi": "मुहम्मद बिन क़ासिम ने 712 ई. में सिंध के शासक दाहिर को पराजित किया। जयपाल, आनंदपाल और त्रिलोचनपाल हिंदूशाही शासक थे, जिन्होंने बाद में ग़ज़नवियों का सामना किया।"
+            }
+          ],
+          "test2": [
+            {
+              "q": "Consider the following statements about Balban's policies as Sultan of Delhi:\n1. He reorganised the military department (Diwan-i-Arz) to build a strong centralised army.\n2. He followed a policy of vigorous territorial expansion rather than consolidation.\n3. He introduced the ceremonies of sijda and paibos in the court.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 only",
+                "1 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 2,
+              "e": "Statements 1 and 3 are correct. <b>Statement 2 is wrong</b>: Balban followed a policy of consolidation (curbing the Chahalgani and strengthening the frontier) rather than expansion.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, जो दिल्ली के सुल्तान के रूप में बलबन की नीतियों से संबंधित हैं:\n1. उसने एक सुदृढ़ केंद्रीकृत सेना के निर्माण हेतु सैन्य विभाग (दीवान-ए-अर्ज) का पुनर्गठन किया।\n2. उसने सुदृढ़ीकरण के स्थान पर आक्रामक क्षेत्रीय विस्तार की नीति अपनाई।\n3. उसने दरबार में सिजदा और पैबोस की प्रथाएँ आरंभ कीं।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "e_hi": "कथन 1 और 3 सही हैं। <b>कथन 2 गलत है</b>: बलबन ने विस्तार के बजाय सुदृढ़ीकरण की नीति अपनाई (चहलगानी के प्रभाव को तोड़ना और सीमाओं को सुरक्षित करना)।",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2",
+                "केवल 1 और 3",
+                "1, 2 और 3"
+              ]
+            },
+            {
+              "q": "Which of the following Sultans' army captured the Somnath temple during the Gujarat campaign of 1299?",
+              "o": [
+                "Alauddin Khalji",
+                "Balban",
+                "Iltutmish",
+                "Jalaluddin Khalji"
+              ],
+              "a": 0,
+              "e": "Territorial conquests of Alauddin Khalji began with the Gujarat campaign of 1299, in which the Somnath temple was captured and Malik Kafur was acquired.",
+              "q_hi": "1299 ई. के गुजरात अभियान के दौरान सोमनाथ मंदिर पर निम्नलिखित में से किस सुल्तान की सेना ने अधिकार किया?",
+              "e_hi": "अलाउद्दीन खिलजी की क्षेत्रीय विजयों का आरंभ 1299 ई. के गुजरात अभियान से हुआ, जिसमें सोमनाथ मंदिर पर अधिकार किया गया और मलिक काफूर प्राप्त हुआ।",
+              "o_hi": [
+                "अलाउद्दीन खिलजी",
+                "बलबन",
+                "इल्तुतमिश",
+                "जलालुद्दीन खिलजी"
+              ]
+            },
+            {
+              "q": "Consider the following statements about Jalaluddin Khalji:\n1. His accession in 1290 brought the Slave dynasty to an end.\n2. He belonged to the Ilbari Turk nobility, like Balban.\n3. He was the first Delhi Sultan to put forward the view that the state should be based on the willing support of the governed.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 only",
+                "1 and 3 only",
+                "1 and 2 only",
+                "2 and 3 only"
+              ],
+              "a": 1,
+              "e": "Statements 1 and 3 are correct. <b>Statement 2 is wrong</b>: Jalaluddin was an Afghanized Turk of the Khalji tribe, and his rise ended the monopoly of the Turkish slave nobility.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, जो जलालुद्दीन खिलजी से संबंधित हैं:\n1. 1290 ई. में उसके राज्यारोहण से गुलाम वंश का अंत हो गया।\n2. वह बलबन की भाँति इल्बारी तुर्क अभिजात वर्ग से संबंधित था।\n3. वह दिल्ली का पहला सुल्तान था जिसने यह मत प्रस्तुत किया कि राज्य शासितों के स्वैच्छिक समर्थन पर आधारित होना चाहिए।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "e_hi": "कथन 1 और 3 सही हैं। <b>कथन 2 गलत है</b>: जलालुद्दीन खिलजी कबीले का अफ़गानीकृत तुर्क था और उसके उत्कर्ष से तुर्क गुलाम अमीरों का एकाधिकार समाप्त हुआ।",
+              "o_hi": [
+                "केवल 2",
+                "केवल 1 और 3",
+                "केवल 1 और 2",
+                "केवल 2 और 3"
+              ]
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Ruler/Kingdom raided by Malik Kafur)\nA. Rai Ramachandra\nB. Prataparudradeva\nC. Vira Ballala III\nD. Pandyan kingdom\nList-II (Capital/Region)\n1. Warangal\n2. Devagiri\n3. Dwarasamudra\n4. Madurai",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-4, C-2, D-1",
+                "A-2, B-1, C-3, D-4"
+              ],
+              "a": 3,
+              "e": "Rai Ramachandra (Yadava) – Devagiri (1307); Prataparudradeva (Kakatiya) – Warangal (1309); Vira Ballala III (Hoysala) – Dwarasamudra (1310); Pandyan kingdom – Madurai (1311).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I (मलिक काफूर द्वारा आक्रमण किए गए शासक/राज्य)\nA. राय रामचंद्र\nB. प्रतापरुद्रदेव\nC. वीर बल्लाल तृतीय\nD. पांड्य राज्य\nसूची-II (राजधानी/क्षेत्र)\n1. वारंगल\n2. देवगिरि\n3. द्वारसमुद्र\n4. मदुरै",
+              "e_hi": "राय रामचंद्र (यादव) – देवगिरि (1307); प्रतापरुद्रदेव (काकतीय) – वारंगल (1309); वीर बल्लाल तृतीय (होयसल) – द्वारसमुद्र (1310); पांड्य राज्य – मदुरै (1311)।",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-3, B-4, C-2, D-1",
+                "A-2, B-1, C-3, D-4"
+              ]
+            },
+            {
+              "q": "Consider the following statements about the market regulations of Alauddin Khalji:\n1. The Diwan-i-Riyasat was responsible for supervising the markets and controlling prices.\n2. The cloth market was known as Sarai Adl.\n3. The grain market was headed by a Shahna-i-Mandi, who was checked by independent intelligence agents such as barids and munhiyans.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1, 2 and 3",
+                "1 and 2 only",
+                "2 and 3 only",
+                "1 and 3 only"
+              ],
+              "a": 0,
+              "e": "All three statements are correct: the Diwan-i-Riyasat supervised markets and prices, the cloth market was Sarai Adl, and the Shahna-i-Mandi was monitored by barids and munhiyans.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, जो अलाउद्दीन खिलजी की बाज़ार नियंत्रण व्यवस्था से संबंधित हैं:\n1. दीवान-ए-रियासत बाज़ारों के पर्यवेक्षण और मूल्य नियंत्रण के लिए उत्तरदायी था।\n2. वस्त्र बाज़ार सराय-ए-अदल के नाम से जाना जाता था।\n3. अनाज बाज़ार का प्रमुख शहना-ए-मंडी होता था, जिस पर बरीद और मुन्हियान जैसे स्वतंत्र गुप्तचर निगरानी रखते थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "e_hi": "तीनों कथन सही हैं: दीवान-ए-रियासत बाज़ारों और कीमतों का पर्यवेक्षण करता था, वस्त्र बाज़ार सराय-ए-अदल था तथा शहना-ए-मंडी पर बरीद और मुन्हियान निगरानी रखते थे।",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "केवल 1 और 3"
+              ]
+            },
+            {
+              "q": "Alauddin Khalji besieged Chittor in 1303. Who was the Guhila ruler of Chittor at that time?",
+              "o": [
+                "Hammiradeva",
+                "Rana Kumbha",
+                "Ratnasimha (Ratan Singh)",
+                "Rana Sanga"
+              ],
+              "a": 2,
+              "e": "Alauddin besieged Chittor in 1303 and its ruler was Ratnasimha (Ratan Singh) of the Guhila dynasty. Hammiradeva was the ruler of Ranthambore (1301), while Kumbha and Sanga ruled much later.",
+              "q_hi": "अलाउद्दीन खिलजी ने 1303 ई. में चित्तौड़ की घेराबंदी की। उस समय चित्तौड़ का गुहिल शासक कौन था?",
+              "o_hi": [
+                "हम्मीरदेव",
+                "राणा कुम्भा",
+                "रत्नसिंह (रतन सिंह)",
+                "राणा सांगा"
+              ],
+              "e_hi": "अलाउद्दीन ने 1303 ई. में चित्तौड़ की घेराबंदी की; उस समय गुहिल वंश का रत्नसिंह वहाँ का शासक था। हम्मीरदेव रणथंभौर (1301) के शासक थे, जबकि कुम्भा और सांगा बहुत बाद में हुए।"
+            },
+            {
+              "q": "Consider the following statements about the military and revenue reforms of Alauddin Khalji:\n1. He introduced the system of Dagh (branding of horses) and Huliya (descriptive roll of soldiers).\n2. He paid his soldiers mainly through grain and land assignments rather than in cash.\n3. Charai was a tax on houses, while Gharai was a tax on cattle.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "1 and 2 only",
+                "1, 2 and 3",
+                "1 only"
+              ],
+              "a": 3,
+              "e": "Only statement 1 is correct. <b>Statement 2 is wrong</b>: he started paying soldiers in cash. <b>Statement 3 is wrong</b>: Charai was the tax on cattle (grazing) and Gharai the house tax.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, जो अलाउद्दीन खिलजी के सैन्य एवं राजस्व सुधारों से संबंधित हैं:\n1. उसने दाग़ (घोड़ों को दागना) और हुलिया (सैनिकों का विवरणात्मक रजिस्टर) की प्रणाली आरंभ की।\n2. वह अपने सैनिकों को मुख्यतः नकद के बजाय अनाज और भूमि-अनुदानों के रूप में वेतन देता था।\n3. चराई मकानों पर लगने वाला कर था, जबकि घराई पशुओं पर लगने वाला कर था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "e_hi": "केवल कथन 1 सही है। <b>कथन 2 गलत है</b>: उसने सैनिकों को नकद वेतन देना आरंभ किया। <b>कथन 3 गलत है</b>: चराई पशुओं (चरागाह) पर कर था तथा घराई गृह कर था।",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 1 और 2",
+                "1, 2 और 3",
+                "केवल 1"
+              ]
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Office/Department)\nA. Diwan-i-Mustakhraj\nB. Diwan-i-Riyasat\nC. Diwan-i-Arz\nD. Shahna-i-Mandi\nList-II (Function)\n1. Collection of arrears of revenue\n2. Regulation of markets and prices\n3. Military department\n4. Superintendent of the grain market",
+              "o": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-3, B-2, C-1, D-4"
+              ],
+              "a": 1,
+              "e": "Diwan-i-Mustakhraj dealt with arrears of revenue; Diwan-i-Riyasat regulated markets and prices; Diwan-i-Arz was the military department; Shahna-i-Mandi was the superintendent of the grain market.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I (पद/विभाग)\nA. दीवान-ए-मुस्तख़राज\nB. दीवान-ए-रियासत\nC. दीवान-ए-अर्ज\nD. शहना-ए-मंडी\nसूची-II (कार्य)\n1. राजस्व बकायों की वसूली\n2. बाज़ार और कीमतों का नियमन\n3. सैन्य विभाग\n4. अनाज बाज़ार का अधीक्षक",
+              "e_hi": "दीवान-ए-मुस्तख़राज बकाया राजस्व से, दीवान-ए-रियासत बाज़ार व कीमतों के नियमन से, दीवान-ए-अर्ज सैन्य विभाग से संबंधित था तथा शहना-ए-मंडी अनाज बाज़ार का अधीक्षक था।",
+              "o_hi": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-3, B-2, C-1, D-4"
+              ]
+            },
+            {
+              "q": "Consider the following statements about the campaigns of Alauddin Khalji:\n1. Chittor was captured in 1301 and Ranthambore in 1303.\n2. A Khalji army under Ain-ul-Mulk captured Malwa in 1305.\n3. The first expedition against Devagiri in 1294 was led by Malik Kafur.\nHow many of the above statements are correct?",
+              "o": [
+                "All three",
+                "Only two",
+                "Only one",
+                "None"
+              ],
+              "a": 2,
+              "e": "Only statement 2 is correct. <b>Statement 1 is wrong</b>: Ranthambore fell in 1301 and Chittor in 1303. <b>Statement 3 is wrong</b>: the 1294 Devagiri raid was led by Alauddin himself; Malik Kafur led the Deccan campaigns from 1307.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, जो अलाउद्दीन खिलजी के अभियानों से संबंधित हैं:\n1. चित्तौड़ पर 1301 ई. में तथा रणथंभौर पर 1303 ई. में अधिकार किया गया।\n2. ऐन-उल-मुल्क के नेतृत्व में खिलजी सेना ने 1305 ई. में मालवा पर अधिकार किया।\n3. 1294 ई. में देवगिरि के विरुद्ध पहले अभियान का नेतृत्व मलिक काफूर ने किया।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "e_hi": "केवल कथन 2 सही है। <b>कथन 1 गलत है</b>: रणथंभौर 1301 में और चित्तौड़ 1303 में विजित हुआ। <b>कथन 3 गलत है</b>: 1294 का देवगिरि अभियान स्वयं अलाउद्दीन ने किया था; मलिक काफूर ने 1307 से दक्कन अभियानों का नेतृत्व किया।",
+              "o_hi": [
+                "सभी तीन",
+                "केवल दो",
+                "केवल एक",
+                "कोई नहीं"
+              ]
+            },
+            {
+              "q": "Jalaluddin Khalji ascended the throne in 1290 after killing which last ruler of the Slave dynasty?",
+              "o": [
+                "Kaiqubad",
+                "Nasiruddin Mahmud",
+                "Aram Shah",
+                "Kaimurs"
+              ],
+              "a": 3,
+              "e": "After Balban, Kaiqubad was succeeded by his infant son Kaimurs; Firoz (Jalaluddin Khalji) murdered Kaimurs in 1290 and ended the Slave dynasty.",
+              "q_hi": "जलालुद्दीन खिलजी ने 1290 ई. में गुलाम वंश के किस अंतिम शासक की हत्या करके सिंहासन प्राप्त किया?",
+              "o_hi": [
+                "कैकुबाद",
+                "नासिरुद्दीन महमूद",
+                "आरामशाह",
+                "कैमूर्स"
+              ],
+              "e_hi": "बलबन के बाद कैकुबाद गद्दी पर बैठा और उसके बाद उसका अल्पवयस्क पुत्र कैमूर्स; फ़िरोज़ (जलालुद्दीन खिलजी) ने 1290 ई. में कैमूर्स की हत्या कर गुलाम वंश का अंत किया।"
+            }
+          ],
+          "test3": [
+            {
+              "q": "Consider the following statements about Muhammad bin Tughlaq's administrative experiments:\n1. In 1327 he ordered the transfer of the capital from Delhi to Devagiri, which was renamed Daulatabad.\n2. He introduced token currency in the form of bronze (copper) coins.\n3. He set up a separate agriculture department, Diwan-i-Kohi, to promote cultivation.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 2 only",
+                "1, 2 and 3",
+                "2 and 3 only"
+              ],
+              "a": 2,
+              "e": "All three statements are correct: the capital was shifted to Devagiri/Daulatabad in 1327, token bronze coins were issued, and Diwan-i-Kohi was created for agriculture.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, मुहम्मद बिन तुगलक के प्रशासनिक प्रयोगों के संबंध में:\n1. 1327 ई. में उसने राजधानी को दिल्ली से देवगिरि स्थानांतरित करने का आदेश दिया, जिसका नाम बदलकर दौलताबाद कर दिया गया।\n2. उसने कांसे (तांबे) के सिक्कों के रूप में सांकेतिक मुद्रा चलाई।\n3. उसने कृषि को बढ़ावा देने के लिए एक पृथक कृषि विभाग, दीवान-ए-कोही, की स्थापना की।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 2",
+                "1, 2 और 3",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "तीनों कथन सही हैं: 1327 ई. में राजधानी देवगिरि/दौलताबाद स्थानांतरित की गई, कांसे की सांकेतिक मुद्रा जारी की गई तथा कृषि के लिए दीवान-ए-कोही बनाया गया।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I\nA. Diwan-i-Bandagan\nB. Token currency\nC. Founding of Agra (1504)\nD. Title of Rayat-i-Ala\nList-II\n1. Sikandar Lodi\n2. Firoz Shah Tughlaq\n3. Muhammad bin Tughlaq\n4. Khizr Khan",
+              "o": [
+                "A-2, B-3, C-1, D-4",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-4, D-1",
+                "A-1, B-3, C-2, D-4"
+              ],
+              "a": 0,
+              "e": "<b>A-2</b> (department for slaves' welfare under Firoz), <b>B-3</b> (Muhammad bin Tughlaq's bronze coins), <b>C-1</b> (Agra founded by Sikandar Lodi), <b>D-4</b> (Khizr Khan ruled as Rayat-i-Ala, not Sultan).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट से सही उत्तर चुनिए:\nसूची-I\nA. दीवान-ए-बंदगान\nB. सांकेतिक मुद्रा\nC. आगरा की स्थापना (1504)\nD. रैयत-ए-आला की उपाधि\nसूची-II\n1. सिकंदर लोदी\n2. फिरोजशाह तुगलक\n3. मुहम्मद बिन तुगलक\n4. खिज्र खाँ",
+              "o_hi": [
+                "A-2, B-3, C-1, D-4",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-4, D-1",
+                "A-1, B-3, C-2, D-4"
+              ],
+              "e_hi": "<b>A-2</b> (दासों के कल्याण का विभाग फिरोज के काल में), <b>B-3</b> (मुहम्मद बिन तुगलक की कांसे की मुद्रा), <b>C-1</b> (आगरा की स्थापना सिकंदर लोदी ने की), <b>D-4</b> (खिज्र खाँ ने सुल्तान नहीं, बल्कि रैयत-ए-आला की उपाधि से शासन किया)।"
+            },
+            {
+              "q": "Consider the following statements about Firoz Shah Tughlaq:\n1. He established a separate department, Diwan-i-Bandagan, to look after the welfare of slaves.\n2. His major military campaign was against Sind in 1362, after which its ruler agreed to pay tribute.\n3. He exempted Brahmins from the payment of jizya.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "All three",
+                "None"
+              ],
+              "a": 1,
+              "e": "Statements 1 and 2 are correct. Statement 3 is wrong: Firoz imposed jizya and even Brahmins were compelled to pay it.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, फिरोजशाह तुगलक के संबंध में:\n1. उसने दासों के कल्याण की देखभाल के लिए एक पृथक विभाग, दीवान-ए-बंदगान, की स्थापना की।\n2. उसका प्रमुख सैन्य अभियान 1362 ई. में सिंध के विरुद्ध था, जिसके बाद वहाँ के शासक ने कर देना स्वीकार किया।\n3. उसने ब्राह्मणों को जजिया के भुगतान से छूट दी थी।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं। कथन 3 गलत है: फिरोज ने जजिया लगाया और ब्राह्मणों को भी इसे चुकाने के लिए बाध्य किया गया।"
+            },
+            {
+              "q": "The failure of Muhammad bin Tughlaq's token currency experiment is mainly attributed to:",
+              "o": [
+                "Shortage of copper in the empire",
+                "Refusal of foreign merchants to trade with India",
+                "Large-scale forgery of the token coins which the government could not prevent",
+                "Immediate withdrawal of silver tanka from circulation by the Sultan"
+              ],
+              "a": 2,
+              "e": "People minted fake token coins at home, the government could not stop it, and it finally had to redeem the token coins for gold and silver coins, causing heavy loss to the treasury.",
+              "q_hi": "निम्नलिखित में से कौन-सा मुहम्मद बिन तुगलक की सांकेतिक मुद्रा के प्रयोग की विफलता का मुख्य कारण माना जाता है?",
+              "o_hi": [
+                "साम्राज्य में तांबे की कमी",
+                "विदेशी व्यापारियों द्वारा भारत से व्यापार करने से इनकार",
+                "सांकेतिक सिक्कों की बड़े पैमाने पर जालसाजी, जिसे सरकार रोक नहीं सकी",
+                "सुल्तान द्वारा चाँदी के टंका को तत्काल प्रचलन से हटा लेना"
+              ],
+              "e_hi": "लोगों ने घरों में नकली सांकेतिक सिक्के ढाल लिए, सरकार इसे रोक न सकी और अंततः उसे इन सिक्कों के बदले सोने-चाँदी के सिक्के देने पड़े, जिससे राजकोष को भारी हानि हुई।"
+            },
+            {
+              "q": "Consider the following statements about Timur's invasion and the Sayyid dynasty:\n1. Timur invaded India in 1398 when Firoz Shah Tughlaq was the reigning Sultan of Delhi.\n2. After capturing Delhi in 1414, Khizr Khan assumed the title of Sultan.\n3. Khizr Khan had been appointed by Timur as the ruler of Multan.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "3 only",
+                "1 only",
+                "1 and 3 only",
+                "2 only"
+              ],
+              "a": 0,
+              "e": "Only statement 3 is correct. Firoz had died in 1388; Timur invaded during the reign of Nasiruddin Mahmud Tughlaq. Khizr Khan did not take the title of Sultan; he ruled as Rayat-i-Ala (nominally a Timurid deputy).",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, तैमूर के आक्रमण और सैयद वंश के संबंध में:\n1. तैमूर ने 1398 ई. में भारत पर आक्रमण किया, जब फिरोजशाह तुगलक दिल्ली का शासनरत सुल्तान था।\n2. 1414 ई. में दिल्ली पर अधिकार करने के बाद खिज्र खाँ ने सुल्तान की उपाधि धारण की।\n3. खिज्र खाँ को तैमूर ने मुल्तान का शासक नियुक्त किया था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 3",
+                "केवल 1",
+                "केवल 1 और 3",
+                "केवल 2"
+              ],
+              "e_hi": "केवल कथन 3 सही है। फिरोज की मृत्यु 1388 ई. में हो चुकी थी; तैमूर ने नासिरुद्दीन महमूद तुगलक के शासनकाल में आक्रमण किया। खिज्र खाँ ने सुल्तान की उपाधि नहीं ली; उसने रैयत-ए-आला के रूप में शासन किया।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I\nA. Timur\nB. Ibn Battuta\nC. Daulat Khan Lodi\nD. Khizr Khan\nList-II\n1. Invaded India in 1398 and sacked Delhi\n2. Served as qazi in the court of Muhammad bin Tughlaq\n3. Governor of Punjab who invited Babur to invade India\n4. Founder of the Sayyid dynasty",
+              "o": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-3, C-2, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-1, B-2, C-4, D-3"
+              ],
+              "a": 2,
+              "e": "Timur sacked Delhi in 1398; Ibn Battuta served as a qazi under Muhammad bin Tughlaq; Daulat Khan Lodi, governor of Punjab, invited Babur; Khizr Khan founded the Sayyid dynasty.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट से सही उत्तर चुनिए:\nसूची-I\nA. तैमूर\nB. इब्न बतूता\nC. दौलत खाँ लोदी\nD. खिज्र खाँ\nसूची-II\n1. 1398 ई. में भारत पर आक्रमण किया और दिल्ली को लूटा\n2. मुहम्मद बिन तुगलक के दरबार में काजी के रूप में कार्य किया\n3. पंजाब का गवर्नर, जिसने बाबर को भारत पर आक्रमण के लिए आमंत्रित किया\n4. सैयद वंश का संस्थापक",
+              "o_hi": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-3, C-2, D-4",
+                "A-1, B-2, C-3, D-4",
+                "A-1, B-2, C-4, D-3"
+              ],
+              "e_hi": "तैमूर ने 1398 ई. में दिल्ली को लूटा; इब्न बतूता मुहम्मद बिन तुगलक के अधीन काजी रहा; पंजाब के गवर्नर दौलत खाँ लोदी ने बाबर को आमंत्रित किया; खिज्र खाँ ने सैयद वंश की स्थापना की।"
+            },
+            {
+              "q": "Consider the following statements about the Lodi dynasty:\n1. Bahlol Lodi founded the Lodi dynasty, the first dynasty of Delhi headed by Afghans.\n2. The city of Agra was founded by Bahlol Lodi as his capital.\n3. Babur defeated Ibrahim Lodi in the Second Battle of Panipat in 1526.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 only",
+                "3 only",
+                "1 and 3 only",
+                "1 only"
+              ],
+              "a": 3,
+              "e": "Only statement 1 is correct. Agra was founded by Sikandar Lodi (1504), and the 1526 battle was the First Battle of Panipat (the second was in 1556).",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, लोदी वंश के संबंध में:\n1. बहलोल लोदी ने लोदी वंश की स्थापना की, जो अफगानों के नेतृत्व वाला दिल्ली का प्रथम वंश था।\n2. आगरा नगर की स्थापना बहलोल लोदी ने अपनी राजधानी के रूप में की थी।\n3. बाबर ने 1526 ई. में पानीपत के द्वितीय युद्ध में इब्राहिम लोदी को पराजित किया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2",
+                "केवल 3",
+                "केवल 1 और 3",
+                "केवल 1"
+              ],
+              "e_hi": "केवल कथन 1 सही है। आगरा की स्थापना सिकंदर लोदी (1504 ई.) ने की थी तथा 1526 ई. का युद्ध पानीपत का प्रथम युद्ध था (द्वितीय युद्ध 1556 ई. में हुआ)।"
+            },
+            {
+              "q": "The Tarikh-i-Mubarak Shahi, a chronicle that claims the founder of the Sayyid dynasty to be a descendant of the Prophet, was written by:",
+              "o": [
+                "Ziauddin Barani",
+                "Yahya bin Ahmad Sirhindi",
+                "Shams-i-Siraj Afif",
+                "Isami"
+              ],
+              "a": 1,
+              "e": "Yahya bin Ahmad Sirhindi wrote the Tarikh-i-Mubarak Shahi, the main source for the Sayyid dynasty; Barani and Afif wrote on the earlier Sultans, and Isami wrote the Futuh-us-Salatin.",
+              "q_hi": "तारीख-ए-मुबारकशाही, जिसमें सैयद वंश के संस्थापक को पैगंबर का वंशज बताया गया है, किसकी रचना है?",
+              "o_hi": [
+                "जियाउद्दीन बरनी",
+                "याहिया बिन अहमद सरहिंदी",
+                "शम्स-ए-सिराज अफीफ",
+                "इसामी"
+              ],
+              "e_hi": "तारीख-ए-मुबारकशाही के रचयिता याहिया बिन अहमद सरहिंदी हैं, जो सैयद वंश का मुख्य स्रोत है; बरनी और अफीफ ने पूर्ववर्ती सुल्तानों पर लिखा तथा इसामी ने फुतूह-उस-सलातीन लिखी।"
+            },
+            {
+              "q": "Consider the following statements about Ghiyasuddin Tughlaq:\n1. He ascended the throne after defeating the Khalji Sultan Qutbuddin Mubarak Shah.\n2. He founded the fortified city of Tughlaqabad near Delhi.\n3. He died in 1325 at Afghanpur near Delhi when a wooden pavilion collapsed.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "1 and 2 only",
+                "1 only",
+                "1, 2 and 3"
+              ],
+              "a": 0,
+              "e": "Statements 2 and 3 are correct. Statement 1 is wrong: Ghazi Malik came to power by defeating Khusrau Khan (Nasiruddin Khusrau Shah), who had killed Qutbuddin Mubarak.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए, गयासुद्दीन तुगलक के संबंध में:\n1. वह खल्जी सुल्तान कुतुबुद्दीन मुबारकशाह को पराजित करके सिंहासन पर बैठा।\n2. उसने दिल्ली के निकट तुगलकाबाद नामक दुर्गबद्ध नगर की स्थापना की।\n3. 1325 ई. में दिल्ली के निकट अफगानपुर में लकड़ी का मंडप गिरने से उसकी मृत्यु हो गई।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 1 और 2",
+                "केवल 1",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 2 और 3 सही हैं। कथन 1 गलत है: गाजी मलिक ने खुसरो खाँ (नासिरुद्दीन खुसरो शाह) को पराजित करके सत्ता पाई थी, जिसने कुतुबुद्दीन मुबारक की हत्या की थी।"
+            },
+            {
+              "q": "Which of the following Delhi Sultans appointed the Moroccan traveller Ibn Battuta as a qazi (judge) at his court?",
+              "o": [
+                "Alauddin Khalji",
+                "Firoz Shah Tughlaq",
+                "Ghiyasuddin Tughlaq",
+                "Muhammad bin Tughlaq"
+              ],
+              "a": 3,
+              "e": "Ibn Battuta reached India around 1333 and was appointed qazi of Delhi by Muhammad bin Tughlaq, who later sent him as an envoy to China.",
+              "q_hi": "मोरक्को के यात्री इब्न बतूता को निम्नलिखित में से किस दिल्ली सुल्तान ने अपने दरबार में काजी (न्यायाधीश) नियुक्त किया था?",
+              "o_hi": [
+                "अलाउद्दीन खल्जी",
+                "फिरोजशाह तुगलक",
+                "गयासुद्दीन तुगलक",
+                "मुहम्मद बिन तुगलक"
+              ],
+              "e_hi": "इब्न बतूता लगभग 1333 ई. में भारत पहुँचा और मुहम्मद बिन तुगलक ने उसे दिल्ली का काजी नियुक्त किया; बाद में सुल्तान ने उसे राजदूत बनाकर चीन भेजा।"
+            }
+          ],
+          "test4": [
+            {
+              "q": "Consider the following statements about Balban:\n1. Balban created the Chihalgani (the Group of Forty nobles) to curb the power of the Turkish nobility.\n2. Balban reorganised the military department by setting up the Diwan-i-Arz.\n3. Balban introduced Persian court practices such as Sijda and Paibos and claimed to rule as the representative of God on earth.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 1,
+              "e": "<b>Statement 1 is wrong:</b> the Chihalgani was created by Iltutmish; Balban broke its power. Statements 2 and 3 are correct: Balban set up the Diwan-i-Arz, introduced Sijda, Paibos and Nauroz, and called himself Nib-i-Khuda (God's deputy) with a theory of kingship.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए बलबन के संबंध में:\n1. बलबन ने तुर्की अमीरों की शक्ति पर अंकुश लगाने के लिए चिहलगानी (चालीस अमीरों का समूह) की स्थापना की।\n2. बलबन ने दीवान-ए-अर्ज़ की स्थापना कर सैन्य विभाग का पुनर्गठन किया।\n3. बलबन ने सिजदा और पाइबोस जैसी फ़ारसी दरबारी प्रथाएँ आरंभ कीं और स्वयं को पृथ्वी पर ईश्वर का प्रतिनिधि होने का दावा किया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "केवल 1 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "<b>कथन 1 गलत है:</b> चिहलगानी की स्थापना इल्तुतमिश ने की थी; बलबन ने इसकी शक्ति नष्ट की। कथन 2 और 3 सही हैं: बलबन ने दीवान-ए-अर्ज़ की स्थापना की, सिजदा, पाइबोस और नौरोज़ आरंभ किए तथा स्वयं को नायब-ए-ख़ुदा (ईश्वर का प्रतिनिधि) घोषित कर राजत्व का सिद्धांत प्रस्तुत किया।"
+            },
+            {
+              "q": "In the administration of the Delhi Sultanate, which officer functioned as the Auditor General under the Diwan-i-Wizarat?",
+              "o": [
+                "Majmuadar",
+                "Mushrif-i-Mamalik",
+                "Mustaufi-i-Mamalik",
+                "Dabir-i-Khas"
+              ],
+              "a": 2,
+              "e": "<b>Mustaufi-i-Mamalik</b> was the Auditor General, whereas the Mushrif-i-Mamalik was the Accountant General, the Majmuadar kept records of loans and balances, and the Dabir-i-Khas headed the correspondence department.",
+              "q_hi": "दिल्ली सल्तनत के प्रशासन में दीवान-ए-विज़ारत के अंतर्गत महालेखा परीक्षक (ऑडिटर जनरल) के रूप में कौन-सा अधिकारी कार्य करता था?",
+              "o_hi": [
+                "मजमुआदार",
+                "मुशरिफ़-ए-मामालिक",
+                "मुस्तौफ़ी-ए-मामालिक",
+                "दबीर-ए-ख़ास"
+              ],
+              "e_hi": "<b>मुस्तौफ़ी-ए-मामालिक</b> महालेखा परीक्षक था, जबकि मुशरिफ़-ए-मामालिक महालेखाकार था, मजमुआदार ऋण और शेष राशि का लेखा रखता था तथा दबीर-ए-ख़ास पत्राचार विभाग का प्रमुख था।"
+            },
+            {
+              "q": "Consider the following statements about the iqta system in the Delhi Sultanate:\n1. The iqta system was introduced in India by Alauddin Khalji.\n2. Iqtas were granted as hereditary holdings that passed from a muqti to his son.\n3. A muqti could keep the entire revenue of his iqta without any obligation to maintain troops or remit any surplus to the centre.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 2 only",
+                "2 and 3 only",
+                "None of the statements given above"
+              ],
+              "a": 3,
+              "e": "<b>All three statements are wrong.</b> Iltutmish introduced the iqta system in the Sultanate; iqtas were generally transferable and non-hereditary; a muqti had to meet his own salary and the cost of his troops from the revenue and remit the surplus (fawazil) to the treasury.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए दिल्ली सल्तनत की इक़्ता प्रणाली के संबंध में:\n1. इक़्ता प्रणाली भारत में अलाउद्दीन ख़िलजी द्वारा आरंभ की गई।\n2. इक़्ता वंशानुगत जोत के रूप में दिए जाते थे, जो मुक़्ती से उसके पुत्र को प्राप्त होते थे।\n3. मुक़्ती अपने इक़्ता की संपूर्ण आय अपने पास रख सकता था और उस पर सेना रखने या केंद्र को अधिशेष भेजने का कोई दायित्व नहीं था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "<b>तीनों कथन गलत हैं।</b> सल्तनत में इक़्ता प्रणाली इल्तुतमिश ने आरंभ की; इक़्ता सामान्यतः हस्तांतरणीय और अवंशानुगत होते थे; मुक़्ती को आय से अपना वेतन तथा सेना का व्यय पूरा करना होता था और अधिशेष (फ़वाज़िल) राजकोष को भेजना होता था।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Officer/Department head)\nA. Mustaufi-i-Mamalik\nB. Majmuadar\nC. Ariz-i-Mamalik\nD. Dabir-i-Khas\nList-II (Function)\n1. Head of the department of correspondence (Diwan-i-Insha)\n2. Auditor General\n3. Head of the military department (Diwan-i-Arz)\n4. Keeper of loans and balances from the treasury\nCode:",
+              "o": [
+                "A-2, B-4, C-3, D-1",
+                "A-1, B-4, C-3, D-2",
+                "A-2, B-3, C-4, D-1",
+                "A-4, B-2, C-3, D-1"
+              ],
+              "a": 0,
+              "e": "Mustaufi-i-Mamalik – Auditor General; Majmuadar – keeper of loans and balances; Ariz-i-Mamalik – head of Diwan-i-Arz (military); Dabir-i-Khas – head of Diwan-i-Insha (correspondence). Hence A-2, B-4, C-3, D-1.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I (अधिकारी/विभागाध्यक्ष)\nA. मुस्तौफ़ी-ए-मामालिक\nB. मजमुआदार\nC. आरिज़-ए-मामालिक\nD. दबीर-ए-ख़ास\nसूची-II (कार्य)\n1. पत्राचार विभाग (दीवान-ए-इंशा) का प्रमुख\n2. महालेखा परीक्षक\n3. सैन्य विभाग (दीवान-ए-अर्ज़) का प्रमुख\n4. राजकोष से ऋण और शेष राशि का रखवाला\nकूट:",
+              "o_hi": [
+                "A-2, B-4, C-3, D-1",
+                "A-1, B-4, C-3, D-2",
+                "A-2, B-3, C-4, D-1",
+                "A-4, B-2, C-3, D-1"
+              ],
+              "e_hi": "मुस्तौफ़ी-ए-मामालिक – महालेखा परीक्षक; मजमुआदार – ऋण और शेष राशि का रखवाला; आरिज़-ए-मामालिक – दीवान-ए-अर्ज़ (सैन्य विभाग) का प्रमुख; दबीर-ए-ख़ास – दीवान-ए-इंशा (पत्राचार) का प्रमुख। अतः A-2, B-4, C-3, D-1।"
+            },
+            {
+              "q": "Consider the following statements about foreign travellers who visited India:\n1. Ibn Battuta, the traveller from Morocco, visited India during the reign of Firuz Shah Tughlaq.\n2. Al-Biruni, who came to India in the time of Mahmud of Ghazni, wrote the Kitab-ul-Hind.\n3. Abdur Razzaq, a Portuguese traveller, visited the Vijayanagara empire during the reign of Krishnadeva Raya.\nHow many of the above statements are correct?",
+              "o": [
+                "None",
+                "Only two",
+                "Only one",
+                "All three"
+              ],
+              "a": 2,
+              "e": "<b>Only statement 2 is correct.</b> Ibn Battuta came during Muhammad bin Tughlaq's reign (not Firuz Shah's), and Abdur Razzaq was a Persian envoy who visited Vijayanagara in 1443-44 under the Sangama ruler Deva Raya II; Krishnadeva Raya was visited by the Portuguese Domingo Paes.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए भारत आने वाले विदेशी यात्रियों के संबंध में:\n1. मोरक्को के यात्री इब्न बतूता फ़िरोज़ शाह तुग़लक़ के शासनकाल में भारत आए।\n2. महमूद ग़ज़नवी के समय भारत आए अल-बिरूनी ने 'किताब-उल-हिंद' की रचना की।\n3. पुर्तगाली यात्री अब्दुर रज़्ज़ाक़ ने कृष्णदेव राय के शासनकाल में विजयनगर साम्राज्य की यात्रा की।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "कोई नहीं",
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन"
+              ],
+              "e_hi": "<b>केवल कथन 2 सही है।</b> इब्न बतूता मुहम्मद बिन तुग़लक़ के शासनकाल में आए थे (फ़िरोज़ शाह के नहीं), और अब्दुर रज़्ज़ाक़ फ़ारसी राजदूत था जिसने 1443-44 में संगम वंश के देवराय द्वितीय के समय विजयनगर की यात्रा की; कृष्णदेव राय के समय पुर्तगाली डोमिंगो पेस आया था।"
+            },
+            {
+              "q": "The work 'Muruj-ul-Zahab', which gives an extensive account of India, was written by which Arab traveller?",
+              "o": [
+                "Al-Masudi",
+                "Al-Biruni",
+                "Ibn Battuta",
+                "Marco Polo"
+              ],
+              "a": 0,
+              "e": "<b>Al-Masudi</b> (c. 896-956 CE) wrote Muruj-ul-Zahab. Al-Biruni wrote Kitab-ul-Hind, Ibn Battuta's account is the Rehla, and Marco Polo's is The Travels of Marco Polo.",
+              "q_hi": "भारत का विस्तृत वर्णन करने वाली कृति 'मुरुज-उल-ज़हब' किस अरब यात्री द्वारा लिखी गई थी?",
+              "o_hi": [
+                "अल-मसूदी",
+                "अल-बिरूनी",
+                "इब्न बतूता",
+                "मार्को पोलो"
+              ],
+              "e_hi": "<b>अल-मसूदी</b> (लगभग 896-956 ई.) ने मुरुज-उल-ज़हब लिखी। अल-बिरूनी ने किताब-उल-हिंद लिखी, इब्न बतूता का वृत्तांत रिहला है तथा मार्को पोलो का वृत्तांत 'द ट्रैवल्स ऑफ़ मार्को पोलो' है।"
+            },
+            {
+              "q": "Consider the following statements about the departments of the Delhi Sultanate's administration:\n1. The Diwan-i-Arz, the military department, was headed by the Dabir-i-Khas.\n2. The Mustaufi-i-Mamalik was the officer in charge of collecting arrears of revenue.\n3. The Diwan-i-Insha, the department of correspondence, was headed by the Dabir-i-Khas.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "3 only",
+                "1 only",
+                "1 and 2 only"
+              ],
+              "a": 1,
+              "e": "<b>Only statement 3 is correct.</b> The Diwan-i-Arz was headed by the Ariz-i-Mamalik, and the Mustaufi-i-Mamalik was the Auditor General; arrears of revenue were handled by the Diwan-i-Mustakhraj.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए दिल्ली सल्तनत के प्रशासन के विभागों के संबंध में:\n1. सैन्य विभाग दीवान-ए-अर्ज़ का प्रमुख दबीर-ए-ख़ास होता था।\n2. मुस्तौफ़ी-ए-मामालिक राजस्व के बकाये की वसूली का प्रभारी अधिकारी था।\n3. पत्राचार विभाग दीवान-ए-इंशा का प्रमुख दबीर-ए-ख़ास होता था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 3",
+                "केवल 1",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "<b>केवल कथन 3 सही है।</b> दीवान-ए-अर्ज़ का प्रमुख आरिज़-ए-मामालिक होता था तथा मुस्तौफ़ी-ए-मामालिक महालेखा परीक्षक था; राजस्व के बकाये का कार्य दीवान-ए-मुस्तख़राज देखता था।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Traveller)\nA. Al-Masudi\nB. Ibn Battuta\nC. Marco Polo\nD. Abdur Razzaq\nList-II (Associated aspect)\n1. Persian traveller who visited Vijayanagara in 1443-44\n2. Muruj-ul-Zahab\n3. Rehla\n4. Visited the Kakatiya kingdom during the reign of Rudramadevi\nCode:",
+              "o": [
+                "A-3, B-2, C-4, D-1",
+                "A-2, B-3, C-1, D-4",
+                "A-4, B-3, C-2, D-1",
+                "A-2, B-3, C-4, D-1"
+              ],
+              "a": 3,
+              "e": "Al-Masudi wrote Muruj-ul-Zahab; Ibn Battuta wrote the Rehla; Marco Polo visited the Kakatiya kingdom in Rudramadevi's time; Abdur Razzaq was the Persian traveller at Vijayanagara in 1443-44. Hence A-2, B-3, C-4, D-1.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I (यात्री)\nA. अल-मसूदी\nB. इब्न बतूता\nC. मार्को पोलो\nD. अब्दुर रज़्ज़ाक़\nसूची-II (संबंधित पक्ष)\n1. फ़ारसी यात्री जिसने 1443-44 में विजयनगर की यात्रा की\n2. मुरुज-उल-ज़हब\n3. रिहला\n4. रुद्रमादेवी के शासनकाल में काकतीय राज्य की यात्रा की\nकूट:",
+              "o_hi": [
+                "A-3, B-2, C-4, D-1",
+                "A-2, B-3, C-1, D-4",
+                "A-4, B-3, C-2, D-1",
+                "A-2, B-3, C-4, D-1"
+              ],
+              "e_hi": "अल-मसूदी ने मुरुज-उल-ज़हब लिखी; इब्न बतूता ने रिहला लिखी; मार्को पोलो ने रुद्रमादेवी के समय काकतीय राज्य की यात्रा की; अब्दुर रज़्ज़ाक़ 1443-44 में विजयनगर आने वाला फ़ारसी यात्री था। अतः A-2, B-3, C-4, D-1।"
+            },
+            {
+              "q": "Consider the following statements about architecture and culture under the Delhi Sultanate:\n1. Amir Khusrau was a disciple of Shaikh Nizamuddin Auliya of the Chishti order.\n2. The construction of the Qutb Minar was begun by Qutbuddin Aibak and completed by Iltutmish.\n3. The Alai Darwaza in the Qutb complex was built by Alauddin Khalji.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1, 2 and 3",
+                "1 and 2 only",
+                "2 and 3 only",
+                "1 and 3 only"
+              ],
+              "a": 0,
+              "e": "<b>All three statements are correct.</b> Amir Khusrau was the favourite disciple of Nizamuddin Auliya; the Qutb Minar was begun by Aibak and completed by Iltutmish; the Alai Darwaza (1311) was built by Alauddin Khalji.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए दिल्ली सल्तनत के काल की स्थापत्य कला और संस्कृति के संबंध में:\n1. अमीर ख़ुसरो चिश्ती सिलसिले के शेख़ निज़ामुद्दीन औलिया के शिष्य थे।\n2. क़ुतुबमीनार का निर्माण क़ुतुबुद्दीन ऐबक ने आरंभ कराया और इल्तुतमिश ने पूरा किया।\n3. क़ुतुब परिसर में स्थित अलाई दरवाज़ा अलाउद्दीन ख़िलजी द्वारा बनवाया गया था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "1, 2 और 3",
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "केवल 1 और 3"
+              ],
+              "e_hi": "<b>तीनों कथन सही हैं।</b> अमीर ख़ुसरो निज़ामुद्दीन औलिया के प्रिय शिष्य थे; क़ुतुबमीनार को ऐबक ने आरंभ किया और इल्तुतमिश ने पूरा किया; अलाई दरवाज़ा (1311 ई.) अलाउद्दीन ख़िलजी ने बनवाया।"
+            },
+            {
+              "q": "Ibn Battuta, the Moroccan traveller, was appointed by Muhammad bin Tughlaq to which post in Delhi?",
+              "o": [
+                "Wazir of the Sultanate",
+                "Sadr-us-Sudur (head of religious dept.)",
+                "Qazi (chief judge) of Delhi",
+                "Muqti of Multan province"
+              ],
+              "a": 2,
+              "e": "Ibn Battuta, author of the <b>Rehla</b>, was made the Qazi (judge) of Delhi by Muhammad bin Tughlaq and was later sent as an envoy to China.",
+              "q_hi": "मोरक्को के यात्री इब्न बतूता को मुहम्मद बिन तुग़लक़ ने दिल्ली में किस पद पर नियुक्त किया था?",
+              "o_hi": [
+                "सल्तनत का वज़ीर",
+                "सदर-उस-सुदूर (धार्मिक विभाग का प्रमुख)",
+                "दिल्ली का क़ाज़ी (मुख्य न्यायाधीश)",
+                "मुल्तान प्रांत का मुक़्ती"
+              ],
+              "e_hi": "<b>रिहला</b> के लेखक इब्न बतूता को मुहम्मद बिन तुग़लक़ ने दिल्ली का क़ाज़ी (न्यायाधीश) नियुक्त किया और बाद में उन्हें दूत बनाकर चीन भेजा।"
+            }
+          ]
+        },
+        "title_hi": "दिल्ली सल्तनत",
+        "desc_hi": "अरब, गज़नवी एवं गोरी आक्रमण; गुलाम, खिलजी, तुगलक, सैयद एवं लोदी वंश; प्रशासन एवं विदेशी यात्री"
+      },
+      {
+        "id": "am_important_kingdoms",
+        "title": "Important Kingdoms of North and South India",
+        "desc": "Pratiharas, Palas, Rashtrakutas, Pallavas, Cholas, Kakatiyas, Vijayanagara and Bahamani kingdoms",
+        "questions": {
+          "test1": [
+            {
+              "q": "Consider the following statements about the Gurjara-Pratiharas:\n1. Nagabhata I defended western India against the Arab invasions.\n2. Mihira Bhoja recovered Kannauj, which remained the Pratihara capital for almost a century.\n3. Mihira Bhoja, a devotee of Shiva, adopted the title 'Adivaraha'.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1 and 2 only",
+                "1, 2 and 3"
+              ],
+              "a": 2,
+              "e": "Statements 1 and 2 are correct. Statement 3 is wrong: Mihira Bhoja was a devotee of <b>Vishnu</b>, which is why he took the title 'Adivaraha' (the boar incarnation).",
+              "q_hi": "गुर्जर-प्रतिहारों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. नागभट्ट प्रथम ने पश्चिमी भारत की अरब आक्रमणों से रक्षा की।\n2. मिहिर भोज ने कन्नौज को पुनः प्राप्त किया, जो लगभग एक शताब्दी तक प्रतिहार साम्राज्य की राजधानी बना रहा।\n3. मिहिर भोज, जो शिव के उपासक थे, ने 'आदिवराह' की उपाधि धारण की।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "केवल 1 और 2",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं। कथन 3 गलत है: मिहिर भोज <b>विष्णु</b> के उपासक थे, इसीलिए उन्होंने 'आदिवराह' (वराह अवतार) की उपाधि धारण की।"
+            },
+            {
+              "q": "In the accounts of the Arab traveller al-Masudi, the king 'Balhara' (Vallabharaja), described as the greatest king of India, belonged to which dynasty?",
+              "o": [
+                "Gurjara-Pratihara",
+                "Pala",
+                "Chalukya of Badami",
+                "Rashtrakuta"
+              ],
+              "a": 3,
+              "e": "Al-Masudi called the Rashtrakuta king <b>Balhara</b> (Vallabharaja) the greatest king of India, whose suzerainty most Indian rulers accepted. He called the Pratihara kingdom al-Juzr.",
+              "q_hi": "अरब यात्री अल-मसूदी के विवरण में 'बल्हरा' (वल्लभराज) नामक राजा, जिसे भारत का सबसे महान शासक बताया गया है, किस राजवंश का था?",
+              "o_hi": [
+                "गुर्जर-प्रतिहार",
+                "पाल",
+                "बादामी के चालुक्य",
+                "राष्ट्रकूट"
+              ],
+              "e_hi": "अल-मसूदी ने राष्ट्रकूट राजा <b>बल्हरा</b> (वल्लभराज) को भारत का सबसे महान राजा बताया, जिसकी अधीनता अधिकांश भारतीय शासक स्वीकार करते थे। उसने प्रतिहार राज्य को 'अल-जुज़्र' कहा।"
+            },
+            {
+              "q": "Consider the following statements about the Rashtrakutas:\n1. The Kannauj expedition in which Vatsaraja and Dharmapala were defeated was led by Govinda III.\n2. The Kailasanath temple at Ellora was built by Dantidurga.\n3. Amoghavarsha, a follower of Vaishnavism, wrote the Kavirajamarga.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "None of the statements given above",
+                "1 only",
+                "2 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 0,
+              "e": "All three statements are wrong. The Kannauj expedition defeating Vatsaraja and Dharmapala was by <b>Dhruva</b>; the Kailasanath temple was built by <b>Krishna I</b>; Amoghavarsha was a follower of <b>Jainism</b>.",
+              "q_hi": "राष्ट्रकूटों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. जिस कन्नौज अभियान में वत्सराज और धर्मपाल पराजित हुए, उसका नेतृत्व गोविंद तृतीय ने किया था।\n2. एलोरा का कैलाशनाथ मंदिर दंतिदुर्ग ने बनवाया था।\n3. अमोघवर्ष, जो वैष्णव धर्म के अनुयायी थे, ने कविराजमार्ग की रचना की।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "ऊपर दिए गए कथनों में से कोई नहीं",
+                "केवल 1",
+                "केवल 2 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "तीनों कथन गलत हैं। वत्सराज और धर्मपाल को हराने वाला कन्नौज अभियान <b>ध्रुव</b> ने किया था; कैलाशनाथ मंदिर <b>कृष्ण प्रथम</b> ने बनवाया; अमोघवर्ष <b>जैन धर्म</b> के अनुयायी थे।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Ruler)\nA. Mihira Bhoja\nB. Devapala\nC. Dhruva\nD. Krishna I\nList-II (Achievement)\n1. Built the Kailasanath temple at Ellora\n2. Defeated the Pratihara king Vatsaraja and the Pala king Dharmapala\n3. Adopted the title 'Adivaraha'\n4. Extended Pala control over Pragjyotishpur (Assam) and parts of Orissa",
+              "o": [
+                "A-3, B-4, C-1, D-2",
+                "A-3, B-4, C-2, D-1",
+                "A-4, B-3, C-2, D-1",
+                "A-2, B-4, C-3, D-1"
+              ],
+              "a": 1,
+              "e": "Mihira Bhoja took the title Adivaraha (A-3); Devapala extended Pala power to Pragjyotishpur (B-4); Dhruva defeated Vatsaraja and Dharmapala (C-2); Krishna I built the Kailasanath temple (D-1).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (शासक)\nA. मिहिर भोज\nB. देवपाल\nC. ध्रुव\nD. कृष्ण प्रथम\nसूची-II (उपलब्धि)\n1. एलोरा में कैलाशनाथ मंदिर का निर्माण कराया\n2. प्रतिहार राजा वत्सराज और पाल राजा धर्मपाल को पराजित किया\n3. 'आदिवराह' की उपाधि धारण की\n4. पाल नियंत्रण को प्रागज्योतिषपुर (असम) और उड़ीसा के कुछ भागों तक बढ़ाया",
+              "o_hi": [
+                "A-3, B-4, C-1, D-2",
+                "A-3, B-4, C-2, D-1",
+                "A-4, B-3, C-2, D-1",
+                "A-2, B-4, C-3, D-1"
+              ],
+              "e_hi": "मिहिर भोज ने आदिवराह उपाधि धारण की (A-3); देवपाल ने पाल सत्ता प्रागज्योतिषपुर तक बढ़ाई (B-4); ध्रुव ने वत्सराज और धर्मपाल को हराया (C-2); कृष्ण प्रथम ने कैलाशनाथ मंदिर बनवाया (D-1)।"
+            },
+            {
+              "q": "Consider the following statements about the Palas:\n1. Dharmapala revived Nalanda University and founded the Vikramshila University.\n2. Devapala founded the Vikramshila University.\n3. The Pala empire had close relations with the Shailendra dynasty of Sri Lanka.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 only",
+                "1 and 3 only",
+                "1 only",
+                "2 and 3 only"
+              ],
+              "a": 2,
+              "e": "Only statement 1 is correct. Vikramshila was founded by <b>Dharmapala</b>, not Devapala; and the Shailendras were a dynasty of <b>Southeast Asia</b> (Sumatra/Java), not Sri Lanka.",
+              "q_hi": "पालों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. धर्मपाल ने नालंदा विश्वविद्यालय को पुनर्जीवित किया और विक्रमशिला विश्वविद्यालय की स्थापना की।\n2. देवपाल ने विक्रमशिला विश्वविद्यालय की स्थापना की।\n3. पाल साम्राज्य के श्रीलंका के शैलेंद्र राजवंश के साथ घनिष्ठ संबंध थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2",
+                "केवल 1 और 3",
+                "केवल 1",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "केवल कथन 1 सही है। विक्रमशिला की स्थापना <b>धर्मपाल</b> ने की थी, देवपाल ने नहीं; और शैलेंद्र <b>दक्षिण-पूर्व एशिया</b> (सुमात्रा/जावा) का राजवंश था, श्रीलंका का नहीं।"
+            },
+            {
+              "q": "In the administration of the Palas and Pratiharas, the governor of a bhukti (province), responsible for collecting land revenue and maintaining law and order, was known as:",
+              "o": [
+                "Visayapati",
+                "Rashtrapati",
+                "Koshtapala",
+                "Uparika"
+              ],
+              "a": 3,
+              "e": "The head of a <b>bhukti</b> was the <b>Uparika</b>. The Visayapati headed the district (visaya), and the Rashtrapati headed the rashtra in the Rashtrakuta system.",
+              "q_hi": "पाल और प्रतिहार प्रशासन में भुक्ति (प्रांत) का राज्यपाल, जो भू-राजस्व वसूली और कानून-व्यवस्था बनाए रखने के लिए उत्तरदायी था, किस नाम से जाना जाता था?",
+              "o_hi": [
+                "विषयपति",
+                "राष्ट्रपति",
+                "कोष्ठपाल",
+                "उपरिक"
+              ],
+              "e_hi": "<b>भुक्ति</b> का प्रमुख <b>उपरिक</b> होता था। विषयपति जिले (विषय) का प्रमुख था तथा राष्ट्रपति राष्ट्रकूट व्यवस्था में राष्ट्र का प्रमुख था।"
+            },
+            {
+              "q": "Consider the following statements about Arab accounts of early medieval India:\n1. Al-Masudi, a native of Cairo, visited Gujarat in 915-16 CE.\n2. Al-Masudi refers to the Gurjara-Pratihara kingdom as al-Juzr and to its king as Baura.\n3. The Arab merchant Sulaiman refers to the Pala kingdom as Ruhma.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 and 3 only",
+                "1 only",
+                "1 and 2 only",
+                "1, 2 and 3"
+              ],
+              "a": 0,
+              "e": "Statements 2 and 3 are correct. Statement 1 is wrong: al-Masudi was a native of <b>Baghdad</b>, not Cairo.",
+              "q_hi": "प्रारंभिक मध्यकालीन भारत के अरब विवरणों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. अल-मसूदी, जो काहिरा का निवासी था, ने 915-16 ई. में गुजरात की यात्रा की।\n2. अल-मसूदी गुर्जर-प्रतिहार राज्य को 'अल-जुज़्र' तथा उसके राजा को 'बौरा' कहता है।\n3. अरब व्यापारी सुलेमान पाल राज्य को 'रुह्मा' कहता है।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2 और 3",
+                "केवल 1",
+                "केवल 1 और 2",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन 2 और 3 सही हैं। कथन 1 गलत है: अल-मसूदी <b>बगदाद</b> का निवासी था, काहिरा का नहीं।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Personality)\nA. Rajasekhara\nB. Ponna\nC. Amoghavarsha\nD. Svayambhu\nList-II (Work)\n1. Kavirajamarga\n2. Karpuramanjari\n3. Shantipurana\n4. Paumachariu",
+              "o": [
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-3, C-4, D-1",
+                "A-1, B-3, C-2, D-4"
+              ],
+              "a": 1,
+              "e": "Rajasekhara (court of Mahendrapala) wrote Karpuramanjari; Ponna (court of Krishna III) wrote Shantipurana; Amoghavarsha wrote the Kannada poetics Kavirajamarga; the Apabhramsha poet Svayambhu wrote Paumachariu.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I (व्यक्तित्व)\nA. राजशेखर\nB. पोन्न\nC. अमोघवर्ष\nD. स्वयंभू\nसूची-II (कृति)\n1. कविराजमार्ग\n2. कर्पूरमंजरी\n3. शांतिपुराण\n4. पउमचरिउ",
+              "o_hi": [
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-1, D-4",
+                "A-2, B-3, C-4, D-1",
+                "A-1, B-3, C-2, D-4"
+              ],
+              "e_hi": "राजशेखर (महेंद्रपाल के दरबार में) ने कर्पूरमंजरी, पोन्न (कृष्ण तृतीय के दरबार में) ने शांतिपुराण, अमोघवर्ष ने कन्नड़ काव्यशास्त्र कविराजमार्ग तथा अपभ्रंश कवि स्वयंभू ने पउमचरिउ की रचना की।"
+            },
+            {
+              "q": "Consider the following statements about early south India:\n1. By the beginning of the 7th century, the Pallavas of Kanchi, the Chalukyas of Badami and the Pandyas of Madurai had emerged as the three major states.\n2. The Pallava authority extended over southern Andhra and northern Tamil Nadu, with Kanchi as their capital.\n3. Before the 7th century, the main power in the Deccan was that of the Rashtrakutas.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "Only one",
+                "All three",
+                "None"
+              ],
+              "a": 0,
+              "e": "Statements 1 and 2 are correct. Statement 3 is wrong: before the 7th century the main power in the Deccan was the <b>Satavahanas</b>; the Rashtrakutas rose only in the 8th century.",
+              "q_hi": "प्रारंभिक दक्षिण भारत के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सातवीं शताब्दी के आरंभ तक कांची के पल्लव, बादामी के चालुक्य और मदुरै के पांड्य तीन प्रमुख राज्यों के रूप में उभर चुके थे।\n2. पल्लवों का अधिकार दक्षिणी आंध्र और उत्तरी तमिलनाडु तक फैला था तथा कांची उनकी राजधानी थी।\n3. सातवीं शताब्दी से पूर्व दक्कन की प्रमुख शक्ति राष्ट्रकूट थे।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "कथन 1 और 2 सही हैं। कथन 3 गलत है: सातवीं शताब्दी से पूर्व दक्कन की प्रमुख शक्ति <b>सातवाहन</b> थे; राष्ट्रकूटों का उदय आठवीं शताब्दी में हुआ।"
+            },
+            {
+              "q": "The Arab conquest of Sind in 712 CE under Muhammad bin Qasim was achieved after the defeat of which ruler?",
+              "o": [
+                "Harshavardhana",
+                "Lalitaditya Muktapida",
+                "Dahir",
+                "Yashovarman"
+              ],
+              "a": 2,
+              "e": "Muhammad bin Qasim defeated <b>Dahir</b>, the ruler of Sind, in 712 CE. Harsha had died in the 640s, while Lalitaditya (Kashmir) and Yashovarman (Kannauj) ruled elsewhere.",
+              "q_hi": "मुहम्मद बिन कासिम के नेतृत्व में 712 ई. में अरबों द्वारा सिंध की विजय किस शासक की पराजय के बाद संपन्न हुई?",
+              "o_hi": [
+                "हर्षवर्धन",
+                "ललितादित्य मुक्तापीड",
+                "दाहिर",
+                "यशोवर्मन"
+              ],
+              "e_hi": "मुहम्मद बिन कासिम ने 712 ई. में सिंध के शासक <b>दाहिर</b> को पराजित किया। हर्ष की मृत्यु 640 के दशक में हो चुकी थी, जबकि ललितादित्य (कश्मीर) और यशोवर्मन (कन्नौज) अन्यत्र शासन करते थे।"
+            }
+          ],
+          "test2": [
+            {
+              "q": "Consider the following statements about the Pallavas and their contemporaries:\n1. Early Pallava land charters were issued on copper plates in Sanskrit, while the later ones were inscribed on stone in Prakrit.\n2. The Pallava administrative hierarchy, from the highest to the lowest unit, was Mandalam, Nadu, Kottam and Ur.\n3. The Pallavas, Kadambas and Chalukyas of Badami gave up Vedic sacrifices like asvamedha and vajapeya in favour of Buddhism.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1, 2 and 3",
+                "None of the statements given above"
+              ],
+              "a": 3,
+              "e": "<b>None</b> of the statements is correct. Early charters were on stone in Prakrit and later ones on copper plates in Sanskrit; the order was Mandalam > Kottam > Nadu > Ur; and these dynasties were champions of Vedic sacrifices.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए पल्लवों और उनके समकालीनों के बारे में:\n1. प्रारंभिक पल्लव भू-अनुदान पत्र संस्कृत में ताम्रपत्रों पर जारी किए गए थे, जबकि परवर्ती अनुदान पत्र प्राकृत में पत्थर पर उत्कीर्ण थे।\n2. पल्लव प्रशासनिक पदानुक्रम, उच्चतम से निम्नतम इकाई तक, मंडलम, नाडु, कोट्टम और उर था।\n3. पल्लवों, कदंबों और बादामी के चालुक्यों ने बौद्ध धर्म के पक्ष में अश्वमेध और वाजपेय जैसे वैदिक यज्ञों का परित्याग कर दिया था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "1, 2 और 3",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "<b>कोई भी</b> कथन सही नहीं है। प्रारंभिक अनुदान पत्र प्राकृत में पत्थर पर तथा परवर्ती संस्कृत में ताम्रपत्रों पर थे; क्रम मंडलम > कोट्टम > नाडु > उर था; और ये राजवंश वैदिक यज्ञों के प्रबल समर्थक थे।"
+            },
+            {
+              "q": "Which Pallava ruler, known by the titles Vichitrachitta, Gunabhara and Chitrakarapuli, wrote the Sanskrit satire Mattavilasa Prahasana?",
+              "o": [
+                "Simhavishnu",
+                "Mahendravarman I",
+                "Narasimhavarman I",
+                "Narasimhavarman II"
+              ],
+              "a": 1,
+              "e": "<b>Mahendravarman I</b> (c. 600–630 CE) was a versatile genius who bore titles such as Vichitrachitta, Gunabhara and Chitrakarapuli and authored the satire Mattavilasa Prahasana.",
+              "q_hi": "कौन-सा पल्लव शासक, जो विचित्रचित्त, गुणभर और चित्रकारपुली जैसी उपाधियों से विख्यात था, संस्कृत व्यंग्य-नाटक 'मत्तविलास प्रहसन' का रचयिता था?",
+              "o_hi": [
+                "सिंहविष्णु",
+                "महेंद्रवर्मन प्रथम",
+                "नरसिंहवर्मन प्रथम",
+                "नरसिंहवर्मन द्वितीय"
+              ],
+              "e_hi": "<b>महेंद्रवर्मन प्रथम</b> (लगभग 600–630 ई.) बहुमुखी प्रतिभा के धनी थे; उन्होंने विचित्रचित्त, गुणभर, चित्रकारपुली आदि उपाधियाँ धारण कीं और 'मत्तविलास प्रहसन' की रचना की।"
+            },
+            {
+              "q": "Consider the following statements about Narasimhavarman I:\n1. He assumed the title 'Mamalla' and founded the port-city of Mamallapuram.\n2. He defeated the Chalukya king Pulakeshin II and captured Vatapi, assuming the title 'Vatapikonda'.\n3. He constructed the Kailashanatha temple at Kanchi.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "Only one",
+                "All three",
+                "None"
+              ],
+              "a": 0,
+              "e": "Statements <b>1 and 2 are correct</b>. Statement 3 is wrong: the Kailasanatha temple at Kanchi was built by Narasimhavarman II (Rajasimha).",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए नरसिंहवर्मन प्रथम के बारे में:\n1. उसने 'ममल्ल' की उपाधि धारण की और बंदरगाह-नगर ममल्लपुरम की स्थापना की।\n2. उसने चालुक्य शासक पुलकेशिन द्वितीय को पराजित कर वातापी पर अधिकार कर लिया और 'वातापिकोण्ड' की उपाधि धारण की।\n3. उसने कांची में कैलाशनाथ मंदिर का निर्माण कराया।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "कथन <b>1 और 2 सही हैं</b>। कथन 3 गलत है: कांची का कैलासनाथ मंदिर नरसिंहवर्मन द्वितीय (राजसिंह) ने बनवाया था।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Ruler)\nA. Mahendravarman I\nB. Narasimhavarman I\nC. Narasimhavarman II\nD. Rajendra I\nList-II (Title / Epithet)\n1. Rajasimha\n2. Vatapikonda\n3. Vichitrachitta\n4. Gangaikondachola",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-3, B-1, C-2, D-4",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-4, D-1"
+              ],
+              "a": 2,
+              "e": "Mahendravarman I – Vichitrachitta (3); Narasimhavarman I – Vatapikonda (2); Narasimhavarman II – Rajasimha (1); Rajendra I – Gangaikondachola (4).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:\nसूची-I (शासक)\nA. महेंद्रवर्मन प्रथम\nB. नरसिंहवर्मन प्रथम\nC. नरसिंहवर्मन द्वितीय\nD. राजेंद्र प्रथम\nसूची-II (उपाधि)\n1. राजसिंह\n2. वातापिकोण्ड\n3. विचित्रचित्त\n4. गंगैकोंडचोल",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-3, B-1, C-2, D-4",
+                "A-3, B-2, C-1, D-4",
+                "A-2, B-3, C-4, D-1"
+              ],
+              "e_hi": "महेंद्रवर्मन प्रथम – विचित्रचित्त (3); नरसिंहवर्मन प्रथम – वातापिकोण्ड (2); नरसिंहवर्मन द्वितीय – राजसिंह (1); राजेंद्र प्रथम – गंगैकोंडचोल (4)।"
+            },
+            {
+              "q": "Consider the following statements about the Pallava administration and temples:\n1. Land grants made to temples were known as Brahmadeya, while those made to Brahmanas were known as Devadhana.\n2. Village administration was run by local autonomous assemblies such as the Sabha and the Ur.\n3. The Shore Temple at Mahabalipuram was constructed during the reign of Narasimhavarman II.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 and 2 only",
+                "2 and 3 only",
+                "1 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 1,
+              "e": "Statements <b>2 and 3 are correct</b>. Statement 1 is wrong: grants to Brahmanas were Brahmadeya and those to temples were Devadhana.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए पल्लव प्रशासन और मंदिरों के बारे में:\n1. मंदिरों को दिए गए भू-अनुदान 'ब्रह्मदेय' कहलाते थे, जबकि ब्राह्मणों को दिए गए अनुदान 'देवदान' कहलाते थे।\n2. ग्राम प्रशासन का संचालन सभा और उर जैसी स्थानीय स्वायत्त सभाओं द्वारा किया जाता था।\n3. महाबलीपुरम का तटीय मंदिर (शोर टेंपल) नरसिंहवर्मन द्वितीय के शासनकाल में बनवाया गया था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1 और 2",
+                "केवल 2 और 3",
+                "केवल 1 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन <b>2 और 3 सही हैं</b>। कथन 1 गलत है: ब्राह्मणों को दिए गए अनुदान ब्रह्मदेय तथा मंदिरों को दिए गए अनुदान देवदान कहलाते थे।"
+            },
+            {
+              "q": "Which of the following Sanskrit scholars is traditionally associated with the court of the Pallava king Narasimhavarman II (Rajasimha)?",
+              "o": [
+                "Kalidasa",
+                "Banabhatta",
+                "Dandin",
+                "Ravikirti"
+              ],
+              "a": 2,
+              "e": "<b>Dandin</b>, author of the Dashakumaracharita, is associated with Rajasimha's court at Kanchi. Kalidasa was earlier (Gupta period), Banabhatta was Harsha's court poet and Ravikirti belonged to the Chalukya court of Pulakeshin II.",
+              "q_hi": "निम्नलिखित में से कौन-से संस्कृत विद्वान् की परंपरागत रूप से पल्लव शासक नरसिंहवर्मन द्वितीय (राजसिंह) के दरबार से संबद्धता मानी जाती है?",
+              "o_hi": [
+                "कालिदास",
+                "बाणभट्ट",
+                "दंडी",
+                "रविकीर्ति"
+              ],
+              "e_hi": "<b>दंडी</b>, जो 'दशकुमारचरित' के रचयिता हैं, राजसिंह के कांची स्थित दरबार से संबद्ध माने जाते हैं। कालिदास गुप्तकाल के थे, बाणभट्ट हर्ष के दरबारी कवि थे और रविकीर्ति पुलकेशिन द्वितीय के चालुक्य दरबार से संबद्ध थे।"
+            },
+            {
+              "q": "Consider the following statements about the Chola kingdom:\n1. The Chola power of the medieval period was founded by Vijayalaya in the ninth century, with Tanjore as its centre.\n2. Rajaraja I constructed the Rajarajeshwara (Brihadeswara) temple at Tanjore in 1010 CE.\n3. Rajaraja I conquered the Maldives and annexed the northern part of Sri Lanka.\nHow many of the above statements are correct?",
+              "o": [
+                "Only one",
+                "Only two",
+                "None",
+                "All three"
+              ],
+              "a": 3,
+              "e": "<b>All three statements are correct.</b> Vijayalaya founded the Chola power at Tanjore, and Rajaraja I (985–1014 CE) built the Brihadeswara temple (1010 CE) and conquered the Maldives and northern Sri Lanka.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए चोल राज्य के बारे में:\n1. मध्यकालीन चोल शक्ति की स्थापना नौवीं शताब्दी में विजयालय ने की थी, जिसका केंद्र तंजावुर (तंजौर) था।\n2. राजराज प्रथम ने 1010 ई. में तंजौर में राजराजेश्वर (बृहदीश्वर) मंदिर का निर्माण कराया।\n3. राजराज प्रथम ने मालदीव पर विजय प्राप्त की और श्रीलंका के उत्तरी भाग को अपने साम्राज्य में मिला लिया।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल एक",
+                "केवल दो",
+                "कोई नहीं",
+                "सभी तीन"
+              ],
+              "e_hi": "<b>तीनों कथन सही हैं।</b> विजयालय ने तंजौर में चोल शक्ति की नींव रखी तथा राजराज प्रथम (985–1014 ई.) ने बृहदीश्वर मंदिर (1010 ई.) बनवाया और मालदीव तथा उत्तरी श्रीलंका को जीता।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Chola administrative term)\nA. Ur\nB. Sabha\nC. Puravuvari-tinaikkalam\nD. Varippottagam\nList-II (Description)\n1. General assembly of the village\n2. Assembly of Brahman villages (agraharams)\n3. Revenue department\n4. Record of land rights and taxes",
+              "o": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-1, B-3, C-2, D-4",
+                "A-1, B-2, C-3, D-4"
+              ],
+              "a": 3,
+              "e": "Ur was the general village assembly (1); Sabha was the assembly of Brahman villages (2); Puravuvari-tinaikkalam was the revenue department (3); Varippottagam kept records of land rights and taxes (4).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग करके सही उत्तर चुनिए:\nसूची-I (चोल प्रशासनिक शब्द)\nA. उर\nB. सभा\nC. पुरवुवरि-तिणैक्कलम\nD. वरिप्पोत्तगम\nसूची-II (विवरण)\n1. गाँव की साधारण सभा\n2. ब्राह्मण गाँवों (अग्रहारों) की सभा\n3. राजस्व विभाग\n4. भूमि-अधिकारों और करों का अभिलेख",
+              "o_hi": [
+                "A-2, B-1, C-3, D-4",
+                "A-1, B-2, C-4, D-3",
+                "A-1, B-3, C-2, D-4",
+                "A-1, B-2, C-3, D-4"
+              ],
+              "e_hi": "उर गाँव की साधारण सभा थी (1); सभा ब्राह्मण गाँवों की सभा थी (2); पुरवुवरि-तिणैक्कलम राजस्व विभाग था (3); वरिप्पोत्तगम भूमि-अधिकारों और करों का अभिलेख रखता था (4)।"
+            },
+            {
+              "q": "Consider the following statements about Rajendra I:\n1. He assumed the title 'Gangaikondachola' after a march across Kalinga to Bengal in which his armies crossed the Ganga.\n2. He sent naval expeditions against the revived Srivijaya empire of Southeast Asia.\n3. He constructed the Brihadeswara temple at Tanjore.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "3 only",
+                "1 and 3 only",
+                "1 and 2 only"
+              ],
+              "a": 3,
+              "e": "Statements <b>1 and 2 are correct</b>. Statement 3 is wrong: the Brihadeswara temple at Tanjore (1010 CE) was built by his father Rajaraja I; Rajendra I built a new capital, Gangaikondacholapuram.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए राजेंद्र प्रथम के बारे में:\n1. कलिंग होते हुए बंगाल तक किए गए अभियान, जिसमें उसकी सेनाओं ने गंगा नदी पार की, के बाद उसने 'गंगैकोंडचोल' की उपाधि धारण की।\n2. उसने दक्षिण-पूर्व एशिया के पुनरुत्थित श्रीविजय साम्राज्य के विरुद्ध नौसैनिक अभियान भेजे।\n3. उसने तंजौर में बृहदीश्वर मंदिर का निर्माण कराया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 3",
+                "केवल 1 और 3",
+                "केवल 1 और 2"
+              ],
+              "e_hi": "कथन <b>1 और 2 सही हैं</b>। कथन 3 गलत है: तंजौर का बृहदीश्वर मंदिर (1010 ई.) उसके पिता राजराज प्रथम ने बनवाया था; राजेंद्र प्रथम ने नई राजधानी गंगैकोंडचोलपुरम बसाई।"
+            },
+            {
+              "q": "Which Chalukya ruler of Badami defeated the Pallava king Mahendravarman I and was himself later defeated by Narasimhavarman I?",
+              "o": [
+                "Pulakeshin II",
+                "Pulakeshin I",
+                "Vikramaditya I",
+                "Kirtivarman II"
+              ],
+              "a": 0,
+              "e": "<b>Pulakeshin II</b> defeated Mahendravarman I, but Narasimhavarman I defeated him and captured Vatapi (Badami). Pulakeshin I was the founder of Badami's power, not the Pallavas' adversary in these events.",
+              "q_hi": "बादामी के किस चालुक्य शासक ने पल्लव राजा महेंद्रवर्मन प्रथम को पराजित किया और बाद में स्वयं नरसिंहवर्मन प्रथम द्वारा पराजित हुआ?",
+              "o_hi": [
+                "पुलकेशिन द्वितीय",
+                "पुलकेशिन प्रथम",
+                "विक्रमादित्य प्रथम",
+                "कीर्तिवर्मन द्वितीय"
+              ],
+              "e_hi": "<b>पुलकेशिन द्वितीय</b> ने महेंद्रवर्मन प्रथम को हराया, किंतु नरसिंहवर्मन प्रथम ने उसे पराजित कर वातापी (बादामी) पर अधिकार कर लिया। पुलकेशिन प्रथम बादामी की शक्ति के संस्थापक थे, इन घटनाओं में पल्लवों के प्रतिद्वंद्वी नहीं।"
+            }
+          ],
+          "test3": [
+            {
+              "q": "Consider the following statements about the Cholas under Rajaraja I and Rajendra I:\n1. Rajaraja I founded Gangaikondacholapuram and made it the Chola capital.\n2. Rajendra I sent a naval expedition against the Srivijaya kingdom in South-East Asia.\n3. The Brihadeswara temple at Thanjavur was built by Rajendra I.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 3 only",
+                "2 only",
+                "2 and 3 only"
+              ],
+              "a": 2,
+              "e": "Only statement 2 is correct. Gangaikondacholapuram was founded by <b>Rajendra I</b>, and the Brihadeswara temple at Thanjavur was built by <b>Rajaraja I</b>.",
+              "q_hi": "राजराज प्रथम और राजेंद्र प्रथम के अधीन चोलों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. राजराज प्रथम ने गंगैकोंडचोलपुरम की स्थापना की और उसे चोलों की राजधानी बनाया।\n2. राजेंद्र प्रथम ने दक्षिण-पूर्व एशिया के श्रीविजय राज्य के विरुद्ध नौसैनिक अभियान भेजा।\n3. तंजावुर का बृहदेश्वर मंदिर राजेंद्र प्रथम द्वारा बनवाया गया था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 3",
+                "केवल 2",
+                "केवल 2 और 3"
+              ],
+              "e_hi": "केवल कथन 2 सही है। गंगैकोंडचोलपुरम की स्थापना <b>राजेंद्र प्रथम</b> ने की थी तथा तंजावुर का बृहदेश्वर मंदिर <b>राजराज प्रथम</b> ने बनवाया था।"
+            },
+            {
+              "q": "Which one of the following was the famous seaport of the Kakatiyas?",
+              "o": [
+                "Machilipatnam",
+                "Motupalli",
+                "Arikamedu",
+                "Korkai"
+              ],
+              "a": 1,
+              "e": "<b>Motupalli</b> on the Andhra coast was the famous trading seaport of the Kakatiya kingdom.",
+              "q_hi": "निम्नलिखित में से कौन-सा काकतीयों का प्रसिद्ध समुद्री बंदरगाह था?",
+              "o_hi": [
+                "मछलीपट्टनम",
+                "मोटुपल्ली",
+                "अरिकामेडु",
+                "कोरकई"
+              ],
+              "e_hi": "आंध्र तट पर स्थित <b>मोटुपल्ली</b> काकतीय राज्य का प्रसिद्ध व्यापारिक बंदरगाह था।"
+            },
+            {
+              "q": "Consider the following statements about the local government under the Cholas:\n1. The Ur was the exclusive assembly of Brahmin settlements (brahmadeyas).\n2. Valanadu was a sub-division of a Nadu.\n3. The Sabha functioned through committees called variyams.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "1 and 2 only",
+                "1, 2 and 3",
+                "3 only"
+              ],
+              "a": 3,
+              "e": "Only statement 3 is correct. The <b>Ur</b> was the general assembly of village landowners, while the Sabha/Mahasabha was that of Brahmadeya villages; a Nadu was a subdivision of a <b>Valanadu</b>, not the reverse.",
+              "q_hi": "चोलों के अधीन स्थानीय शासन के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'उर' ब्राह्मण बस्तियों (ब्रह्मदेय) की विशिष्ट सभा थी।\n2. वलनाडु, नाडु का एक उप-विभाग था।\n3. सभा 'वारियम' नामक समितियों के माध्यम से कार्य करती थी।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 1 और 2",
+                "1, 2 और 3",
+                "केवल 3"
+              ],
+              "e_hi": "केवल कथन 3 सही है। <b>उर</b> गाँव के भूस्वामियों की सामान्य सभा थी, जबकि सभा/महासभा ब्रह्मदेय गाँवों की होती थी; नाडु, <b>वलनाडु</b> का उप-विभाग था, इसके विपरीत नहीं।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Temple)\nA. Brihadeswara Temple, Thanjavur\nB. Gangaikondacholapuram Temple\nC. Airavatesvara Temple, Darasuram\nD. Rudreswara (Ramappa) Temple, Palampet\nList-II (Builder/Patron)\n1. Rajendra I\n2. Rajaraja II\n3. Recherla Rudra (Kakatiya period)\n4. Rajaraja I",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-4, B-1, C-2, D-3",
+                "A-4, B-2, C-1, D-3"
+              ],
+              "a": 2,
+              "e": "Brihadeswara – Rajaraja I (A-4); Gangaikondacholapuram – Rajendra I (B-1); Airavatesvara – Rajaraja II (C-2); Ramappa – built by Recherla Rudra under Kakatiya Ganapatideva (D-3).",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I (मंदिर)\nA. बृहदेश्वर मंदिर, तंजावुर\nB. गंगैकोंडचोलपुरम मंदिर\nC. ऐरावतेश्वर मंदिर, दारासुरम\nD. रुद्रेश्वर (रामप्पा) मंदिर, पालमपेट\nसूची-II (निर्माता/संरक्षक)\n1. राजेंद्र प्रथम\n2. राजराज द्वितीय\n3. रेचेर्ल रुद्र (काकतीय काल)\n4. राजराज प्रथम",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-4, D-3",
+                "A-4, B-1, C-2, D-3",
+                "A-4, B-2, C-1, D-3"
+              ],
+              "e_hi": "बृहदेश्वर – राजराज प्रथम (A-4); गंगैकोंडचोलपुरम – राजेंद्र प्रथम (B-1); ऐरावतेश्वर – राजराज द्वितीय (C-2); रामप्पा – काकतीय गणपतिदेव के काल में रेचेर्ल रुद्र द्वारा निर्मित (D-3)।"
+            },
+            {
+              "q": "Consider the following statements about the Kakatiya dynasty:\n1. Ganapatideva, the longest-ruling Kakatiya king, was directly succeeded by his son Prataparudra.\n2. The Kakatiyas built large irrigation tanks to boost crop production.\n3. The Kakatiya dynasty came to an end in 1310 when Malik Kafur captured Warangal.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "2 only",
+                "1 and 2 only",
+                "3 only",
+                "1, 2 and 3"
+              ],
+              "a": 0,
+              "e": "Only statement 2 is correct. Ganapatideva was succeeded by his daughter <b>Rudrama Devi</b>, and the dynasty ended in <b>1323</b> when Prataparudra II was defeated by the Tughlaq army (1310 was only an earlier Khalji raid).",
+              "q_hi": "काकतीय राजवंश के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सबसे लंबे समय तक शासन करने वाले काकतीय राजा गणपतिदेव के उत्तराधिकारी सीधे उनके पुत्र प्रतापरुद्र बने।\n2. काकतीयों ने फसल उत्पादन बढ़ाने के लिए बड़े सिंचाई तालाबों का निर्माण कराया।\n3. काकतीय राजवंश का अंत 1310 में हुआ, जब मलिक काफूर ने वारंगल पर अधिकार कर लिया।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 2",
+                "केवल 1 और 2",
+                "केवल 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "केवल कथन 2 सही है। गणपतिदेव के उत्तराधिकारी उनकी पुत्री <b>रुद्रमा देवी</b> थीं, और राजवंश का अंत <b>1323</b> में तुगलक सेना द्वारा प्रतापरुद्र द्वितीय की पराजय से हुआ (1310 का आक्रमण पहले का खलजी आक्रमण था)।"
+            },
+            {
+              "q": "In the village administration of the Vijayanagara Empire, the body of twelve functionaries appointed to conduct village affairs was known as:",
+              "o": [
+                "Amaram",
+                "Nayankara",
+                "Sthala",
+                "Ayagar"
+              ],
+              "a": 3,
+              "e": "The <b>Ayagar</b> system placed a body of twelve functionaries in each village; Amaram was the territory given to Nayaks, and Sthala was a sub-district.",
+              "q_hi": "विजयनगर साम्राज्य के ग्राम प्रशासन में गाँव के कार्यों का संचालन करने वाले बारह अधिकारियों का निकाय क्या कहलाता था?",
+              "o_hi": [
+                "अमरम",
+                "नायंकर",
+                "स्थल",
+                "अयागर"
+              ],
+              "e_hi": "<b>अयागर</b> प्रणाली में प्रत्येक गाँव में बारह पदाधिकारियों का निकाय होता था; अमरम नायकों को दिया गया क्षेत्र था तथा स्थल एक उप-जिला था।"
+            },
+            {
+              "q": "Consider the following statements about the Vijayanagara Empire:\n1. The empire was founded in 1336 by Harihara and Bukka, who belonged to the Tuluva dynasty.\n2. The Saluva dynasty was the last of the four dynasties that ruled Vijayanagara.\n3. Krishnadevaraya belonged to the Aravidu dynasty.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "None of the statements given above",
+                "2 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 1,
+              "e": "All three are wrong. The founders belonged to the <b>Sangama</b> dynasty, the <b>Aravidu</b> dynasty was the last, and Krishnadevaraya belonged to the <b>Tuluva</b> dynasty.",
+              "q_hi": "विजयनगर साम्राज्य के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. साम्राज्य की स्थापना 1336 में हरिहर और बुक्का ने की, जो तुलुव वंश के थे।\n2. सालुव वंश विजयनगर पर शासन करने वाले चार राजवंशों में अंतिम था।\n3. कृष्णदेवराय अराविडु वंश के थे।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "ऊपर दिए गए कथनों में से कोई नहीं",
+                "केवल 2 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "तीनों कथन गलत हैं। संस्थापक <b>संगम</b> वंश के थे, <b>अराविडु</b> वंश अंतिम था, और कृष्णदेवराय <b>तुलुव</b> वंश के थे।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I (Foreign traveller)\nA. Ibn Battuta\nB. Athanasius Nikitin\nC. Abdur Razzaq\nD. Domingo Paes\nList-II (Country)\n1. Persia\n2. Portugal\n3. Morocco\n4. Russia",
+              "o": [
+                "A-3, B-4, C-1, D-2",
+                "A-4, B-3, C-1, D-2",
+                "A-3, B-4, C-2, D-1",
+                "A-1, B-2, C-3, D-4"
+              ],
+              "a": 0,
+              "e": "Ibn Battuta – Morocco; Nikitin – Russia; Abdur Razzaq – Persia; Domingo Paes – Portugal, all of whom visited Vijayanagara.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:\nसूची-I (विदेशी यात्री)\nA. इब्नबतूता\nB. अफानासी निकितिन\nC. अब्दुर रज्जाक\nD. डोमिंगो पेस\nसूची-II (देश)\n1. फारस\n2. पुर्तगाल\n3. मोरक्को\n4. रूस",
+              "o_hi": [
+                "A-3, B-4, C-1, D-2",
+                "A-4, B-3, C-1, D-2",
+                "A-3, B-4, C-2, D-1",
+                "A-1, B-2, C-3, D-4"
+              ],
+              "e_hi": "इब्नबतूता – मोरक्को; निकितिन – रूस; अब्दुर रज्जाक – फारस; डोमिंगो पेस – पुर्तगाल; ये सभी विजयनगर आए थे।"
+            },
+            {
+              "q": "Consider the following statements about the rulers of Vijayanagara:\n1. Krishnadevaraya wrote the Telugu work Amuktamalyada.\n2. The Persian ambassador Abdur Razzaq visited Vijayanagara during the reign of Krishnadevaraya.\n3. The Ashtadiggajas adorned the court of Devaraya II.\nHow many of the above statements are correct?",
+              "o": [
+                "None",
+                "Only two",
+                "Only one",
+                "All three"
+              ],
+              "a": 2,
+              "e": "Only statement 1 is correct. Abdur Razzaq (1442) visited during <b>Devaraya II</b>, and the Ashtadiggajas were poets of <b>Krishnadevaraya's</b> court.",
+              "q_hi": "विजयनगर के शासकों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कृष्णदेवराय ने तेलुगु ग्रंथ 'आमुक्तमाल्यद' की रचना की।\n2. फारसी राजदूत अब्दुर रज्जाक कृष्णदेवराय के शासनकाल में विजयनगर आया।\n3. अष्टदिग्गज देवराय द्वितीय के दरबार की शोभा थे।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "कोई नहीं",
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन"
+              ],
+              "e_hi": "केवल कथन 1 सही है। अब्दुर रज्जाक (1442) <b>देवराय द्वितीय</b> के काल में आया था, और अष्टदिग्गज <b>कृष्णदेवराय</b> के दरबार के कवि थे।"
+            },
+            {
+              "q": "Vijayalaya, the founder of the imperial Chola line, captured which city from the Muttaraiyars around the mid-9th century CE?",
+              "o": [
+                "Uraiyur",
+                "Thanjavur",
+                "Kanchipuram",
+                "Madurai"
+              ],
+              "a": 1,
+              "e": "Vijayalaya captured <b>Thanjavur</b> from the Muttaraiyars (c. 850 CE) and made it his capital.",
+              "q_hi": "साम्राज्यवादी चोल वंश के संस्थापक विजयालय ने 9वीं शताब्दी के मध्य के आसपास मुत्तरैयरों से किस नगर पर अधिकार किया?",
+              "o_hi": [
+                "उरैयूर",
+                "तंजावुर",
+                "कांचीपुरम",
+                "मदुरै"
+              ],
+              "e_hi": "विजयालय ने मुत्तरैयरों से <b>तंजावुर</b> छीना (लगभग 850 ई.) और उसे अपनी राजधानी बनाया।"
+            }
+          ],
+          "test4": [
+            {
+              "q": "Consider the following statements about the Bahmani kingdom under Alauddin Bahman Shah:\n1. He founded the Bahmani kingdom in 1347 CE with Gulbarga as its capital.\n2. He divided the kingdom into eight Tarafs for administration.\n3. He came into prolonged conflict with the Hindu rulers of Warangal and Vijayanagara.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1 and 3 only",
+                "1, 2 and 3"
+              ],
+              "a": 2,
+              "e": "Statements <b>1 and 3</b> are correct. Statement 2 is wrong: Bahman Shah divided the kingdom into <b>four</b> Tarafs (Gulbarga, Daulatabad, Berar, Bidar); the eight-Taraf system was introduced later by Mahmud Gawan.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (बहमनी साम्राज्य और अलाउद्दीन बहमन शाह के संबंध में):\n1. उसने 1347 ई. में गुलबर्गा को राजधानी बनाकर बहमनी साम्राज्य की स्थापना की।\n2. उसने प्रशासन के लिए राज्य को आठ तरफों में विभाजित किया।\n3. वारंगल और विजयनगर के हिंदू शासकों के साथ उसका दीर्घकालिक संघर्ष हुआ।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "केवल 1 और 3",
+                "1, 2 और 3"
+              ],
+              "e_hi": "कथन <b>1 और 3</b> सही हैं। कथन 2 गलत है: बहमन शाह ने राज्य को <b>चार</b> तरफों (गुलबर्गा, दौलताबाद, बरार, बीदर) में बाँटा था; आठ तरफों की व्यवस्था बाद में महमूद गवाँ ने लागू की।"
+            },
+            {
+              "q": "Which Bahmani Sultan, after defeating Warangal, shifted the capital from Gulbarga to Bidar?",
+              "o": [
+                "Ahmad Shah I (Wali)",
+                "Alauddin Bahman Shah",
+                "Muhammad Shah I",
+                "Taj-ud-Din Firuz Shah"
+              ],
+              "a": 0,
+              "e": "<b>Ahmad Shah I</b>, who was a disciple of the Sufi saint Gesu Daraz and hence called Wali, shifted the capital to Bidar to consolidate the territory won from Warangal.",
+              "q_hi": "बहमनी सुल्तान जिसने वारंगल को पराजित करने के बाद राजधानी गुलबर्गा से बीदर स्थानांतरित की, वह कौन था?",
+              "o_hi": [
+                "अहमद शाह प्रथम (वली)",
+                "अलाउद्दीन बहमन शाह",
+                "मुहम्मद शाह प्रथम",
+                "ताजुद्दीन फिरोज शाह"
+              ],
+              "e_hi": "<b>अहमद शाह प्रथम</b> ने, जो सूफी संत गेसू दराज़ का शिष्य होने के कारण वली कहलाया, वारंगल से जीते क्षेत्र को सुदृढ़ करने के लिए राजधानी बीदर स्थानांतरित की।"
+            },
+            {
+              "q": "Consider the following statements about Mahmud Gawan:\n1. He belonged to the Deccani group of nobles of the Bahmani kingdom.\n2. He reorganised the kingdom into four Tarafs.\n3. He was granted the title Malik-ut-Tujjar by Sultan Firuz Shah.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "1 only",
+                "2 and 3 only",
+                "1 and 2 only",
+                "None of the statements given above"
+              ],
+              "a": 3,
+              "e": "None is correct. Gawan was an Iranian-born <b>Afaqi</b> (foreigner), not a Deccani; he divided the kingdom into <b>eight</b> Tarafs; and he joined the Bahmani court in the 1450s, long after Firuz Shah's death (1422), receiving the title from a later Sultan.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (महमूद गवाँ के संबंध में):\n1. वह बहमनी राज्य के दक्कनी अमीर वर्ग का सदस्य था।\n2. उसने राज्य को चार तरफों में पुनर्गठित किया।\n3. सुल्तान फिरोज शाह ने उसे मलिक-उत-तुज्जार की उपाधि प्रदान की थी।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 1",
+                "केवल 2 और 3",
+                "केवल 1 और 2",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "कोई भी सही नहीं है। गवाँ ईरानी मूल का <b>अफाकी</b> (विदेशी) था, दक्कनी नहीं; उसने राज्य को <b>आठ</b> तरफों में बाँटा; और वह 1450 के दशक में बहमनी दरबार में आया, जो फिरोज शाह की मृत्यु (1422) के बहुत बाद की बात है; यह उपाधि उसे बाद के सुल्तान ने दी।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I | List-II\nA. Alauddin Bahman Shah | 1. Built an observatory near Daulatabad\nB. Taj-ud-Din Firuz Shah | 2. Shifted the capital to Bidar\nC. Ahmad Shah I | 3. Title of Malik-ut-Tujjar\nD. Mahmud Gawan | 4. Founded the Bahmani kingdom in 1347 CE",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-4, B-1, C-2, D-3",
+                "A-4, B-2, C-1, D-3",
+                "A-2, B-1, C-4, D-3"
+              ],
+              "a": 1,
+              "e": "Bahman Shah founded the kingdom (1347); Firuz Shah built the Daulatabad observatory; Ahmad Shah I moved the capital to Bidar; Gawan was titled Malik-ut-Tujjar. Hence A-4, B-1, C-2, D-3.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I | सूची-II\nA. अलाउद्दीन बहमन शाह | 1. दौलताबाद के निकट वेधशाला का निर्माण\nB. ताजुद्दीन फिरोज शाह | 2. राजधानी को बीदर स्थानांतरित किया\nC. अहमद शाह प्रथम | 3. मलिक-उत-तुज्जार की उपाधि\nD. महमूद गवाँ | 4. 1347 ई. में बहमनी राज्य की स्थापना",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-4, B-1, C-2, D-3",
+                "A-4, B-2, C-1, D-3",
+                "A-2, B-1, C-4, D-3"
+              ],
+              "e_hi": "बहमन शाह ने राज्य की स्थापना (1347) की; फिरोज शाह ने दौलताबाद की वेधशाला बनवाई; अहमद शाह प्रथम ने राजधानी बीदर ले गया; गवाँ को मलिक-उत-तुज्जार की उपाधि मिली। अतः A-4, B-1, C-2, D-3।"
+            },
+            {
+              "q": "Consider the following statements about the administration of the Bahmani kingdom:\n1. The nobles were divided into the long-settled Deccanis and the newly arrived foreigners known as Afaqis.\n2. Khalisa was the land set apart for paying the salaries of the Tarafdars.\n3. Tarafdars were paid either in cash or through the assignment of a jagir.\nHow many of the above statements are correct?",
+              "o": [
+                "Only two",
+                "Only one",
+                "All three",
+                "None"
+              ],
+              "a": 0,
+              "e": "Statements 1 and 3 are correct, statement 2 is wrong: <b>Khalisa</b> was the tract set apart for the expenses of the Sultan, not for Tarafdars' salaries. So only two statements are correct.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (बहमनी साम्राज्य के प्रशासन के संबंध में):\n1. अमीर वर्ग लंबे समय से बसे दक्कनियों तथा नए आए विदेशियों, जिन्हें अफाकी कहा जाता था, में विभाजित था।\n2. खालिसा वह भूमि थी जो तरफदारों के वेतन के भुगतान के लिए अलग रखी गई थी।\n3. तरफदारों को वेतन नकद या जागीर के आवंटन द्वारा दिया जाता था।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन",
+                "कोई नहीं"
+              ],
+              "e_hi": "कथन 1 और 3 सही हैं, कथन 2 गलत है: <b>खालिसा</b> सुल्तान के खर्च के लिए अलग रखी गई भूमि थी, तरफदारों के वेतन के लिए नहीं। अतः केवल दो कथन सही हैं।"
+            },
+            {
+              "q": "In the Vijayanagara empire, military chiefs who were granted land (amaram) in return for maintaining troops for the king were known as:",
+              "o": [
+                "Tarafdars",
+                "Mansabdars",
+                "Amaranayakas",
+                "Ayagars"
+              ],
+              "a": 2,
+              "e": "Under the <b>Nayankara system</b>, Amaranayakas held amaram lands and maintained contingents for the ruler. Tarafdars were Bahmani provincial governors; Ayagars were village-level officials.",
+              "q_hi": "विजयनगर साम्राज्य में राजा के लिए सेना रखने के बदले भूमि (अमरम्) प्राप्त करने वाले सैन्य सरदार किस नाम से जाने जाते थे?",
+              "o_hi": [
+                "तरफदार",
+                "मनसबदार",
+                "अमरनायक",
+                "आयगार"
+              ],
+              "e_hi": "<b>नायंकर प्रणाली</b> के अंतर्गत अमरनायक अमरम् भूमि धारण करते थे और शासक के लिए सैन्य टुकड़ियाँ रखते थे। तरफदार बहमनी प्रांतीय शासक थे; आयगार ग्राम स्तर के अधिकारी थे।"
+            },
+            {
+              "q": "Consider the following statements about Krishnadevaraya of Vijayanagara:\n1. He composed the Telugu work Amuktamalyada.\n2. He belonged to the Saluva dynasty.\n3. The Persian envoy Abdur Razzaq visited the Vijayanagara court during his reign.\nWhich of the statements given above is/are correct?",
+              "o": [
+                "3 only",
+                "1 only",
+                "1 and 2 only",
+                "None of the statements given above"
+              ],
+              "a": 1,
+              "e": "Only statement 1 is correct. Krishnadevaraya belonged to the <b>Tuluva</b> dynasty, and Abdur Razzaq visited under <b>Deva Raya II</b> (1440s); Domingo Paes visited during Krishnadevaraya's reign.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (विजयनगर के कृष्णदेवराय के संबंध में):\n1. उसने तेलुगु ग्रंथ आमुक्तमाल्यद की रचना की।\n2. वह सालुव वंश का था।\n3. उसके शासनकाल में फारसी राजदूत अब्दुर्रज्जाक विजयनगर दरबार में आया था।\nऊपर दिए गए कथनों में से कौन-सा/कौन-से सही है/हैं?",
+              "o_hi": [
+                "केवल 3",
+                "केवल 1",
+                "केवल 1 और 2",
+                "ऊपर दिए गए कथनों में से कोई नहीं"
+              ],
+              "e_hi": "केवल कथन 1 सही है। कृष्णदेवराय <b>तुलुव</b> वंश का था और अब्दुर्रज्जाक <b>देव राय द्वितीय</b> (1440 के दशक) के काल में आया था; कृष्णदेवराय के काल में डोमिंगो पाएस आया था।"
+            },
+            {
+              "q": "Match List-I with List-II and select the correct answer using the code given below:\nList-I | List-II\nA. Yusuf Adil Shah | 1. Golconda\nB. Quli Qutb Shah | 2. Bijapur\nC. Malik Ahmad | 3. Berar\nD. Fathullah Imad-ul-Mulk | 4. Ahmadnagar",
+              "o": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-2, B-3, C-4, D-1",
+                "A-2, B-1, C-4, D-3"
+              ],
+              "a": 3,
+              "e": "Yusuf Adil Shah founded the Adil Shahi dynasty of Bijapur; Quli Qutb Shah the Qutb Shahi dynasty of Golconda; Malik Ahmad the Nizam Shahi dynasty of Ahmadnagar; Imad-ul-Mulk the Imad Shahi dynasty of Berar. Hence A-2, B-1, C-4, D-3.",
+              "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का उपयोग करके सही उत्तर चुनिए:\nसूची-I | सूची-II\nA. यूसुफ आदिल शाह | 1. गोलकुंडा\nB. कुली कुतुब शाह | 2. बीजापुर\nC. मलिक अहमद | 3. बरार\nD. फतहुल्लाह इमाद-उल-मुल्क | 4. अहमदनगर",
+              "o_hi": [
+                "A-1, B-2, C-3, D-4",
+                "A-2, B-1, C-3, D-4",
+                "A-2, B-3, C-4, D-1",
+                "A-2, B-1, C-4, D-3"
+              ],
+              "e_hi": "यूसुफ आदिल शाह ने बीजापुर में आदिल शाही, कुली कुतुब शाह ने गोलकुंडा में कुतुब शाही, मलिक अहमद ने अहमदनगर में निजाम शाही तथा इमाद-उल-मुल्क ने बरार में इमाद शाही वंश की स्थापना की। अतः A-2, B-1, C-4, D-3।"
+            },
+            {
+              "q": "Consider the following statements about the Vijayanagara empire:\n1. The provinces of the empire were known as Sarkars.\n2. Ayagars were the military commanders who led the Vijayanagara armies.\n3. The Battle of Talikota (1565) was fought between Vijayanagara under Aliya Rama Raya and the combined forces of the Deccan Sultanates.\nHow many of the above statements are correct?",
+              "o": [
+                "None",
+                "Only two",
+                "Only one",
+                "All three"
+              ],
+              "a": 2,
+              "e": "Only statement 3 is correct. Provinces were called <b>Rajyas/Mandalams</b>, not Sarkars; <b>Ayagars</b> were village-level officials, not army commanders. So only one statement is correct.",
+              "q_hi": "निम्नलिखित कथनों पर विचार कीजिए (विजयनगर साम्राज्य के संबंध में):\n1. साम्राज्य के प्रांत सरकार कहलाते थे।\n2. आयगार वे सैन्य सेनापति थे जो विजयनगर की सेनाओं का नेतृत्व करते थे।\n3. तालीकोटा का युद्ध (1565) अलिय राम राय के नेतृत्व वाले विजयनगर और दक्कनी सल्तनतों की संयुक्त सेनाओं के बीच लड़ा गया था।\nउपर्युक्त कथनों में से कितने सही हैं?",
+              "o_hi": [
+                "कोई नहीं",
+                "केवल दो",
+                "केवल एक",
+                "सभी तीन"
+              ],
+              "e_hi": "केवल कथन 3 सही है। प्रांतों को <b>राज्य/मंडलम्</b> कहा जाता था, सरकार नहीं; <b>आयगार</b> ग्राम स्तर के अधिकारी थे, सेनापति नहीं। अतः केवल एक कथन सही है।"
+            },
+            {
+              "q": "Who among the following was the last ruler of the Bahmani dynasty?",
+              "o": [
+                "Muhammad Shah III",
+                "Kalimullah Shah",
+                "Mahmud Shah",
+                "Humayun Shah"
+              ],
+              "a": 1,
+              "e": "<b>Kalimullah</b> was the last Bahmani Sultan; after him the kingdom broke up into the Deccan Sultanates (Ahmadnagar, Bijapur, Golconda, Berar and Bidar). The process of disintegration had begun after Mahmud Gawan's execution.",
+              "q_hi": "निम्नलिखित में से कौन बहमनी वंश का अंतिम शासक था?",
+              "o_hi": [
+                "मुहम्मद शाह तृतीय",
+                "कलीमुल्लाह शाह",
+                "महमूद शाह",
+                "हुमायूँ शाह"
+              ],
+              "e_hi": "<b>कलीमुल्लाह</b> बहमनी वंश का अंतिम सुल्तान था; इसके बाद राज्य दक्कन की सल्तनतों (अहमदनगर, बीजापुर, गोलकुंडा, बरार और बीदर) में विखंडित हो गया। विघटन की प्रक्रिया महमूद गवाँ के वध के बाद आरंभ हुई थी।"
+            }
+          ]
+        },
+        "title_hi": "उत्तर एवं दक्षिण भारत के प्रमुख राज्य",
+        "desc_hi": "प्रतिहार, पाल, राष्ट्रकूट, पल्लव, चोल, काकतीय, विजयनगर एवं बहमनी राज्य"
       }
     ]
   }
