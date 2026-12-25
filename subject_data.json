@@ -143877,7 +143877,9 @@
    }
   ],
   "random": {
-   "tag": "polity",
+   "tags": [
+    "polity"
+   ],
    "size": 10,
    "title": "Random Polity Test",
    "desc": "10 random polity questions drawn from all UPSC-V polity papers · a fresh set every time"
@@ -149207,7 +149209,15 @@
     "title_hi": "विज़न पीटीएस टेस्ट 14",
     "desc_hi": "सामान्य अध्ययन (P) टेस्ट 6323 · 100 मूल प्रश्न, विस्तृत व्याख्या सहित"
    }
-  ]
+  ],
+  "random": {
+   "tags": [
+    "history"
+   ],
+   "size": 10,
+   "title": "Random History Test",
+   "desc": "10 random history questions drawn from all UPSC-V history papers · a fresh set every time"
+  }
  },
  "uv_geography": {
   "title": "UPSC-V · Geography",
@@ -153204,7 +153214,15 @@
     "title_hi": "विज़न पीटीएस टेस्ट 17",
     "desc_hi": "सामान्य अध्ययन (P) टेस्ट 6326 · 100 मूल प्रश्न, विस्तृत व्याख्या सहित"
    }
-  ]
+  ],
+  "random": {
+   "tags": [
+    "geography"
+   ],
+   "size": 10,
+   "title": "Random Geography Test",
+   "desc": "10 random geography questions drawn from all UPSC-V geography papers · a fresh set every time"
+  }
  },
  "uv_economy": {
   "title": "UPSC-V · Economy",
@@ -154543,7 +154561,15 @@
     "title_hi": "विज़न पीटीएस टेस्ट 7",
     "desc_hi": "सामान्य अध्ययन (P) टेस्ट 6316 · 100 मूल प्रश्न, विस्तृत व्याख्या सहित"
    }
-  ]
+  ],
+  "random": {
+   "tags": [
+    "economy"
+   ],
+   "size": 10,
+   "title": "Random Economy Test",
+   "desc": "10 random economy questions drawn from all UPSC-V economy papers · a fresh set every time"
+  }
  },
  "uv_environment": {
   "title": "UPSC-V · Environment",
@@ -155882,6 +155908,15 @@
     "title_hi": "विज़न पीटीएस टेस्ट 18",
     "desc_hi": "सामान्य अध्ययन (P) टेस्ट 6327 · 100 मूल प्रश्न, विस्तृत व्याख्या सहित"
    }
-  ]
+  ],
+  "random": {
+   "tags": [
+    "environment",
+    "geography"
+   ],
+   "size": 10,
+   "title": "Random Environment Test",
+   "desc": "10 random environment questions drawn from all UPSC-V environment papers · a fresh set every time"
+  }
  }
 }

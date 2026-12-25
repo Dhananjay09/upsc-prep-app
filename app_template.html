@@ -1298,7 +1298,7 @@ function startQuiz({mode, chapterId, level}){
     let pool = [];
     chapters.forEach(ch=>{
       Object.values(ch.questions).forEach(arr=> arr.forEach(q=>{
-        if(!cfg.tag || q.s === cfg.tag) pool.push({...q, chapterTitle: ch.title});
+        if((!cfg.tag && !cfg.tags) || (cfg.tag && q.s === cfg.tag) || (cfg.tags && cfg.tags.indexOf(q.s) >= 0)) pool.push({...q, chapterTitle: ch.title});
       }));
     });
     list = shuffle(pool).slice(0, cfg.size || 10);
