@@ -248,7 +248,7 @@
 
   <!-- SUBJECT SELECT -->
   <div class="card" id="subject-screen">
-    <div class="sec-title">Choose a subject</div>
+    <div class="sec-title" id="subject-sec-title">Choose a subject</div>
     <div class="subj-grid" id="subject-grid"></div>
   </div>
 
@@ -348,8 +348,8 @@
     <div class="breadcrumb" id="chapter-breadcrumb"></div>
     <div class="sec-title">Chapters</div>
     <div class="chapter-list" id="chapter-list"></div>
-    <div class="sec-title">Full Subject Test</div>
-    <div class="subject-test-box">
+    <div class="sec-title" id="subject-test-title">Full Subject Test</div>
+    <div class="subject-test-box" id="subject-test-box">
       <p>Mixed questions sampled across all available chapters — good for a final revision check.</p>
       <div class="level-grid" id="subject-test-grid"></div>
     </div>
@@ -415,7 +415,8 @@ const SUBJECT_DATA = __SUBJECT_DATA_JSON__;
 
 const SUBJECTS = {};
 Object.entries(SUBJECT_DATA).forEach(([key, s])=>{
-  SUBJECTS[key] = { title: s.title, desc: `${s.chapters.length} of ${s.chapters.length + s.pending.length} chapters ready`, ready:true };
+  SUBJECTS[key] = { title: s.title, desc: `${s.chapters.length} of ${s.chapters.length + s.pending.length} chapters ready`, ready:true, group: s.group || null, short: s.short || s.title };
+  if(s.group) SUBJECTS[key].desc = s.desc || SUBJECTS[key].desc;
 });
 const COMING_SOON_SUBJECTS = [
   {title:"History", desc:"Ancient, Medieval & Modern"},
@@ -444,6 +445,7 @@ for(let i=1;i<=50;i++){
   LEVEL_META[`upsc${i}`] = {title:`UPSC ${i}`, desc:"Real exam-level toughness — statements, matching & assertion-reason", badge:"b-upsc"};
 }
 
+LEVEL_META.random = {title:"Random", desc:"Fresh random questions every time", badge:"b-upsc"};
 const SUBJECT_TEST_SIZE = 25;
 
 /* ==================== LANGUAGE (EN / HI) ====================
@@ -488,7 +490,7 @@ let state = { mode:null, chapterId:null, level:null, idx:0, list:[], answers:[] 
 const I18N_PHRASES = {
   'Log in':'लॉग इन','Sign up':'साइन अप','Log out':'लॉग आउट','🏆 Leaderboard':'🏆 लीडरबोर्ड','Leaderboard':'लीडरबोर्ड',
   'UPSC Prep':'UPSC प्रेप','Subject-wise & topic-wise practice, from basic to advanced':'विषयवार और अध्यायवार अभ्यास — बुनियादी से उन्नत स्तर तक',
-  'Choose a subject':'विषय चुनें','Coming soon':'जल्द आ रहा है','Being added next':'जल्द ही जोड़ा जाएगा',
+  'Choose a subject':'विषय चुनें','UPSC-V — choose a subject':'UPSC-V — विषय चुनें','Random':'यादृच्छिक','Coming soon':'जल्द आ रहा है','Being added next':'जल्द ही जोड़ा जाएगा',
   'Subjects':'विषय','Chapters':'अध्याय','CHAPTERS':'अध्याय','Choose difficulty':'कठिनाई स्तर चुनें','Full Subject Test':'संपूर्ण विषय टेस्ट',
   'Mixed questions sampled across all available chapters — good for a final revision check.':'सभी उपलब्ध अध्यायों से मिश्रित प्रश्न — अंतिम दोहराव की जाँच के लिए उपयोगी।',
   '← Back':'← वापस','← Previous':'← पिछला','Next':'अगला','Finish':'समाप्त करें',
@@ -911,22 +913,50 @@ async function renderLeaderboard(){
 }
 
 /* ==================== SUBJECT SCREEN ==================== */
-function renderSubjects(){
+function renderSubjects(group){
   const grid = document.getElementById('subject-grid');
   grid.innerHTML = '';
+  const titleEl = document.getElementById('subject-sec-title');
+  if(typeof group !== 'string') group = null;
+  state.group = group;
+  titleEl.textContent = group ? (group + ' — choose a subject') : 'Choose a subject';
+  if(group){
+    const back = document.createElement('button');
+    back.className = 'back-btn'; back.style.gridColumn = '1 / -1'; back.textContent = '← Back';
+    back.onclick = ()=> renderSubjects();
+    grid.appendChild(back);
+  }
+  const groupsSeen = {};
   Object.entries(SUBJECTS).forEach(([key, s])=>{
+    if(group ? s.group !== group : !!s.group){
+      if(!group && s.group && !groupsSeen[s.group]){ /* handled below */ }
+      return;
+    }
     const div = document.createElement('div');
     div.className = 'subj-card';
-    div.innerHTML = `<div class="st">${s.title}</div><div class="sc">${s.desc}</div>`;
+    div.innerHTML = `<div class="st">${group ? s.short : s.title}</div><div class="sc">${s.desc}</div>`;
     div.onclick = ()=> renderChapterList(key);
     grid.appendChild(div);
   });
-  COMING_SOON_SUBJECTS.forEach(s=>{
-    const div = document.createElement('div');
-    div.className = 'subj-card disabled';
-    div.innerHTML = `<div class="st">${s.title}</div><div class="sc">${s.desc}</div><div class="soon">Coming soon</div>`;
-    grid.appendChild(div);
-  });
+  if(!group){
+    Object.values(SUBJECTS).forEach(s=>{
+      if(s.group && !groupsSeen[s.group]){
+        groupsSeen[s.group] = true;
+        const members = Object.values(SUBJECTS).filter(x=>x.group===s.group);
+        const div = document.createElement('div');
+        div.className = 'subj-card';
+        div.innerHTML = `<div class="st">${s.group}</div><div class="sc">Vision IAS Prelims Test Series 2026 — exact questions with detailed explanations · ${members.length} subjects</div>`;
+        div.onclick = ()=> renderSubjects(s.group);
+        grid.appendChild(div);
+      }
+    });
+    COMING_SOON_SUBJECTS.forEach(s=>{
+      const div = document.createElement('div');
+      div.className = 'subj-card disabled';
+      div.innerHTML = `<div class="st">${s.title}</div><div class="sc">${s.desc}</div><div class="soon">Coming soon</div>`;
+      grid.appendChild(div);
+    });
+  }
   showScreen('subject');
 }
 
@@ -934,7 +964,8 @@ function renderSubjects(){
 async function renderChapterList(subjectKey){
   state.subjectKey = subjectKey;
   const bc = document.getElementById('chapter-breadcrumb');
-  bc.innerHTML = `<span class="crumb" onclick="renderSubjects()">Subjects</span><span class="sep">›</span><span>${SUBJECTS[subjectKey].title}</span>`;
+  const grp = SUBJECTS[subjectKey].group;
+  bc.innerHTML = `<span class="crumb" onclick="renderSubjects()">Subjects</span><span class="sep">›</span>` + (grp ? `<span class="crumb" onclick="renderSubjects('${grp}')">${grp}</span><span class="sep">›</span>` : '') + `<span>${SUBJECTS[subjectKey].short}</span>`;
 
   showScreen('chapter');
   const list = document.getElementById('chapter-list');
@@ -981,7 +1012,17 @@ async function renderChapterList(subjectKey){
   const stGrid = document.getElementById('subject-test-grid');
   stGrid.innerHTML = '';
   const chapters = SUBJECT_DATA[subjectKey].chapters;
+  const rnd = SUBJECT_DATA[subjectKey].random;
+  if(rnd){
+    const btn = document.createElement('div');
+    btn.className = 'level-btn';
+    btn.innerHTML = `<div><div class="lt">🎲 ${rnd.title}</div><div class="ld">${rnd.desc}</div></div><span class="badge b-upsc">Random</span>`;
+    btn.onclick = ()=> startQuiz({mode:'subject', level:'random'});
+    stGrid.appendChild(btn);
+  }
   Object.entries(LEVEL_META).forEach(([key, meta])=>{
+    if(SUBJECT_DATA[subjectKey].group) return; // grouped (UPSC-V) subjects only offer their own random test
+    if(key === 'random') return;
     const hasAny = chapters.some(ch => ch.questions[key] && ch.questions[key].length);
     if(!hasAny) return; // don't offer a full-subject test for a level no chapter has yet
     const btn = document.createElement('div');
@@ -990,6 +1031,9 @@ async function renderChapterList(subjectKey){
     btn.onclick = ()=> startQuiz({mode:'subject', level:key});
     stGrid.appendChild(btn);
   });
+  const showST = stGrid.children.length > 0;
+  document.getElementById('subject-test-title').style.display = showST ? '' : 'none';
+  document.getElementById('subject-test-box').style.display = showST ? '' : 'none';
 }
 
 /* ==================== LEVEL SELECT SCREEN (per chapter) ==================== */
@@ -1133,7 +1177,7 @@ function formatQuestionHTML(raw){
     }
   }
 
-  const tailRe = /\s*(Which of (?:the )?(?:above |following )?statements?[^?]*\?|How many of (?:the )?(?:above|following) statements?[^?]*\?|Which one of (?:the )?(?:above|following) statements?[^?]*\?)\s*$/i;
+  const tailRe = /\s*(Which of (?:the )?(?:above |following |given )?(?:statements?|pairs?|items?)[^?]*\?|How many of (?:the )?[^?]*?(?:statements?|pairs?|items?)[^?]*\?|Which one of (?:the )?(?:above|following) statements?[^?]*\?|Select the correct answer using the code given below\.?)\s*$/i;
   const tailMatch = raw.match(tailRe);
   let body = raw;
   let tail = '';
@@ -1213,6 +1257,15 @@ function startQuiz({mode, chapterId, level}){
   if(mode === 'chapter'){
     const ch = chapters.find(c=>c.id===chapterId);
     list = ch.questions[level].map(q=>({...q, chapterTitle: ch.title}));
+  } else if(mode === 'subject' && level === 'random'){
+    const cfg = SUBJECT_DATA[subjectKey].random || {};
+    let pool = [];
+    chapters.forEach(ch=>{
+      Object.values(ch.questions).forEach(arr=> arr.forEach(q=>{
+        if(!cfg.tag || q.s === cfg.tag) pool.push({...q, chapterTitle: ch.title});
+      }));
+    });
+    list = shuffle(pool).slice(0, cfg.size || 10);
   } else if(mode === 'subject'){
     let pool = [];
     chapters.forEach(ch=>{
@@ -1228,7 +1281,7 @@ function startQuiz({mode, chapterId, level}){
 function renderQuestion(){
   const q = state.list[state.idx];
   const levelName = LEVEL_META[state.level].title;
-  document.getElementById('level-label').textContent = (state.mode==='subject' ? `Full ${SUBJECTS[state.subjectKey].title} Test — ` : '') + levelName + ' Level';
+  document.getElementById('level-label').textContent = (state.mode==='subject' && state.level==='random') ? `🎲 ${(SUBJECT_DATA[state.subjectKey].random||{}).title || 'Random Test'}` : ((state.mode==='subject' ? `Full ${SUBJECTS[state.subjectKey].title} Test — ` : '') + levelName + ' Level');
   document.getElementById('q-counter').textContent = `Question ${state.idx+1} of ${state.list.length}`;
   document.getElementById('progress-fill').style.width = `${(state.idx/state.list.length)*100}%`;
 
@@ -1331,7 +1384,7 @@ document.getElementById('quiz-back-btn').onclick = ()=>{
   }
 };
 
-document.getElementById('chapter-back-btn').onclick = ()=> renderSubjects();
+document.getElementById('chapter-back-btn').onclick = ()=> renderSubjects(SUBJECTS[state.subjectKey] && SUBJECTS[state.subjectKey].group ? SUBJECTS[state.subjectKey].group : undefined);
 document.getElementById('level-back-btn').onclick = ()=> renderChapterList(state.subjectKey);
 
 /* ==================== NAV: auth bar, auth screen, profile, leaderboard ==================== */
@@ -1374,7 +1427,7 @@ async function saveAttemptIfLoggedIn(){
   const correct = state.answers.filter(a=>a && a.correct).length;
   const pct = Math.round((correct/total)*100);
   const chapterTitle = state.mode === 'subject'
-    ? `Full ${SUBJECTS[state.subjectKey].title} Test`
+    ? (state.level === 'random' ? ((SUBJECT_DATA[state.subjectKey].random||{}).title || 'Random Test') : `Full ${SUBJECTS[state.subjectKey].title} Test`)
     : SUBJECT_DATA[state.subjectKey].chapters.find(c=>c.id===state.chapterId).title;
 
   const { error } = await sb.from('quiz_attempts').insert({
