@@ -140027,7 +140027,7 @@
      ],
      "test2": [
       {
-       "q": "Consider the following statements :\nStatement-I : the monarch : In a constitutional monarchy, no real power.\nStatement-II decree with : All laws are passed by royal oversight.\nWhich one of the following is correct in respect of the above statements ?",
+       "q": "Consider the following statements :\nStatement-I : In a constitutional monarchy, the monarch has no real power.\nStatement-II : All laws are passed by royal decree with legislative oversight.\nWhich one of the following is correct in respect of the above statements ?",
        "o": [
         "Both Statement-I and Statement-ll are correct and Statement-II explains Statement-I",
         "Both Statement-I and Statement-II are correct, but Statement-ll does not explain Statement-I",
@@ -140105,7 +140105,7 @@
        "src": "Test 9 · Q16"
       },
       {
-       "q": "Consider the following pairs : Type of Government : Country\n1. Constitutional Monarchy : Japan\n2. Presidential Republic : Brazil\n3. Unitary Government : United Kingdom\nHow many of the pairs given above are correctly matched?",
+       "q": "Consider the following pairs : Type of Government Country\n1. Constitutional Monarchy : Japan\n2. Presidential Republic : Brazil\n3. Unitary Government : United Kingdom\nHow many of the pairs given above are correctly matched?",
        "o": [
         "Only one",
         "Only two",
@@ -146792,7 +146792,7 @@
        "src": "Test 13 · Q18"
       },
       {
-       "q": "Consider the following Colonial Governors : : Nationalities\n1. Joseph François Dupleix : Portuguese\n2. Afonso de Albuquerque : French\n3. Nuno da Cunha : Dutch\nHow many of the pairs given above are correctly matched?",
+       "q": "Consider the following pairs : Colonial Governors Nationalities\n1. Joseph François Dupleix : Portuguese\n2. Afonso de Albuquerque : French\n3. Nuno da Cunha : Dutch\nHow many of the pairs given above are correctly matched?",
        "o": [
         "Only one",
         "Only two",
@@ -152713,7 +152713,7 @@
        "src": "Test 17 · Q63"
       },
       {
-       "q": "Match the following 2025 Nobel Prizes with their key contributions: Prize Key Contribution Category 1.Physics : Discovery of macroscopic quantum mechanical tunnelling 2.Chemistry : Development of metal– organic frameworks (MOFs) 3.Physiology or Medicine : Discovery of microRNA and its role in post- transcriptional gene regulation\nHow many of the above pairs are correctly matched?",
+       "q": "Match the following 2025 Nobel Prizes with their key contributions: Prize Key Contribution Category 1.Physics : Discovery of macroscopic quantum mechanical tunnelling 2.Chemistry : Development of metal– organic frameworks (MOFs) 3.Physiology : Discovery of microRNA or Medicine and its role in post- transcriptional gene regulation\nHow many of the above pairs are correctly matched?",
        "o": [
         "Only one",
         "Only two",
