@@ -1,0 +1,23 @@
+name: Keep Supabase awake
+
+# Supabase's free plan pauses a project after ~7 days of low activity.
+# This pings the database every 3 days so it never gets paused.
+on:
+  schedule:
+    - cron: "17 5 */3 * *"
+  workflow_dispatch: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Query the database (read-only)
+        run: |
+          set -e
+          URL="https://ufjmkszatuendbuwcbtm.supabase.co"
+          KEY="sb_publishable_g9eV37yHb9_Q-dem0dCJ6w_9HwNilbo"
+          for T in profiles quiz_attempts; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "$URL/rest/v1/$T?select=id&limit=1" -H "apikey: $KEY" -H "Authorization: Bearer $KEY")
+            echo "$T -> HTTP $code"
+          done
+          curl -s -o /dev/null -w "auth health -> HTTP %{http_code}\n" "$URL/auth/v1/health" -H "apikey: $KEY"
