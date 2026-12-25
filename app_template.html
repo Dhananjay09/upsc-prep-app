@@ -678,6 +678,8 @@ async function loadCurrentProfile(){
 }
 
 async function initAuth(){
+  /* Show the content immediately -- never wait on (or require) the login backend. */
+  renderSubjects();
   try {
     const { data: { session } } = await sb.auth.getSession();
     currentUser = session ? session.user : null;
@@ -689,7 +691,8 @@ async function initAuth(){
   }
 
   /* Local/offline build: always show subjects, never force a login wall. Login/signup stay available (for leaderboard/profile if a backend is reachable) but are entirely optional. */
-  renderSubjects();
+  /* Re-render only if the user is still looking at the subject list (don't yank them out of a quiz). */
+  if(!document.getElementById('subject-screen').classList.contains('hidden')) renderSubjects(state && state.group ? state.group : undefined);
 
   try {
     sb.auth.onAuthStateChange(async (event, session)=>{
